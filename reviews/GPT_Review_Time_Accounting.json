@@ -1,0 +1,32 @@
+{
+  "created_at": "2026-11-17T09:10:58.428718-05:00",
+  "review_start": "2026-11-15T23:24:00-05:00",
+  "review_frozen_at": "2026-11-17T07:36:07.694180-05:00",
+  "elapsed_hours": 32.202137272222224,
+  "estimated_documented_work_window_hours": 15.96741505,
+  "worker_thread_count": 39,
+  "recorded_worker_turns": 199,
+  "turn_status_counts": {
+    "completed": 195,
+    "interrupted": 1,
+    "failed": 3
+  },
+  "cumulative_worker_turn_hours_from_duration_ms": 34.68383,
+  "union_of_worker_turn_intervals_hours": 14.987222222222222,
+  "peak_parallel_worker_turns": 3,
+  "coordinator_included_in_worker_sum": false,
+  "models_observed_in_worker_launch_records": [
+    "gpt-6-astra",
+    "gpt-6.1-sol",
+    "gpt-6.1-terra"
+  ],
+  "source": "tmp\\review_worker_turns_retrieved.json",
+  "source_sha256": "0cee8245e5c2052bcd1d931172cf2eecefdd83eaf13817912bb0fd91e8f63a45",
+  "limits": [
+    "Turn runtime includes reasoning, tool execution and waiting within a turn.",
+    "Time between a worker turn ending and its later resumption is excluded from the cumulative runtime.",
+    "The coordinator and automatic approval guardians are excluded.",
+    "Planning before review intake and work after the frozen checkpoint are excluded.",
+    "The 16-hour work-period estimate was reconstructed from diary checkpoints and is separate from the measured cumulative worker runtime."
+  ]
+}

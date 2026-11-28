@@ -18,9 +18,9 @@ it: diaries, reviews, the evaluation, the similarity screening, the paper's figu
 | The rule files, data registry, compute scripts, agent roles and prompts | Book repository: `spec/`, `book/registry/`, `book/compute/`, `agents/`, `work/` |
 | The 16 planted errors and the checkers that found them | Book repository: `process_diary.md` and the seeded copies in `work/ch02/02-01/` to `work/ch02/02-03/` |
 | Runs, agent time, tokens and API-equivalent cost of the Claude work | Book repository: `ledger/` and `tools/project_totals.py` |
-| The ChatGPT reviews: sessions, worker hours, tokens and findings | `diaries/GPT_Review_Diary.txt` |
+| The ChatGPT reviews: sessions, worker hours, tokens and findings | `diaries/GPT_Review_Diary.txt`; the version 1 baseline time accounting in `reviews/GPT_Review_Time_Accounting.md` and `.json` |
 | The ChatGPT review of version 1 and Claude's point-by-point reply | `reviews/GPT_Review_of_v1_for_Claude.md`, `reviews/Claude_reply_letter_v2.md` |
-| The reviews of the translations, the pilots and the HTML accessibility | `reviews/GPT_German_Language_Audit_*.md`, `reviews/OpenPChem_*.md` |
+| The reviews of the translations, the pilots and the HTML accessibility | `reviews/GPT_German_Language_Audit_*.md`, `reviews/OpenPChem_*.md`; the German audit's methodology is in the book repository under `translations/de/checks/codex_audit_2026-11-23/` |
 | The editor-in-chief's own reviews of the English and German editions | `reviews/HumanReview_112126.txt`, `reviews/GermanEdition_HumanReview_112326.txt` |
 | The similarity screening of selected version 1 passages | `similarity_screening/PChem_V1_Combined_Similarity_Reports.pdf` |
 | The automated quality assessment (Figure 3) | `evaluation/GPT_evaluation_archive_2026-11-28.zip`; open `START_HERE.md` inside |
