@@ -1,0 +1,185 @@
+source,phase,series,job_id,native_section,native_heading,main_section,main_book_order,x_position,display_x,display_offset,mean,sample_sd,n,native_units_n,rubrics_n,volume,native_printed_section,accuracy_mean,accuracy_native_units_n,rigor_mean,rigor_native_units_n,clarity_mean,clarity_native_units_n,pedagogy_mean,pedagogy_native_units_n,figures_mean,figures_native_units_n,practice_mean,practice_native_units_n
+OpenPChem,historical,Historical OpenPChem,,0.1,"Units, constants, and the size of things",0.1,1,1,1.0,0.0,8.055555555555555,0.32773069341672517,6,6,6,,,7.833333333333333,6,8.166666666666666,6,8.333333333333334,6,8.333333333333334,6,7.5,2,8.166666666666666,6
+OpenPChem,historical,Historical OpenPChem,,0.2,"Functions, derivatives, and integrals in physical chemistry",0.2,2,2,2.0,0.0,8.175925925925926,0.259193113255055,6,9,6,,,8.11111111111111,9,7.777777777777778,9,8.555555555555555,9,8.333333333333334,9,8.166666666666666,6,8.11111111111111,9
+OpenPChem,historical,Historical OpenPChem,,0.3,Estimates and approximations,0.3,3,3,3.0,0.0,7.458333333333333,0.4005204946899305,6,4,6,,,7.5,4,7.0,4,8.0,4,7.75,4,7.0,2,7.5,4
+OpenPChem,historical,Historical OpenPChem,,1.1,The ideal gas,1.1,4,4,4.0,0.0,8.333333333333334,0.43779751788545657,6,4,6,,,8.0,4,8.25,4,9.0,4,8.75,4,8.0,3,8.0,4
+OpenPChem,historical,Historical OpenPChem,,1.2,Molecular speeds and collisions,1.2,5,5,5.0,0.0,7.9,0.41472882706655434,6,5,6,,,8.0,5,7.8,5,8.4,5,8.2,5,7.2,5,7.8,5
+OpenPChem,historical,Historical OpenPChem,,1.3,Real gases and the compression factor,1.3,6,6,6.0,0.0,7.458333333333333,0.29226129861250305,6,4,6,,,7.0,4,7.25,4,7.5,4,7.5,4,7.75,4,7.75,4
+OpenPChem,historical,Historical OpenPChem,,1.4,The van der Waals equation and the critical point,1.4,7,7,7.0,0.0,7.775,0.27522717889045767,6,5,6,,,7.8,5,8.0,5,7.8,5,8.0,5,7.25,4,7.8,5
+OpenPChem,historical,Historical OpenPChem,,2.1,"Systems, work, and heat",2.1,8,8,8.0,0.0,8.166666666666666,0.4457203906785808,6,5,6,,,7.8,5,8.0,5,8.2,5,8.2,5,7.8,5,9.0,5
+OpenPChem,historical,Historical OpenPChem,,2.2,Expansion work and reversibility,2.2,9,9,9.0,0.0,7.666666666666667,0.5400617248673217,6,4,6,,,7.0,4,7.0,4,7.75,4,8.0,4,8.0,4,8.25,4
+OpenPChem,historical,Historical OpenPChem,,2.3,Heat capacity and enthalpy,2.3,10,10,10.0,0.0,8.166666666666666,0.15055453054181622,6,5,6,,,8.0,5,8.4,5,8.2,5,8.2,5,8.0,5,8.2,5
+OpenPChem,historical,Historical OpenPChem,,2.4,Adiabatic processes,2.4,11,11,11.0,0.0,8.233333333333333,0.2943920288775952,6,5,6,,,8.2,5,8.0,5,8.2,5,8.2,5,8.0,1,8.8,5
+OpenPChem,historical,Historical OpenPChem,,2.5,How internal energy and enthalpy depend on conditions,2.5,12,12,12.0,0.0,7.675,0.5076908508137605,6,5,6,,,7.6,5,7.8,5,8.0,5,8.4,5,7.25,4,7.0,5
+OpenPChem,historical,Historical OpenPChem,,3.1,Transition and reaction enthalpies,3.1,13,13,13.0,0.0,7.85,0.3781534080237807,6,5,6,,,7.4,5,7.6,5,7.8,5,7.8,5,8.5,2,8.0,5
+OpenPChem,historical,Historical OpenPChem,,3.2,Standard enthalpies of formation,3.2,14,14,14.0,0.0,7.958333333333333,0.24579802006254375,6,4,6,,,8.0,4,8.0,4,7.5,4,8.0,4,8.0,2,8.25,4
+OpenPChem,historical,Historical OpenPChem,,3.3,Calorimetry and Kirchhoff's law,3.3,15,15,15.0,0.0,7.866666666666666,0.10327955589886455,6,5,6,,,7.8,5,7.8,5,8.0,5,7.8,5,8.0,3,7.8,5
+OpenPChem,historical,Historical OpenPChem,,4.1,Spontaneous change and molecular arrangements,4.1,16,16,16.0,0.0,7.861111111111111,0.2453266907313289,6,6,6,,,7.666666666666667,6,7.5,6,7.833333333333333,6,8.0,6,8.0,1,8.166666666666666,6
+OpenPChem,historical,Historical OpenPChem,,4.2,Entropy changes in physical processes,4.2,17,17,17.0,0.0,8.195238095238095,0.3919253017819478,6,7,6,,,8.285714285714286,7,7.857142857142857,7,8.285714285714286,7,8.571428571428571,7,7.6,5,8.571428571428571,7
+OpenPChem,historical,Historical OpenPChem,,4.3,Heat engines and the Carnot cycle,4.3,18,18,18.0,0.0,8.166666666666666,0.21081851067789234,6,6,6,,,8.333333333333334,6,7.833333333333333,6,8.333333333333334,6,8.166666666666666,6,8.0,5,8.333333333333334,6
+OpenPChem,historical,Historical OpenPChem,,4.4,Entropy at absolute zero and above,4.4,19,19,19.0,0.0,8.233333333333333,0.42739521132865627,6,5,6,,,8.0,5,8.0,5,8.4,5,8.2,5,9.0,1,7.8,5
+OpenPChem,historical,Historical OpenPChem,,5.1,Helmholtz and Gibbs energies,5.1,20,20,20.0,0.0,8.027777777777777,0.12546210878484665,6,6,6,,,7.833333333333333,6,8.0,6,8.166666666666666,6,8.166666666666666,6,8.0,3,8.0,6
+OpenPChem,historical,Historical OpenPChem,,5.2,The fundamental equations and Maxwell relations,5.2,21,21,21.0,0.0,7.777777777777778,0.25092421756969374,6,6,6,,,7.833333333333333,6,7.666666666666667,6,7.333333333333333,6,7.833333333333333,6,8.0,2,8.0,6
+OpenPChem,historical,Historical OpenPChem,,5.3,How Gibbs energy depends on temperature and pressure,5.3,22,22,22.0,0.0,8.069444444444445,0.2809540624108951,6,4,6,,,8.0,4,8.0,4,8.0,4,8.25,4,7.666666666666667,3,8.5,4
+OpenPChem,historical,Historical OpenPChem,,5.4,Chemical potential and fugacity,5.4,23,23,23.0,0.0,7.833333333333333,0.3763863263545405,6,4,6,,,7.5,4,7.5,4,8.25,4,8.0,4,7.5,4,8.25,4
+OpenPChem,historical,Historical OpenPChem,,6.1,Phases and phase diagrams,6.1,24,24,24.0,0.0,8.133333333333333,0.3011090610836324,6,5,6,,,8.0,5,8.0,5,8.6,5,8.4,5,7.8,5,8.0,5
+OpenPChem,historical,Historical OpenPChem,,6.2,When two phases coexist,6.2,25,25,25.0,0.0,8.333333333333334,0.3763863263545405,6,4,6,,,8.0,4,8.25,4,9.0,4,8.5,4,8.0,4,8.25,4
+OpenPChem,historical,Historical OpenPChem,,6.3,Phase boundaries,6.3,26,26,26.0,0.0,7.766666666666667,0.3669695718539434,6,5,6,,,7.6,5,7.6,5,8.0,5,8.2,5,7.2,5,8.0,5
+OpenPChem,historical,Historical OpenPChem,,6.4,"Drops, bubbles, and capillary rise",6.4,27,27,27.0,0.0,7.833333333333333,0.8617811013631399,6,5,6,,,7.8,5,8.2,5,7.8,5,8.6,5,6.2,5,8.4,5
+OpenPChem,historical,Historical OpenPChem,,7.1,Partial molar quantities,7.1,28,28,28.0,0.0,8.222222222222221,0.19484086574166876,6,4,6,,,8.25,4,8.0,4,8.5,4,8.0,4,8.333333333333334,3,8.25,4
+OpenPChem,historical,Historical OpenPChem,,7.2,Ideal mixtures and ideal solutions,7.2,29,29,29.0,0.0,8.083333333333334,0.12909944487358058,6,4,6,,,8.0,4,8.0,4,8.0,4,8.0,4,8.25,4,8.25,4
+OpenPChem,historical,Historical OpenPChem,,7.3,Colligative properties,7.3,30,30,30.0,0.0,7.75,0.5477225575051661,6,4,6,,,7.75,4,7.75,4,8.25,4,8.25,4,6.75,4,7.75,4
+OpenPChem,historical,Historical OpenPChem,,7.4,Phase diagrams of binary mixtures,7.4,31,31,31.0,0.0,7.875,0.22360679774997896,6,8,6,,,8.125,8,7.75,8,8.0,8,8.0,8,7.5,8,7.875,8
+OpenPChem,historical,Historical OpenPChem,,7.5,Real solutions and activities,7.5,32,32,32.0,0.0,7.833333333333333,0.30276503540974914,6,4,6,,,8.0,4,7.5,4,7.75,4,8.25,4,7.5,4,8.0,4
+OpenPChem,historical,Historical OpenPChem,,8.1,Reaction Gibbs energy and the equilibrium constant,8.1,33,33,33.0,0.0,8.155555555555555,0.3117453851866699,6,5,6,,,7.8,5,7.8,5,8.2,5,8.2,5,8.333333333333334,3,8.6,5
+OpenPChem,historical,Historical OpenPChem,,8.2,Shifting an equilibrium,8.2,34,34,34.0,0.0,7.875,0.2622022120425379,6,4,6,,,7.5,4,7.75,4,7.75,4,8.0,4,8.0,2,8.25,4
+OpenPChem,historical,Historical OpenPChem,,8.3,Equilibria in solution and in biochemistry,8.3,35,35,35.0,0.0,7.861111111111111,0.1638653467083624,6,6,6,,,7.666666666666667,6,8.0,6,7.666666666666667,6,7.833333333333333,6,8.0,2,8.0,6
+OpenPChem,historical,Historical OpenPChem,,8.4,Calculating equilibrium compositions,8.4,36,36,36.0,0.0,8.2,0.2190890230020663,6,5,6,,,8.0,5,8.2,5,8.6,5,8.2,5,8.0,4,8.2,5
+OpenPChem,historical,Historical OpenPChem,,9.1,Electrochemical cells,9.1,37,37,37.0,0.0,8.133333333333333,0.2732520204255894,6,5,6,,,8.2,5,8.2,5,8.2,5,8.4,5,7.6,5,8.2,5
+OpenPChem,historical,Historical OpenPChem,,9.2,Standard potentials and the Nernst equation,9.2,38,38,38.0,0.0,7.308333333333334,1.02879379210154,6,5,6,,,7.6,5,7.8,5,7.4,5,8.0,5,5.25,4,7.8,5
+OpenPChem,historical,Historical OpenPChem,,9.3,Electrochemistry at work,9.3,39,39,39.0,0.0,7.625,0.46770717334674267,6,4,6,,,7.5,4,7.25,4,8.0,4,7.75,4,7.0,4,8.25,4
+OpenPChem,historical,Historical OpenPChem,,10.1,Measuring how fast a reaction runs,10.1,40,40,40.0,0.0,8.233333333333334,0.408248290463863,6,5,6,,,8.4,5,8.4,5,8.4,5,8.4,5,7.4,5,8.4,5
+OpenPChem,historical,Historical OpenPChem,,10.2,Concentration as a function of time,10.2,41,41,41.0,0.0,8.5,0.14907119849998546,6,6,6,,,8.333333333333334,6,8.666666666666666,6,8.666666666666666,6,8.333333333333334,6,8.5,4,8.5,6
+OpenPChem,historical,Historical OpenPChem,,10.3,Reactions that run both ways or in sequence,10.3,42,42,42.0,0.0,8.377777777777778,0.33110365390558527,6,5,6,,,8.2,5,7.8,5,8.4,5,8.6,5,8.666666666666666,3,8.6,5
+OpenPChem,historical,Historical OpenPChem,,10.4,Activation energy and the Arrhenius plot,10.4,43,43,43.0,0.0,8.175,0.23611437906235175,6,5,6,,,8.0,5,8.0,5,8.0,5,8.6,5,8.25,4,8.2,5
+OpenPChem,historical,Historical OpenPChem,,10.5,From elementary steps to rate laws,10.5,44,44,44.0,0.0,7.8,0.3794733192202051,6,5,6,,,7.4,5,7.4,5,7.6,5,8.2,5,8.0,2,8.2,5
+OpenPChem,historical,Historical OpenPChem,,11.1,Energetic collisions and the activated complex,11.1,45,45,45.0,0.0,7.847222222222222,0.2906729102285604,6,6,6,,,8.0,6,7.333333333333333,6,7.833333333333333,6,8.0,6,7.75,4,8.166666666666666,6
+OpenPChem,historical,Historical OpenPChem,,11.2,How catalysts and enzymes lower the barrier,11.2,46,46,46.0,0.0,7.45,0.1929306150465039,6,6,6,,,7.333333333333333,6,7.5,6,7.666666666666667,6,7.666666666666667,6,7.2,5,7.333333333333333,6
+OpenPChem,historical,Historical OpenPChem,,11.3,Oscillating reactions,11.3,47,47,47.0,0.0,7.814285714285714,0.34226138716316956,6,7,6,,,7.714285714285714,7,7.6,5,8.142857142857142,7,8.142857142857142,7,8.0,5,7.285714285714286,7
+OpenPChem,historical,Historical OpenPChem,,12.1,Fluxes driven by gradients in gases,12.1,48,48,48.0,0.0,7.776190476190476,0.537694751935058,6,7,6,,,7.714285714285714,7,7.857142857142857,7,7.857142857142857,7,8.0,7,6.8,5,8.428571428571429,7
+OpenPChem,historical,Historical OpenPChem,,12.2,Diffusion in liquids and encounter-limited reactions,12.2,49,49,49.0,0.0,7.791666666666666,0.3791437722025773,6,6,6,,,7.666666666666667,6,7.5,6,8.166666666666666,6,8.0,6,7.25,4,8.166666666666666,6
+OpenPChem,historical,Historical OpenPChem,,13.1,"Waves: wavelength, frequency, and speed",13.1,50,50,50.0,0.0,8.427777777777777,0.24981474617685656,6,6,6,,,8.0,6,8.5,6,8.333333333333334,6,8.666666666666666,6,8.4,5,8.666666666666666,6
+OpenPChem,historical,Historical OpenPChem,,13.2,Light comes in packets,13.2,51,51,51.0,0.0,7.988888888888889,0.7323225357015148,6,6,6,,,8.666666666666666,6,7.833333333333333,6,8.333333333333334,6,8.333333333333334,6,6.6,5,8.166666666666666,6
+OpenPChem,historical,Historical OpenPChem,,13.3,Discrete energies in atoms and solids,13.3,52,52,52.0,0.0,7.625,0.4601630145937416,6,5,6,,,7.4,5,6.8,5,8.0,5,7.8,5,7.75,4,8.0,5
+OpenPChem,historical,Historical OpenPChem,,13.4,Electrons as waves,13.4,53,53,53.0,0.0,7.808333333333334,0.3470110468942834,6,5,6,,,7.4,5,7.4,5,8.0,5,8.0,5,8.25,4,7.8,5
+OpenPChem,historical,Historical OpenPChem,,14.1,The Schrödinger equation,14.1,54,54,54.0,0.0,7.8,0.35777087639996646,6,5,6,,,7.6,5,7.6,5,7.8,5,8.0,5,7.4,5,8.4,5
+OpenPChem,historical,Historical OpenPChem,,14.2,What the wavefunction tells us,14.2,55,55,55.0,0.0,8.0,0.4743416490252569,6,4,6,,,7.75,4,7.25,4,8.5,4,8.0,4,8.5,4,8.0,4
+OpenPChem,historical,Historical OpenPChem,,14.3,Operators and what a measurement returns,14.3,56,56,56.0,0.0,8.0,0.5868938953886338,6,6,6,,,7.333333333333333,6,7.166666666666667,6,8.5,6,8.333333333333334,6,8.333333333333334,3,8.333333333333334,6
+OpenPChem,historical,Historical OpenPChem,,14.4,"Uncertainty, the postulates, and Dirac notation",14.4,57,57,57.0,0.0,7.4,0.5932958789676528,6,5,6,,,7.2,5,6.4,5,7.8,5,7.8,5,8.0,1,7.2,5
+OpenPChem,historical,Historical OpenPChem,,15.1,The particle in a box,15.1,58,58,58.0,0.0,8.305555555555555,0.30580797654495334,6,6,6,,,8.166666666666666,6,8.5,6,8.166666666666666,6,8.833333333333334,6,8.0,6,8.166666666666666,6
+OpenPChem,historical,Historical OpenPChem,,15.2,Boxes in more dimensions and tunneling,15.2,59,59,59.0,0.0,7.5,0.2962348764761102,6,7,6,,,7.285714285714286,7,7.285714285714286,7,7.714285714285714,7,7.857142857142857,7,7.142857142857143,7,7.714285714285714,7
+OpenPChem,historical,Historical OpenPChem,,15.3,The harmonic oscillator,15.3,60,60,60.0,0.0,8.027777777777779,0.22152668930418762,6,6,6,,,8.166666666666666,6,7.666666666666667,6,8.0,6,8.333333333333334,6,8.0,4,8.0,6
+OpenPChem,historical,Historical OpenPChem,,16.1,Motion on a ring,16.1,61,61,61.0,0.0,7.833333333333333,0.33333333333333315,6,6,6,,,7.333333333333333,6,7.666666666666667,6,7.666666666666667,6,8.166666666666666,6,8.0,4,8.166666666666666,6
+OpenPChem,historical,Historical OpenPChem,,16.2,Angular momentum as a vector,16.2,62,62,62.0,0.0,7.9222222222222225,0.43290577197284785,6,6,6,,,7.833333333333333,6,7.833333333333333,6,8.0,6,8.166666666666666,6,7.2,5,8.5,6
+OpenPChem,historical,Historical OpenPChem,,16.3,Motion on a sphere and the rigid rotor,16.3,63,63,63.0,0.0,7.5,0.3872983346207417,6,4,6,,,7.5,4,7.25,4,7.5,4,7.25,4,7.25,4,8.25,4
+OpenPChem,historical,Historical OpenPChem,,17.1,The energy levels and spectrum of hydrogen,17.1,64,64,64.0,0.0,8.216666666666667,0.48339080118126654,6,5,6,,,8.0,5,7.4,5,8.4,5,8.2,5,8.5,4,8.8,5
+OpenPChem,historical,Historical OpenPChem,,17.2,Shapes and sizes of orbitals,17.2,65,65,65.0,0.0,8.26388888888889,0.42300731103041855,6,6,6,,,8.166666666666666,6,7.5,6,8.333333333333334,6,8.333333333333334,6,8.75,4,8.5,6
+OpenPChem,historical,Historical OpenPChem,,17.3,Electron spin and the fine structure of spectra,17.3,66,66,66.0,0.0,7.533333333333333,0.35023801430836515,6,5,6,,,7.8,5,7.4,5,7.6,5,8.0,5,7.0,5,7.4,5
+OpenPChem,historical,Historical OpenPChem,,18.1,Variation and perturbation,18.1,67,67,67.0,0.0,8.066666666666666,0.5163977794943223,6,5,6,,,8.0,5,7.2,5,8.2,5,8.2,5,8.0,4,8.8,5
+OpenPChem,historical,Historical OpenPChem,,18.2,Helium: two electrons,18.2,68,68,68.0,0.0,7.861111111111111,0.49907321514390457,6,6,6,,,7.666666666666667,6,7.0,6,8.0,6,8.0,6,8.5,2,8.0,6
+OpenPChem,historical,Historical OpenPChem,,18.3,The Pauli principle and filling order,18.3,69,69,69.0,0.0,7.483333333333333,0.6337717780610516,6,5,6,,,7.2,5,7.4,5,7.6,5,7.8,5,6.5,2,8.4,5
+OpenPChem,historical,Historical OpenPChem,,18.4,Term symbols and Hund's rules,18.4,70,70,70.0,0.0,8.033333333333333,0.3881580434135904,6,5,6,,,7.8,5,7.6,5,8.0,5,8.4,5,7.8,5,8.6,5
+OpenPChem,historical,Historical OpenPChem,,19.1,The electron-pair bond,19.1,71,71,71.0,0.0,7.633333333333333,0.3669695718539432,6,5,6,,,7.4,5,7.4,5,7.8,5,8.2,5,7.2,5,7.8,5
+OpenPChem,historical,Historical OpenPChem,,19.2,"One electron, two nuclei",19.2,72,72,72.0,0.0,7.833333333333333,0.2108185106778919,6,6,6,,,7.833333333333333,6,7.666666666666667,6,8.0,6,8.0,6,7.5,6,8.0,6
+OpenPChem,historical,Historical OpenPChem,,19.3,Bond order and magnetism,19.3,73,73,73.0,0.0,7.916666666666667,0.27386127875258304,6,6,6,,,7.666666666666667,6,7.833333333333333,6,7.833333333333333,6,8.333333333333334,6,7.666666666666667,6,8.166666666666666,6
+OpenPChem,historical,Historical OpenPChem,,19.4,Bonds between different atoms,19.4,74,74,74.0,0.0,7.833333333333333,0.42739521132865604,6,5,6,,,7.6,5,7.6,5,8.0,5,7.8,5,7.4,5,8.6,5
+OpenPChem,historical,Historical OpenPChem,,20.1,Hybrid and delocalized orbitals,20.1,75,75,75.0,0.0,7.375,0.518411033833193,6,4,6,,,7.25,4,7.25,4,7.5,4,8.0,4,6.5,4,7.75,4
+OpenPChem,historical,Historical OpenPChem,,20.2,Hückel theory and aromaticity,20.2,76,76,76.0,0.0,7.816666666666666,0.4515405728048021,6,6,6,,,8.0,6,7.166666666666667,6,7.833333333333333,6,8.333333333333334,6,7.4,5,8.166666666666666,6
+OpenPChem,historical,Historical OpenPChem,,20.3,Hartree–Fock and basis sets,20.3,77,77,77.0,0.0,7.694444444444445,0.3234650361779918,6,6,6,,,7.666666666666667,6,7.166666666666667,6,7.833333333333333,6,8.0,6,8.0,4,7.5,6
+OpenPChem,historical,Historical OpenPChem,,20.4,Correlation and density functionals,20.4,78,78,78.0,0.0,7.910714285714286,0.3871336319406928,6,7,6,,,7.571428571428571,7,7.428571428571429,7,8.142857142857142,7,8.142857142857142,7,7.75,4,8.428571428571429,7
+OpenPChem,historical,Historical OpenPChem,,21.1,Symmetry operations and point groups,21.1,79,79,79.0,0.0,7.916666666666667,0.5845225972250061,6,4,6,,,8.0,4,7.25,4,8.25,4,8.0,4,7.25,4,8.75,4
+OpenPChem,historical,Historical OpenPChem,,21.2,Representations and character tables,21.2,80,80,80.0,0.0,8.0,0.31622776601683794,6,4,6,,,8.25,4,7.75,4,8.0,4,8.25,4,7.5,4,8.25,4
+OpenPChem,historical,Historical OpenPChem,,21.3,Symmetry and selection rules,21.3,81,81,81.0,0.0,7.791666666666667,0.3322900339562814,6,4,6,,,7.5,4,7.5,4,8.0,4,8.0,4,7.5,4,8.25,4
+OpenPChem,historical,Historical OpenPChem,,22.1,Absorbing and scattering light,22.1,82,82,82.0,0.0,7.866666666666666,0.45018514709691,6,5,6,,,8.0,5,7.8,5,8.0,5,8.2,5,7.0,4,8.2,5
+OpenPChem,historical,Historical OpenPChem,,22.2,Rotational spectra,22.2,83,83,83.0,0.0,7.555555555555555,1.159821186728879,6,5,6,,,7.4,5,7.8,5,8.0,5,8.2,5,5.333333333333333,3,8.6,5
+OpenPChem,historical,Historical OpenPChem,,22.3,Vibrations of diatomic molecules,22.3,84,84,84.0,0.0,7.825,0.34604912945996535,6,5,6,,,8.0,5,7.2,5,8.0,5,7.8,5,7.75,4,8.2,5
+OpenPChem,historical,Historical OpenPChem,,22.4,Vibration–rotation bands and Raman spectra,22.4,85,85,85.0,0.0,8.0,0.3577708763999662,6,5,6,,,7.4,5,7.8,5,8.2,5,8.4,5,8.0,5,8.2,5
+OpenPChem,historical,Historical OpenPChem,,22.5,Normal modes of polyatomic molecules,22.5,86,86,86.0,0.0,7.533333333333333,0.32659863237109027,6,5,6,,,7.6,5,7.2,5,7.8,5,8.0,5,7.2,5,7.4,5
+OpenPChem,historical,Historical OpenPChem,,23.1,Electronic transitions in molecules,23.1,87,87,87.0,0.0,7.375,0.3791437722025775,6,4,6,,,7.25,4,7.0,4,7.5,4,7.5,4,7.0,3,8.0,4
+OpenPChem,historical,Historical OpenPChem,,23.2,Fluorescence and phosphorescence,23.2,88,88,88.0,0.0,7.858333333333333,0.3292668623877393,6,5,6,,,7.6,5,7.4,5,8.0,5,8.2,5,7.75,4,8.2,5
+OpenPChem,historical,Historical OpenPChem,,23.3,Lasers and photochemistry,23.3,89,89,89.0,0.0,7.366666666666667,0.5125101625008683,6,5,6,,,7.4,5,7.4,5,7.4,5,7.8,5,6.4,5,7.8,5
+OpenPChem,historical,Historical OpenPChem,,24.1,Nuclear spins in a magnetic field,24.1,90,90,90.0,0.0,7.416666666666667,0.30276503540974914,6,4,6,,,7.25,4,7.5,4,7.25,4,7.75,4,7.0,3,7.75,4
+OpenPChem,historical,Historical OpenPChem,,24.2,Chemical shifts and spin–spin coupling,24.2,91,91,91.0,0.0,7.433333333333334,0.3669695718539435,6,5,6,,,7.6,5,7.2,5,7.6,5,7.6,5,6.8,5,7.8,5
+OpenPChem,historical,Historical OpenPChem,,24.3,"Pulsed NMR, MRI, and EPR",24.3,92,92,92.0,0.0,7.5,0.6663332499583072,6,5,6,,,7.2,5,7.6,5,7.6,5,7.8,5,6.4,5,8.4,5
+OpenPChem,historical,Historical OpenPChem,,25.1,The Boltzmann distribution,25.1,93,93,93.0,0.0,8.277777777777779,0.22771001702132446,6,6,6,,,8.0,6,8.0,6,8.5,6,8.5,6,8.333333333333334,3,8.333333333333334,6
+OpenPChem,historical,Historical OpenPChem,,25.2,The molecular partition function,25.2,94,94,94.0,0.0,8.375,0.2893959225697559,6,5,6,,,8.6,5,8.0,5,8.8,5,8.4,5,8.25,4,8.2,5
+OpenPChem,historical,Historical OpenPChem,,25.3,Translation and rotation,25.3,95,95,95.0,0.0,8.016666666666667,0.28577380332470453,6,6,6,,,8.333333333333334,6,8.0,6,8.0,6,8.333333333333334,6,7.6,5,7.833333333333333,6
+OpenPChem,historical,Historical OpenPChem,,25.4,Mean energy and heat capacity,25.4,96,96,96.0,0.0,8.277777777777779,0.2918650119236381,6,6,6,,,8.333333333333334,6,8.166666666666666,6,8.833333333333334,6,8.166666666666666,6,8.0,4,8.166666666666666,6
+OpenPChem,historical,Historical OpenPChem,,26.1,The canonical ensemble,26.1,97,97,97.0,0.0,7.633333333333333,0.4457203906785808,6,5,6,,,7.6,5,7.6,5,8.0,5,7.8,5,8.0,2,6.8,5
+OpenPChem,historical,Historical OpenPChem,,26.2,Statistical entropy,26.2,98,98,98.0,0.0,8.083333333333332,0.43089055068157006,6,5,6,,,7.6,5,7.6,5,8.2,5,8.6,5,8.5,2,8.0,5
+OpenPChem,historical,Historical OpenPChem,,26.3,Equilibrium constants from partition functions,26.3,99,99,99.0,0.0,8.305555555555555,0.24532669073132904,6,6,6,,,8.333333333333334,6,8.166666666666666,6,8.166666666666666,6,8.666666666666666,6,8.0,3,8.5,6
+OpenPChem,historical,Historical OpenPChem,,27.1,Rate constants from partition functions,27.1,100,100,100.0,0.0,7.888888888888889,0.25092421756969346,6,6,6,,,7.666666666666667,6,7.5,6,8.0,6,8.166666666666666,6,8.0,3,8.0,6
+OpenPChem,historical,Historical OpenPChem,,27.2,Entropy of activation and isotope effects,27.2,101,101,101.0,0.0,7.333333333333333,0.27325202042558916,6,5,6,,,7.4,5,7.0,5,7.6,5,7.6,5,7.0,3,7.4,5
+Wikipedia,corrective,Wikipedia,W01,W01,Internal energy,2.1,8,8,8.0,0.0,5.166666666666667,1.6888993316302048,6,7,6,,,5,7,5.428571428571429,7,5.857142857142857,7,5.714285714285714,7,7,1,2,6
+Wikipedia,corrective,Wikipedia,W02,W02,Carnot cycle,4.3,18,18,18.0,0.0,5.25,0.689202437604511,6,2,6,,,6,2,5.5,2,5.5,2,5.5,2,5,1,4,1
+Wikipedia,corrective,Wikipedia,W03,W03,Heat capacity,2.3,10,10,10.0,0.0,4.8,0.7042726744663603,6,5,6,,,4.8,5,5,5,5.8,5,5.2,5,4,1,4,5
+DeVoe,corrective,DeVoe,J024,3.2,"Spontaneous, Reversible, and Irreversible Processes",2.2,9,9,9.0,0.0,7.041666666666667,0.5342440141608202,6,4,6,,,7.25,4,6.5,4,7.5,4,7.25,4,7.5,4,6.25,4
+DeVoe,corrective,DeVoe,J031,11.7,Gibbs Energy and Reaction Equilibrium,8.1,33,33,33.0,0.0,6.541666666666667,0.6987091272084861,6,6,6,,,6,6,6,6,6.833333333333333,6,6.666666666666667,6,7.75,4,6,6
+DeVoe,corrective,DeVoe,J032,12.4,Colligative Properties of a Dilute Solution,7.3,30,30,30.0,0.0,7.041666666666667,0.29226129861250305,6,4,6,,,7.25,4,7,4,7.25,4,7,4,7.25,4,6.5,4
+DeVoe,corrective,DeVoe,J027,7.3,Thermal Properties,2.3,10,10,10.0,0.0,6.583333333333334,0.9874208829065748,6,3,6,,,7,3,6.666666666666667,3,7,3,6.666666666666667,3,7.5,2,4.666666666666667,3
+OpenPChem,corrective,OpenPChem,J014,4.2,Entropy changes in physical processes,4.2,17,17,17.0,0.0,8.242857142857144,0.35856858280031817,6,7,6,,,8.571428571428571,7,8.142857142857142,7,8.285714285714286,7,8.285714285714286,7,7.6,5,8.571428571428571,7
+Wikipedia,corrective,Wikipedia,W10,W10,Enzyme kinetics,11.2,46,46,46.0,0.0,5.031018518518518,2.041240255294656,6,10,6,,,5.5,10,4.9,10,6.3,10,5.5,10,6.875,8,1.1111111111111112,9
+OpenPChem,corrective,OpenPChem,J020,7.3,Colligative properties,7.3,30,30,30.0,0.0,7.625,0.46770717334674267,6,4,6,,,8,4,8,4,7.75,4,7.75,4,6.75,4,7.5,4
+OpenPChem,corrective,OpenPChem,J017,6.1,Phases and phase diagrams,6.1,24,24,24.0,0.0,7.766666666666667,0.23380903889000235,6,5,6,,,7.6,5,7.8,5,8,5,8,5,7.4,5,7.8,5
+DeVoe,corrective,DeVoe,J023,3.1,"Heat, Work, and the First Law",2.1,8,8,8.0,0.0,6.7,0.34960294939005065,6,6,6,,,6.333333333333333,6,6.333333333333333,6,7,6,6.666666666666667,6,7.2,5,6.666666666666667,6
+DeVoe,corrective,DeVoe,J025,4.3,Concepts Developed with Carnot Engines,4.3,18,18,18.0,0.0,7.0,0.8803408430829505,6,4,6,,,7.25,4,7.5,4,7.5,4,7,4,7.5,4,5.25,4
+Wikipedia,corrective,Wikipedia,W07,W07,Gibbs free energy,5.1,20,20,20.0,0.0,5.0396825396825395,0.9625032516559222,6,8,6,,,5.125,8,5.75,8,5.875,8,5.75,8,4.166666666666667,6,3.5714285714285716,7
+OpenPChem,corrective,OpenPChem,J019,7.2,Ideal mixtures and ideal solutions,7.2,29,29,29.0,0.0,7.833333333333333,0.2041241452319315,6,4,6,,,8,4,7.75,4,8,4,7.75,4,8,4,7.5,4
+OpenPChem,corrective,OpenPChem,J015,4.3,Heat engines and the Carnot cycle,4.3,18,18,18.0,0.0,7.988888888888889,0.3138765975961233,6,6,6,,,8.333333333333334,6,7.666666666666667,6,8,6,8,6,7.6,5,8.333333333333334,6
+Wikipedia,corrective,Wikipedia,W04,W04,Phase diagram,6.1,24,24,24.0,0.0,5.444444444444445,0.834443704689715,6,3,6,,,5.666666666666667,3,5,3,6,3,5.666666666666667,3,6.333333333333333,3,4,3
+DeVoe,corrective,DeVoe,J028,8.2,Phase Diagrams of Pure Substances,6.1,24,24,24.0,0.0,6.766666666666667,0.8891943919451283,6,5,6,,,6,5,7.2,5,7,5,7.2,5,7.8,5,5.4,5
+OpenPChem,corrective,OpenPChem,J018,6.3,Phase boundaries,6.3,26,26,26.0,0.0,8.166666666666666,0.4966554808583779,6,5,6,,,8.4,5,8.2,5,8.2,5,8.6,5,7.2,5,8.4,5
+DeVoe,corrective,DeVoe,J026,4.4,The Second Law for Reversible Processes,4.2,17,17,17.0,0.0,7.083333333333333,0.43779751788545657,6,4,6,,,7.75,4,6.75,4,7.5,4,7,4,6.75,4,6.75,4
+Wikipedia,corrective,Wikipedia,W06,W06,Entropy of mixing,7.2,29,29,29.0,0.0,4.733333333333333,1.9211107897949735,6,5,6,,,6.2,5,5.6,5,6,5,6,5,1.8,5,2.8,5
+OpenPChem,corrective,OpenPChem,J011,2.1,"Systems, work, and heat",2.1,8,8,8.0,0.0,8.491666666666667,0.3441172280875616,6,5,6,,,8.2,5,8.75,4,8.2,5,8.6,5,8.2,5,9,5
+DeVoe,corrective,DeVoe,J030,11.1,Mixing Processes,7.2,29,29,29.0,0.0,6.927777777777778,0.6783695049050962,6,6,6,,,7.333333333333333,6,7.666666666666667,6,7.166666666666667,6,7.166666666666667,6,6.4,5,5.833333333333333,6
+OpenPChem,corrective,OpenPChem,J016,5.1,Helmholtz and Gibbs energies,5.1,20,20,20.0,0.0,8.152777777777777,0.27088674686966424,6,6,6,,,7.666666666666667,6,8.166666666666666,6,8.166666666666666,6,8.5,6,8.25,4,8.166666666666666,6
+Wikipedia,corrective,Wikipedia,W09,W09,Colligative properties,7.3,30,30,30.0,0.0,5.347222222222222,1.946804123761889,6,4,6,,,6.75,4,6,3,7,4,6.5,4,3.5,2,2.3333333333333335,3
+DeVoe,corrective,DeVoe,J029,8.4,Coexistence Curves,6.3,26,26,26.0,0.0,7.277777777777778,0.646930072355984,6,3,6,,,7.666666666666667,3,7.666666666666667,3,8,3,7.333333333333333,3,6.666666666666667,3,6.333333333333333,3
+Wikipedia,corrective,Wikipedia,W08,W08,Equilibrium constant,8.1,33,33,33.0,0.0,5.5,0.9705541245298869,6,9,6,,,5.555555555555555,9,5.333333333333333,9,6,9,6.111111111111111,9,6.333333333333333,3,3.6666666666666665,9
+OpenPChem,corrective,OpenPChem,J021,8.1,Reaction Gibbs energy and the equilibrium constant,8.1,33,33,33.0,0.0,7.833333333333333,0.2338090388900023,6,5,6,,,7.4,5,8,5,7.8,5,8,5,8,4,7.8,5
+OpenPChem,corrective,OpenPChem,J013,2.3,Heat capacity and enthalpy,2.3,10,10,10.0,0.0,8.0,0.2828427124746191,6,5,6,,,8,5,8.4,5,7.6,5,8,5,7.8,5,8.2,5
+OpenPChem,corrective,OpenPChem,J012,2.2,Expansion work and reversibility,2.2,9,9,9.0,0.0,7.875,0.4107919181288746,6,4,6,,,7.5,4,7.25,4,8,4,8.25,4,8,4,8.25,4
+Wikipedia,corrective,Wikipedia,W05,W05,Clausius–Clapeyron relation,6.3,26,26,26.0,0.0,5.933333333333334,0.8640987597877147,6,5,6,,,7,5,6,5,6.4,5,5.8,5,6,5,4.4,5
+OpenPChem,corrective,OpenPChem,J022,11.2,How catalysts and enzymes lower the barrier,11.2,46,46,46.0,0.0,7.222222222222222,0.51279914485397,6,6,6,,,7.333333333333333,6,7,6,7.5,6,7.833333333333333,6,6.333333333333333,6,7.333333333333333,6
+OpenPChem,qm_spectroscopy,OpenPChem,J034,15.3,The harmonic oscillator,15.3,60,60,60.0,0.0,8.180555555555555,0.3432551151462627,6,6,6,,,8.666666666666666,6,7.833333333333333,6,8.333333333333334,6,8.333333333333334,6,7.75,4,8.166666666666666,6
+OpenPChem,qm_spectroscopy,OpenPChem,J033,15.1,The particle in a box,15.1,58,58,58.0,0.0,7.944444444444445,0.3896817314833377,6,6,6,,,8,6,8.333333333333334,6,7.666666666666667,6,8.333333333333334,6,7.333333333333333,6,8,6
+Wikipedia,qm_spectroscopy,Wikipedia,W13,W13,Rotational spectroscopy,22.2,83,83,83.0,0.0,4.7444444444444445,1.412486162047013,6,7,6,,,5.857142857142857,7,4.666666666666667,6,5.857142857142857,7,5.857142857142857,7,3.8,5,2.4285714285714284,7
+Wikipedia,qm_spectroscopy,Wikipedia,W12,W12,Quantum harmonic oscillator,15.3,60,60,60.0,0.0,5.0,0.5577733510227172,6,3,6,,,4.333333333333333,3,5.333333333333333,3,5.666666666666667,3,5,3,5.333333333333333,3,4.333333333333333,3
+Wikipedia,qm_spectroscopy,Wikipedia,W14,W14,Fluorescence spectroscopy,23.2,88,88,88.0,0.0,4.583333333333333,1.424975633319937,6,6,6,,,5.5,6,4.666666666666667,6,6.166666666666667,6,5.333333333333333,6,3.5,6,2.3333333333333335,6
+OpenPChem,qm_spectroscopy,OpenPChem,J035,22.2,Rotational spectra,22.2,83,83,83.0,0.0,8.049999999999999,0.37815340802378056,6,5,6,,,8.2,5,8,5,7.8,5,8.2,5,7.5,4,8.6,5
+Wikipedia,qm_spectroscopy,Wikipedia,W11,W11,Particle in a box,15.1,58,58,58.0,0.0,5.555555555555555,0.6885303726590964,6,3,6,,,5.666666666666667,3,5.333333333333333,3,5.666666666666667,3,6,3,6.333333333333333,3,4.333333333333333,3
+OpenPChem,qm_spectroscopy,OpenPChem,J036,23.2,Fluorescence and phosphorescence,23.2,88,88,88.0,0.0,7.833333333333333,0.40824829046386285,6,5,6,,,7.4,5,7.8,5,8.2,5,8.4,5,7.4,5,7.8,5
+Ellgen,ellgen_statmech,Ellgen,E03,23.1,Ensembles of N-molecule Systems,26.1,97,97,97.0,0.0,5.5,0.5477225575051661,6,1,6,,,6,1,5,1,6,1,6,1,5,1,5,1
+Ellgen,ellgen_statmech,Ellgen,E04,20.10,Entropy and Equilibrium in an Isolated System,26.2,98,98,98.0,0.0,4.833333333333333,0.752772652709081,6,1,6,,,4,1,4,1,5,1,5,1,6,1,5,1
+OpenPChem,ellgen_statmech,OpenPChem,J040,26.2,Statistical entropy,26.2,98,98,98.0,0.0,8.066666666666666,0.20655911179772896,6,5,6,,,8.2,5,8,5,8.4,5,8,5,7.8,5,8,5
+OpenPChem,ellgen_statmech,OpenPChem,J037,25.1,The Boltzmann distribution,25.1,93,93,93.0,0.0,8.083333333333332,0.2527625148017184,6,6,6,,,7.833333333333333,6,8,6,8.5,6,8.166666666666666,6,7.833333333333333,6,8.166666666666666,6
+Ellgen,ellgen_statmech,Ellgen,E02,22.4,Partition Functions and Average Energies at High Temperatures,25.4,96,96,96.0,0.0,5.8,0.4472135954999579,5,1,5,,,6,1,5,1,6,1,6,1,,0,6,1
+OpenPChem,ellgen_statmech,OpenPChem,J039,26.1,The canonical ensemble,26.1,97,97,97.0,0.0,7.85,0.4888762624632125,6,5,6,,,7.4,5,7.2,5,8,5,8.2,5,8.5,2,7.8,5
+OpenPChem,ellgen_statmech,OpenPChem,J038,25.4,Mean energy and heat capacity,25.4,96,96,96.0,0.0,8.222222222222221,0.455420034042649,6,6,6,,,8.5,6,8.333333333333334,6,8.833333333333334,6,8.166666666666666,6,7.5,4,8,6
+Ellgen,ellgen_statmech,Ellgen,E01,21.1,Finding the Boltzmann Equation,25.1,93,93,93.0,0.0,5.833333333333333,0.752772652709081,6,1,6,,,6,1,5,1,6,1,6,1,7,1,5,1
+Wikipedia,additional_repeat,Wikipedia,R001,W10,Enzyme kinetics,11.2,46,46,45.7,-0.3,5.519907407407407,1.7773145374470372,6,10,6,,,5.9,10,5.222222222222222,9,6.6,10,5.8,10,7.375,8,2.2222222222222223,9
+Wikipedia,additional_repeat,Wikipedia,R002,W10,Enzyme kinetics,11.2,46,46,46.3,0.3,5.4625,1.520199132099005,6,10,6,,,5.5,10,5.444444444444445,9,6.3,10,6.1,10,6.875,8,2.5555555555555554,9
+Ellgen,additional_repeat,Ellgen,R003,20.10,Entropy and Equilibrium in an Isolated System,26.2,98,98,97.7,-0.3,5,0.8944271909999159,6,1,6,,,4,1,4,1,5,1,5,1,6,1,6,1
+Ellgen,additional_repeat,Ellgen,R004,20.10,Entropy and Equilibrium in an Isolated System,26.2,98,98,98.3,0.3,4.833333333333333,1.1690451944500122,6,1,6,,,4,1,3,1,5,1,5,1,6,1,6,1
+DeVoe,additional_repeat,DeVoe,R005,11.7,Gibbs Energy and Reaction Equilibrium,8.1,33,33,32.7,-0.3,6.819444444444445,0.5686647779049003,6,6,6,,,6.666666666666667,6,6.666666666666667,6,7,6,6.833333333333333,6,7.75,4,6,6
+DeVoe,additional_repeat,DeVoe,R006,3.2,"Spontaneous, Reversible, and Irreversible Processes",2.2,9,9,8.7,-0.3,6.875,0.6471089552772392,6,4,6,,,7.25,4,6.5,4,7.25,4,7,4,7.5,4,5.75,4
+OpenPChem,devoe_rerun,Main book new,J013,2.3,Heat capacity and enthalpy,2.3,10,10,10.24,0.24,7.733333333333333,0.2732520204255891,6,5,6,,,8,5,7.8,5,7.4,5,8,5,7.4,5,7.8,5
+OpenPChem,devoe_rerun,Main book new,J011,2.1,"Systems, work, and heat",2.1,8,8,8.24,0.24,8.1,0.2756809750418046,6,5,6,,,8.4,5,7.8,5,7.8,5,8,5,8.2,5,8.4,5
+DeVoe,devoe_rerun,DeVoe new,J030,11.1,Mixing Processes,7.2,29,29,29.3,0.3,7.211111111111111,0.8823369642707476,6,6,6,,,8.166666666666666,6,8,6,7.166666666666667,6,7.5,6,6.6,5,5.833333333333333,6
+DeVoe,devoe_rerun,DeVoe new,J023,3.1,"Heat, Work, and the First Law",2.1,8,8,8.3,0.3,7.094444444444445,0.323465036177992,6,6,6,,,7,6,6.833333333333333,6,7.5,6,7.166666666666667,6,7.4,5,6.666666666666667,6
+DeVoe,devoe_rerun,DeVoe new,J029,8.4,Coexistence Curves,6.3,26,26,26.3,0.3,7.0,0.894427190999916,6,3,6,,,7.333333333333333,3,7.333333333333333,3,8,3,7,3,7,3,5.333333333333333,3
+DeVoe,devoe_rerun,DeVoe new,J025,4.3,Concepts Developed with Carnot Engines,4.3,18,18,18.3,0.3,7.25,1.2449899597988732,6,4,6,,,7.75,4,8,4,7.5,4,7.5,4,8,4,4.75,4
+DeVoe,devoe_rerun,DeVoe new,J026,4.4,The Second Law for Reversible Processes,4.2,17,17,17.3,0.3,7.208333333333333,0.18819316317727025,6,4,6,,,7.5,4,7,4,7.25,4,7.25,4,7,4,7.25,4
+DeVoe,devoe_rerun,DeVoe new,J027,7.3,Thermal Properties,2.3,10,10,10.3,0.3,6.916666666666667,0.6476453075908482,6,3,6,,,7.333333333333333,3,7,3,7,3,7,3,7.5,2,5.666666666666667,3
+OpenPChem,devoe_rerun,Main book new,J021,8.1,Reaction Gibbs energy and the equilibrium constant,8.1,33,33,33.24,0.24,8.344444444444445,0.3612734677754771,6,5,6,,,7.8,5,8.2,5,8.4,5,8.2,5,8.666666666666666,3,8.8,5
+DeVoe,devoe_rerun,DeVoe new,J032,12.4,Colligative Properties of a Dilute Solution,7.3,30,30,30.3,0.3,7.166666666666667,0.5163977794943223,6,4,6,,,7.25,4,7.5,4,7.75,4,7,4,7.25,4,6.25,4
+DeVoe,devoe_rerun,DeVoe new,J028,8.2,Phase Diagrams of Pure Substances,6.1,24,24,24.3,0.3,6.9,0.7348469228349535,6,5,6,,,6,5,7.4,5,6.6,5,7.4,5,7.8,5,6.2,5
+OpenPChem,devoe_rerun,Main book new,J018,6.3,Phase boundaries,6.3,26,26,26.24,0.24,7.966666666666667,0.3881580434135904,6,5,6,,,7.8,5,7.8,5,8,5,8.4,5,7.4,5,8.4,5
+Ellgen,ellgen_additional_topics,Ellgen additional topics,E05,5.13,The Michaelis-Menten Mechanism for Enzyme-catalyzed Reactions,11.2,46,46,46.16,0.16,5.333333333333333,0.816496580927726,6,1,6,,,5,1,5,1,6,1,6,1,6,1,4,1
+Ellgen,ellgen_additional_topics,Ellgen additional topics,E06,12.9,The Clausius-Clapeyron Equation,6.3,26,26,26.16,0.16,6.166666666666667,0.752772652709081,6,1,6,,,7,1,7,1,6,1,6,1,5,1,6,1
+Ellgen,ellgen_additional_topics,Ellgen additional topics,E07,18.3,The Schrödinger Equation for A Particle in A Box,15.1,58,58,58.16,0.16,4.833333333333333,1.1690451944500122,6,1,6,,,6,1,6,1,5,1,5,1,3,1,4,1
+OpenPChem,reference_gap_extension,Reference gap extension,J041,18.3,The Pauli principle and filling order,18.3,69,69,68.84,-0.16,7.45,0.6565059024867942,6,5,6,,,7.4,5,7,5,7.8,5,7.6,5,6.5,2,8.4,5
+Wikipedia,reference_gap_extension,Reference gap extension,W15,W15,Pauli exclusion principle,18.3,69,69,69.16,0.16,5.291666666666667,0.5103103630798288,6,4,6,,,5.5,4,5.25,4,5.5,4,6,4,4.5,2,5,3
+OpenPChem,reference_gap_extension,Reference gap extension,J042,19.3,Bond order and magnetism,19.3,73,73,72.84,-0.16,7.638888888888889,0.19484086574166867,6,6,6,,,7.666666666666667,6,7.833333333333333,6,7.5,6,7.666666666666667,6,7.333333333333333,6,7.833333333333333,6
+Wikipedia,reference_gap_extension,Reference gap extension,W16,W16,Molecular orbital theory,19.3,73,73,73.16,0.16,5.155555555555555,0.7213156703526524,6,6,6,,,5.333333333333333,6,5,6,5.333333333333333,6,5.666666666666667,6,5.8,5,3.8,5
+OpenPChem,reference_gap_extension,Reference gap extension,J043,21.1,Symmetry operations and point groups,21.1,79,79,78.84,-0.16,7.916666666666667,0.5400617248673217,6,4,6,,,8.25,4,7.25,4,8.25,4,8,4,7.25,4,8.5,4
+Wikipedia,reference_gap_extension,Reference gap extension,W17,W17,Molecular symmetry,21.1,79,79,79.16,0.16,5.3686868686868685,0.463712280045981,6,11,6,,,5.363636363636363,11,5.181818181818182,11,5.818181818181818,11,5.636363636363637,11,5.666666666666667,9,4.545454545454546,11
+Fleming,fleming_extension,Fleming: thermo,F01,T5.4,Calculating Entropy Changes,4.2,17,17,17.4,0.4,5.5,0.3286335345030995,6,5,6,thermo,5.4,5.8,5,5.2,5,5.8,5,5.6,5,5,2,5.6,5
+Fleming,fleming_extension,Fleming: thermo,F02,T6.1,Free Energy Functions,5.1,20,20,20.4,0.4,4.7,0.9746794344808964,5,2,5,thermo,6.1,4,2,4,2,6,2,5.5,2,,0,4,2
+Fleming,fleming_extension,Fleming: quantum,F03,Q2.3,The One-Dimensional Particle in a Box,15.1,58,58,58.4,0.4,6.558333333333334,0.3826443082899138,6,5,6,quantum,2.3,6.8,5,6,5,6.6,5,7,5,6.75,4,6.2,5
+Fleming,fleming_extension,Fleming: quantum,F04,Q4.2,Solving the Schrödinger Equation,15.3,60,60,60.4,0.4,5.333333333333333,0.7359800721939872,6,4,6,quantum,4.2,4.75,4,4.5,4,6,4,6,4,6,3,4.75,4
+Fleming,fleming_extension,Fleming: quantum,F05,Q5.7,Spectroscopy,22.2,83,83,83.4,0.4,5.222222222222222,0.5837300238472756,6,3,6,quantum,5.7,4.333333333333333,3,5.666666666666667,3,6,3,5,3,5.333333333333333,3,5,3
+Fleming,fleming_extension,Fleming: quantum,F06,Q8.5,The Pauli Exclusion Principle,18.3,69,69,69.4,0.4,4.833333333333333,0.408248290463863,6,1,6,quantum,8.5,5,1,5,1,5,1,5,1,5,1,4,1
+Fleming,fleming_extension,Fleming: quantum,F07,Q9.3,Molecular Orbital Theory,19.3,73,73,73.4,0.4,5.6,0.9797958971132714,6,5,6,quantum,9.3,5,5,5,5,6,5,5.4,5,7.4,5,4.8,5
+Fleming,fleming_extension,Fleming: quantum,F08,Q10.4,Laser Spectroscopy,23.2,88,88,88.4,0.4,4.333333333333333,1.5634719199411433,6,3,6,quantum,10.4,5.333333333333333,3,4.333333333333333,3,5.666666666666667,3,5,3,4.333333333333333,3,1.3333333333333333,3

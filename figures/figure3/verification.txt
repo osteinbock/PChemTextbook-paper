@@ -1,0 +1,4 @@
+The standalone script was executed successfully from the project root, outside its own directory.
+Its 1590 x 1401 pixel PNG was compared with the current Fleming-extended Figure 3 using a full pixel difference.
+Result: pixel-identical. The six CSV files supply all figure data; no textbook files or source JSONs were read.
+Verified on the current Windows workspace with Arial and the library versions listed in requirements.txt.

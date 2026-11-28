@@ -1,0 +1,101 @@
+{
+  "checkpoint": "User-requested saved complete figure after moving the two right Review labels closer to their arrows",
+  "saved_at_utc": "2026-11-26T16:17:59.012479+00:00",
+  "source_directory": "review-workspace\\output\\openpchem_figure_review_labels",
+  "size_mm": [
+    250,
+    120
+  ],
+  "files": [
+    {
+      "file": "check_and_export.py",
+      "bytes": 11978,
+      "sha256": "ff41a0455b1aa068d1b85643e4c726813af0691d0a53c195110ec0c1c3ca24a4"
+    },
+    {
+      "file": "openpchem_figure.aux",
+      "bytes": 32,
+      "sha256": "fbabe80c887f95a1ede6847f22dd91b380bda9d17ae8bfaa72e1741b16aa41e9"
+    },
+    {
+      "file": "openpchem_figure.log",
+      "bytes": 23988,
+      "sha256": "6cd91e8bf6d5b3890afc6ca82630fa38c1d312dfefc08fd959b1d45c91b807fd"
+    },
+    {
+      "file": "openpchem_figure.pdf",
+      "bytes": 32646,
+      "sha256": "435eda053d0f8656501ab02e4deca2d4ac1f3e02123807c1c73a7bf669a108c6"
+    },
+    {
+      "file": "openpchem_figure.png",
+      "bytes": 303008,
+      "sha256": "72d8173955a5287d649fe7c9d2ff545acc50f113cfad86b85d3deafb54a35f2a"
+    },
+    {
+      "file": "openpchem_figure.svg",
+      "bytes": 149910,
+      "sha256": "1997f4ce95d3892a98f6bde5a735fe057cdc6cd44574ea964c4d4b9967eea3d0"
+    },
+    {
+      "file": "openpchem_figure.tex",
+      "bytes": 338,
+      "sha256": "2659aca325a73ea89ad40bdd273ca2a258da869c166d9381748a0254e4273544"
+    },
+    {
+      "file": "openpchem_figure.tikz",
+      "bytes": 16150,
+      "sha256": "1d87084bc44b5ec100ad80e69013bf95f34660d69c5a8fa8a6d2553cf8862aea"
+    },
+    {
+      "file": "openpchem_figure_grayscale.png",
+      "bytes": 70175,
+      "sha256": "25be334806fd52bf5a736c3789896a349f6ff4dc979b57be37e531a38d163211"
+    },
+    {
+      "file": "openpchem_figure_preview.png",
+      "bytes": 132849,
+      "sha256": "6fbf91d07764f751c3cace8f7eeaed1fc3da193f004cfa8f1603cf55eac9227e"
+    },
+    {
+      "file": "openpchem_figure_source.zip",
+      "bytes": 19412,
+      "sha256": "23a160178daaee9dc1a14dd043d701aec92461b50539fb04bbe0c78107d557da"
+    },
+    {
+      "file": "openpchem_figure_tikz.zip",
+      "bytes": 6051,
+      "sha256": "ff9f350c56236f1663a266a4f12930252a57cec8a2f9faed77ca472d2b19a3b7"
+    },
+    {
+      "file": "page_counts.csv",
+      "bytes": 562,
+      "sha256": "b17d1cbe91f4f00ee49bdeb0a081964d9f6c0921032338c9cebeeff61ccfa220"
+    },
+    {
+      "file": "page_counts.tex",
+      "bytes": 435,
+      "sha256": "2f5adbf8a611ebc774f334944162c1deb83bebed598f075d7a7a5361f2269a9d"
+    },
+    {
+      "file": "panel_b_detail.png",
+      "bytes": 89836,
+      "sha256": "e497dc8451d6b0700b244015fc3c64083fd9d52648dfc31664f38f1676fef98b"
+    },
+    {
+      "file": "poppler_preview.png",
+      "bytes": 193199,
+      "sha256": "dcd036f50abc6799c7e22bedfd4c2c898b6d406afe07905082f3ef15d1b72b10"
+    },
+    {
+      "file": "README.txt",
+      "bytes": 7510,
+      "sha256": "e7fc9c274d6b71508fdc7230ace146f1344a55857c24fc7f9c615c8e332635ce"
+    },
+    {
+      "file": "validation.json",
+      "bytes": 6459,
+      "sha256": "b1c5090df373a8cb4b200ad97cd6731822fcf0e850fc0143ced555f57f7e012e"
+    }
+  ]
+}

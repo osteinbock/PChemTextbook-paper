@@ -1,0 +1,238 @@
+{
+  "pages": 1,
+  "size_mm": [
+    249.999,
+    120.001
+  ],
+  "book_pages": 649,
+  "teaching_pages": 510,
+  "support_pages": 139,
+  "count_status": "verified release pagination",
+  "release_pdf": "OpenPChem_v2.1.1_2026-11-25.pdf",
+  "release_pdf_sha256": "d34df0c3dad4e9aef9a6e27d6e25f534b4fb8fb20e4a289c00fb154f80e85318",
+  "semester_1_pages": 241,
+  "semester_2_pages": 269,
+  "denominator": "Whole book: the teaching, semester and support arcs all use the same 360-degree page scale",
+  "degrees_per_page": 0.5546995377503852,
+  "angles_degrees": {
+    "Foundations": 7.76579,
+    "Thermo": 94.29892,
+    "Kinetics": 31.61787,
+    "Quantum": 85.42373,
+    "Spectroscopy": 37.71957,
+    "StatMech": 26.07088,
+    "Data": 17.19569,
+    "Solutions": 46.59476,
+    "Other": 13.31279
+  },
+  "support_arc_degrees": 77.10324,
+  "ring_width_mm": 6,
+  "pie_label_alignment": "Radial sector bisectors; left-side labels reversed for readability",
+  "calendar": {
+    "day_1": "2026-11-11",
+    "day_15": "2026-11-25",
+    "elapsed_days": 14
+  },
+  "calendar_day_ranges": {
+    "planning": [
+      1,
+      1
+    ],
+    "v1": [
+      2,
+      5
+    ],
+    "v2": [
+      11,
+      12
+    ],
+    "v2.1": [
+      13,
+      14
+    ],
+    "v2.1.1": [
+      15,
+      15
+    ]
+  },
+  "calendar_display": {
+    "labels": [
+      "Day 2\u20135",
+      "11\u201312",
+      "13\u201314",
+      "15"
+    ],
+    "position": "same baseline as panel B label",
+    "planning_label": null
+  },
+  "restored_intervals": [
+    "Nov 22-23: review and preparation",
+    "Nov 24-25: later corrections and edition work"
+  ],
+  "weekly_quota_pause_days": 6,
+  "checker_writer_clearance_mm": 3.5,
+  "english_is_main_line": true,
+  "english_label_shown": false,
+  "timeline_main_chain_extension_mm": 43,
+  "timeline_vertical_shift_mm": 2.5,
+  "right_review_label_adjustments_mm": {
+    "horizontal_arrow_label_down": 1.2,
+    "vertical_arrow_label_right": 1.2
+  },
+  "timeline_positions_mm": {
+    "planning": 78,
+    "v1": 100,
+    "v2": 136,
+    "v2.1": 182,
+    "v2.1.1": 230
+  },
+  "main_chain_gaps_mm": {
+    "v1_to_v2": 22,
+    "v2_to_v2.1": 30,
+    "v2.1_to_v2.1.1": 29
+  },
+  "translation_return_routing": {
+    "German": "one orthogonal return above the chain",
+    "Spanish pilot": "short L-return from the interval before 2.1",
+    "Spanish point review": "vertical into 2.1.1"
+  },
+  "language_future_continuations": {
+    "English": {
+      "end_x_mm": 248,
+      "y_mm": -33.5
+    },
+    "German": {
+      "end_x_mm": 248,
+      "y_mm": -10.5
+    },
+    "Spanish": {
+      "end_x_mm": 248,
+      "y_mm": -56.5
+    }
+  },
+  "language_future_arrow_lengths_mm": {
+    "English": 8,
+    "German": 10,
+    "Spanish": 10
+  },
+  "translation_node_centres_x_mm": {
+    "German": 222,
+    "Spanish": 222
+  },
+  "translation_pilot_centres_x_mm": {
+    "German": 162,
+    "Spanish": 162
+  },
+  "language_sources": {
+    "German": "v2, followed by updates",
+    "Spanish pilot": "line between v2 and v2.1 before the 2.1 release",
+    "Spanish full run": "v2.1"
+  },
+  "translation_pilots_precede_full_runs": true,
+  "translation_feedback": [
+    "German to English 2.1",
+    "Spanish pilot to English 2.1",
+    "Spanish point-edition review to English 2.1.1"
+  ],
+  "spanish_variants": "One translation with decimal-point and decimal-comma outputs; only the point edition supplied the depicted 2.1.1 review feedback",
+  "gate_checks": [
+    "PDF/UA-2",
+    "axe",
+    "320 px reflow",
+    "regression in revision stages"
+  ],
+  "pipeline_scope": "C shows the initial v1 authoring chain; later chapter-lead organization is described in the caption",
+  "shared_specification_files": [
+    "CLAUDE.md",
+    "spec/voice_textbook.md",
+    "spec/style_guide.md",
+    "spec/formatting.md",
+    "spec/figures_and_accessibility.md",
+    "spec/notation.md"
+  ],
+  "outline_source": "outline/",
+  "chapter_stage": "Chapter editor",
+  "chapter_feedback": {
+    "from": "Chapter editor",
+    "to": "Section editor",
+    "style": "red dotted arrow, matching section-to-writers",
+    "route": "beneath both editor boxes"
+  },
+  "v1_v2_edge_gap_mm": 22,
+  "inner_label_font_pt": 7.3,
+  "inner_label_radii_mm": {
+    "F": 18.4,
+    "Thermo": 11.2,
+    "Kinetics": 13.0,
+    "Quantum": 12.6,
+    "Spectr.": 13.0,
+    "StatMech": 13.8
+  },
+  "outer_ring_text": "Individually measured Arial glyphs; Semester 1 has a modestly tighter 20 mm optical text arc shifted outward 4.3 mm to retain its middle position; other labels retain their concentric geometry",
+  "semester_1_text_arc": {
+    "midline_radius_mm": 20,
+    "outward_shift_mm": 4.3,
+    "middle_position_radius_mm": 24.3,
+    "font_pt": 9,
+    "letter_spacing_mm": 0.12
+  },
+  "panel_c_vertical_shift_mm": 8,
+  "human_review_return_style": "red dotted, matching the other revision returns",
+  "human_review_return_horizontal_raise_mm": 2,
+  "human_review_return_target": "Project rules, retained at its original position",
+  "separate_input_boxes": [
+    "Project rules",
+    "Voice",
+    "Style",
+    "Formatting",
+    "Figures & accessibility",
+    "Notation",
+    "Outline"
+  ],
+  "input_box_width_mm": 28.4,
+  "orchestrator_input_connector_mm": 8.8,
+  "input_block_horizontal_shift_mm": 3,
+  "structure_folded_into": [
+    "Formatting",
+    "Outline"
+  ],
+  "output_label": "Textbook + website",
+  "output_layout": {
+    "inline_with_main_flow": true,
+    "label_anchor_x_mm": 234,
+    "node_centre_y_mm": -96
+  },
+  "review_label": "Human & ChatGPT Review",
+  "writer_labels": [
+    "Writer 1",
+    "...",
+    "Writer N"
+  ],
+  "fonts": [
+    {
+      "name": "JPDXCG+Arial-BoldMT",
+      "type": "Type0",
+      "embedded": true
+    }
+  ],
+  "text_outside_page": [],
+  "panel_labels": [
+    {
+      "text": "A",
+      "font": "Arial-BoldMT",
+      "size_pt": 12.95
+    },
+    {
+      "text": "B",
+      "font": "Arial-BoldMT",
+      "size_pt": 12.95
+    },
+    {
+      "text": "C",
+      "font": "Arial-BoldMT",
+      "size_pt": 12.95
+    }
+  ],
+  "validation": "passed",
+  "visual_review": "Inspected complete Poppler figure and enlarged B: upper-right Review moved down 1.2 mm and lower-right Review moved right 1.2 mm, clear of both arrows; no clipping or overlap; all other drawing coordinates retained."
+}

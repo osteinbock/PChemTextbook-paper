@@ -1,0 +1,43 @@
+# PChemTextbook-paper: supporting files
+
+Supporting files for the paper *Democratizing textbooks: an agentic-AI workflow creates a Physical Chemistry text in
+days for $400* by Oliver Steinbock (Florida State University). The paper reports how Claude agents (Anthropic) wrote,
+checked and translated an open physical chemistry textbook under one human editor, and how ChatGPT agents (OpenAI)
+reviewed and evaluated it.
+
+The book itself, with its sources, rule files, data registry, compute scripts, working records and ledger, is in its
+own repository: https://github.com/osteinbock/PChemTextbook. This repository holds the records of the process around
+it: diaries, reviews, the evaluation, the similarity screening, the paper's figures and the pilot translations.
+
+## Where to find what the paper reports
+
+| The paper reports | Files |
+| --- | --- |
+| How versions 1 and 2 were planned, written and revised; decisions and pauses | `diaries/Claude_process_diary_v1.md`, `diaries/Claude_process_diary_v2.md` |
+| The German and Spanish translations and the Chinese and Indonesian pilots | `diaries/Claude_process_diary_translations.md`, `diaries/Claude_process_diary_pilots_zh_id.md` |
+| The rule files, data registry, compute scripts, agent roles and prompts | Book repository: `spec/`, `book/registry/`, `book/compute/`, `agents/`, `work/` |
+| The 16 planted errors and the checkers that found them | Book repository: `process_diary.md` and the seeded copies in `work/ch02/02-01/` to `work/ch02/02-03/` |
+| Runs, agent time, tokens and API-equivalent cost of the Claude work | Book repository: `ledger/` and `tools/project_totals.py` |
+| The ChatGPT reviews: sessions, worker hours, tokens and findings | `diaries/GPT_Review_Diary.txt` |
+| The ChatGPT review of version 1 and Claude's point-by-point reply | `reviews/GPT_Review_of_v1_for_Claude.md`, `reviews/Claude_reply_letter_v2.md` |
+| The reviews of the translations, the pilots and the HTML accessibility | `reviews/GPT_German_Language_Audit_*.md`, `reviews/OpenPChem_*.md` |
+| The editor-in-chief's own reviews of the English and German editions | `reviews/HumanReview_112126.txt`, `reviews/GermanEdition_HumanReview_112326.txt` |
+| The similarity screening of selected version 1 passages | `similarity_screening/PChem_V1_Combined_Similarity_Reports.pdf` |
+| The automated quality assessment (Figure 3) | `evaluation/GPT_evaluation_archive_2026-11-28.zip`; open `START_HERE.md` inside |
+| The six errors found by that assessment | Book repository: `KNOWN_ISSUES.md` and issues #1 to #6 |
+| Figures 1 to 3 | `figures/figure1/`, `figures/figure2/` (TikZ source), `figures/figure3/` (data and plotting script) |
+| The Chinese and Indonesian pilot translations | `pilot_translations/` (PDFs); their rule files and term bases are in the book repository under `translations/zh/` and `translations/id/` |
+
+The diaries, reviews and reply letter are redacted copies, with personal, account and planning details removed; each
+redacted file says so in its first line. Commit hashes cited in the diaries refer to the book's earlier
+working history, which is available to editors and reviewers on request.
+
+The evaluation archive reproduces the saved analyses and figures without new model calls. It holds the scoring
+prompt, the assignment packets, every accepted review and the analysis scripts, but not the source books and articles
+that were scored, which are cited by version and page.
+
+## License
+
+Documents, figures and data: Creative Commons Attribution 4.0 International (CC BY 4.0), in `LICENSE-content.md`.
+Scripts: MIT License, in `LICENSE`. The iThenticate reports and short quotations of other works keep their own terms;
+see `LICENSE-content.md`.

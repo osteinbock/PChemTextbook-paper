@@ -1,0 +1,289 @@
+% Selective historical revision: 250 x 120 mm. All type is Arial.
+\input{page_counts.tex}
+\definecolor{Ink}{HTML}{17212B}
+\definecolor{Garnet}{HTML}{85213F}
+\definecolor{Navy}{HTML}{164C6B}
+\definecolor{Teal}{HTML}{247B7A}
+\definecolor{PaleBlue}{HTML}{EAF2F7}
+\definecolor{Foundation}{HTML}{CDD8E1}
+\definecolor{Thermo}{HTML}{D46B83}
+\definecolor{Kinetics}{HTML}{F0B65D}
+\definecolor{Quantum}{HTML}{69ABD0}
+\definecolor{Spectroscopy}{HTML}{69BDA6}
+\definecolor{StatMech}{HTML}{AF95CC}
+\definecolor{DataPages}{HTML}{C3CDD5}
+\definecolor{SolutionPages}{HTML}{E0E6EB}
+\definecolor{OtherPages}{HTML}{A9B9C5}
+\pgfmathtruncatemacro{\PagesTeaching}{\PagesFoundations+\PagesThermo+\PagesKinetics+\PagesQuantum+\PagesSpectroscopy+\PagesStatMech}
+\pgfmathtruncatemacro{\PagesSupport}{\PagesData+\PagesSolutions+\PagesOther}
+\pgfmathtruncatemacro{\PagesTotal}{\PagesTeaching+\PagesSupport}
+\pgfmathtruncatemacro{\PagesSemesterOne}{\PagesFoundations+\PagesThermo+\PagesKinetics}
+\pgfmathtruncatemacro{\PagesSemesterTwo}{\PagesQuantum+\PagesSpectroscopy+\PagesStatMech}
+% Center the support interval at 12 o'clock; 360 degrees represents the book.
+\pgfmathsetmacro{\StartAngle}{90-180*(\PagesSupport/\PagesTotal)}
+\pgfmathsetmacro{\SemesterOneEnd}{\StartAngle-360*(\PagesSemesterOne/\PagesTotal)}
+\pgfmathsetmacro{\SemesterTwoEnd}{\SemesterOneEnd-360*(\PagesSemesterTwo/\PagesTotal)}
+\newcommand{\figuretype}{\fontsize{9.5}{10.8}\selectfont}
+\newcommand{\pietype}{\fontsize{7.3}{8.5}\selectfont}
+\newcommand{\paneltype}{\bfseries\fontsize{13}{14}\selectfont}
+% Circular typesetting without text-along-path grouping or fit-to-path stretch.
+% Arguments: font pt, middle angle, band middle radius mm, direction (+1 CCW,
+% -1 CW), extra letter spacing mm, comma-separated glyphs, colour.
+% Prefix measurements preserve Arial's natural pair spacing. Each character
+% has its own tangent; the centre of its cap height follows the band midpoint.
+\newsavebox{\CircularMeasureBox}
+\newcommand{\CircularLabel}[7]{%
+  \begingroup
+  \def\CircularFont{\sffamily\bfseries\fontsize{#1}{#1}\selectfont}%
+  % TikZ suppresses LaTeX's current font outside a node. Use the identical
+  % Arial Bold face explicitly for measurement boxes in the picture body.
+  \font\CircularMeasureFont="Arial/B" at #1pt
+  \sbox{\CircularMeasureBox}{\CircularMeasureFont H}%
+  \pgfmathsetmacro{\CircularCapHeight}{\the\ht\CircularMeasureBox/1mm}%
+  \pgfmathsetmacro{\CircularRadius}{#3+#4*\CircularCapHeight/2}%
+  \xdef\CircularFullText{}%
+  \xdef\CircularCount{0}%
+  \foreach \CircularGlyph in {#6} {%
+    \xdef\CircularFullText{\CircularFullText\CircularGlyph}%
+    \pgfmathtruncatemacro{\CircularNextCount}{\CircularCount+1}%
+    \xdef\CircularCount{\CircularNextCount}%
+  }%
+  \sbox{\CircularMeasureBox}{\CircularMeasureFont\CircularFullText}%
+  \pgfmathsetmacro{\CircularWidth}{\the\wd\CircularMeasureBox/1mm+(\CircularCount-1)*#5}%
+  \xdef\CircularPrefix{}%
+  \foreach \CircularGlyph [count=\CircularIndex from 1] in {#6} {%
+    \xdef\CircularPrefix{\CircularPrefix\CircularGlyph}%
+    \sbox{\CircularMeasureBox}{\CircularMeasureFont\CircularPrefix}%
+    \pgfmathsetmacro{\CircularPrefixWidth}{\the\wd\CircularMeasureBox/1mm}%
+    \sbox{\CircularMeasureBox}{\CircularMeasureFont\CircularGlyph}%
+    \pgfmathsetmacro{\CircularGlyphWidth}{\the\wd\CircularMeasureBox/1mm}%
+    \pgfmathsetmacro{\CircularDistance}{\CircularPrefixWidth-\CircularGlyphWidth/2+(\CircularIndex-1)*#5-\CircularWidth/2}%
+    \pgfmathsetmacro{\CircularAngle}{#2+#4*\CircularDistance/\CircularRadius*180/pi}%
+    \pgfmathsetmacro{\CircularRotation}{\CircularAngle+#4*90}%
+    \node[anchor=base,rotate=\CircularRotation,font=\CircularFont,text=#7]
+      at (\CircularAngle:\CircularRadius) {\CircularGlyph};%
+  }%
+  \endgroup
+}
+\begin{tikzpicture}[x=1mm,y=1mm,color=Ink,font=\figuretype,
+    every node/.style={inner sep=0pt,outer sep=0pt},
+    flow/.style={-{Stealth[length=2.0mm,width=1.5mm]},line width=1.15pt,draw=Ink},
+    revision/.style={-{Stealth[length=2.0mm,width=1.5mm]},line width=1.15pt,
+      draw=Garnet,densely dotted,line cap=round},
+    audit/.style={-{Stealth[length=2.0mm,width=1.5mm]},line width=1.2pt,draw=Garnet},
+    registryflow/.style={-{Stealth[length=2.0mm,width=1.5mm]},line width=1.15pt,draw=Teal},
+    agent/.style={draw=Navy,line width=1.15pt,fill=PaleBlue,rounded corners=1.0mm,
+      align=center,minimum height=15mm,minimum width=22mm,inner sep=.8mm,font=\bfseries\figuretype},
+    solidagent/.style={agent,fill=Navy,text=white},
+    guidance/.style={draw=Ink,line width=1.05pt,fill=white,align=center,
+      minimum height=6mm,minimum width=23.6mm,text width=22mm,inner sep=.6mm,font=\bfseries\figuretype},
+    stage/.style={draw=Navy,line width=1.15pt,fill=Navy,text=white,rounded corners=1.0mm,
+      align=center,minimum height=16mm,inner sep=.8mm,font=\bfseries\figuretype}]
+\path[use as bounding box] (0,4.5) rectangle (250,-115.5);
+\node[anchor=base west,font=\paneltype] at (0,0) {A};
+\node[anchor=base west,font=\paneltype] at (69,0) {B};
+\node[anchor=base west,font=\paneltype] at (0,-71) {C};
+
+% A: Whole-book allocation. Every level uses the same pages-to-degrees ratio.
+\begin{scope}[shift={(31,-31)}]
+  \xdef\NextAngle{\StartAngle}
+  \foreach \n/\col/\areaname/\labelradius in {
+      \PagesFoundations/Foundation/F/18.4,
+      \PagesThermo/Thermo/Thermo/11.2,
+      \PagesKinetics/Kinetics/Kinetics/13.0,
+      \PagesQuantum/Quantum/Quantum/12.6,
+      \PagesSpectroscopy/Spectroscopy/Spectr./13.0,
+      \PagesStatMech/StatMech/StatMech/13.8} {
+    \pgfmathsetmacro{\EndAngle}{\NextAngle-360*(\n/\PagesTotal)}
+    \pgfmathsetmacro{\MidAngle}{(\NextAngle+\EndAngle)/2}
+    \pgfmathsetmacro{\LabelRotation}{mod(\MidAngle+360,360)}
+    % Keep the baseline on the radial bisector, reversing left-side labels
+    % by 180 degrees for readability without changing their alignment.
+    \pgfmathsetmacro{\LabelRotation}{(\LabelRotation>90 && \LabelRotation<270) ? \LabelRotation-180 : \LabelRotation}
+    \path[fill=\col,draw=white,line width=1.0pt]
+      (0,0) -- (\NextAngle:20.5)
+      arc[start angle=\NextAngle,end angle=\EndAngle,radius=20.5] -- cycle;
+    \node[font=\bfseries\pietype,rotate=\LabelRotation]
+      at (\MidAngle:\labelradius) {\areaname};
+    \xdef\NextAngle{\EndAngle}
+  }
+  \path[fill=Garnet]
+    (\StartAngle:27.3) arc[start angle=\StartAngle,end angle=\SemesterOneEnd,radius=27.3]
+    -- (\SemesterOneEnd:21.3) arc[start angle=\SemesterOneEnd,end angle=\StartAngle,radius=21.3] -- cycle;
+  \path[fill=Navy]
+    (\SemesterOneEnd:27.3) arc[start angle=\SemesterOneEnd,end angle=\SemesterTwoEnd,radius=27.3]
+    -- (\SemesterTwoEnd:21.3) arc[start angle=\SemesterTwoEnd,end angle=\SemesterOneEnd,radius=21.3] -- cycle;
+  \pgfmathsetmacro{\SemesterOneMiddle}{(\StartAngle+\SemesterOneEnd)/2}
+  \pgfmathsetmacro{\SemesterTwoMiddle}{(\SemesterOneEnd+\SemesterTwoEnd)/2}
+  % Optical adjustment: a modestly tighter 20 mm text arc is translated
+  % outward by 4.3 mm. The middle stays at the ring midpoint (24.3 mm),
+  % while Semester 1 receives a slightly stronger bend at unchanged type size.
+  \begin{scope}[shift={(\SemesterOneMiddle:4.3)}]
+    \CircularLabel{9}{\SemesterOneMiddle}{20}{-1}{.12}{S,e,m,e,s,t,e,r,{\space},1}{white}
+  \end{scope}
+  \CircularLabel{9}{\SemesterTwoMiddle}{24.3}{1}{.12}{S,e,m,e,s,t,e,r,{\space},2}{white}
+  % Gray support sectors complete the inner pie. Their upper outer arc repeats
+  % the same boundaries, making the support pages directly comparable by angle.
+  \pgfmathsetmacro{\SupportStart}{\SemesterTwoEnd+360}
+  \xdef\NextAngle{\SupportStart}
+  \foreach \n/\col/\areaname in {
+      \PagesData/DataPages/Data,
+      \PagesSolutions/SolutionPages/Solutions,
+      \PagesOther/OtherPages/Other} {
+    \pgfmathsetmacro{\EndAngle}{\NextAngle-360*(\n/\PagesTotal)}
+    \pgfmathsetmacro{\MidAngle}{(\NextAngle+\EndAngle)/2}
+    \path[fill=\col,draw=white,line width=1pt]
+      (0,0) -- (\NextAngle:20.5)
+      arc[start angle=\NextAngle,end angle=\EndAngle,radius=20.5] -- cycle;
+    \path[fill=\col,draw=white,line width=.8pt]
+      (\NextAngle:34.3) arc[start angle=\NextAngle,end angle=\EndAngle,radius=34.3]
+      -- (\EndAngle:28.3) arc[start angle=\EndAngle,end angle=\NextAngle,radius=28.3] -- cycle;
+    \xdef\NextAngle{\EndAngle}
+  }
+  % All upper labels share the same circular cap-height centreline. Explicit
+  % per-character tangents remove flat letter pairs and unequal curvature.
+  \pgfmathsetmacro{\DataEnd}{\SupportStart-360*(\PagesData/\PagesTotal)}
+  \pgfmathsetmacro{\SolutionsEnd}{\DataEnd-360*(\PagesSolutions/\PagesTotal)}
+  \pgfmathsetmacro{\DataMiddle}{(\SupportStart+\DataEnd)/2}
+  \pgfmathsetmacro{\SolutionsMiddle}{(\DataEnd+\SolutionsEnd)/2}
+  \pgfmathsetmacro{\OtherMiddle}{(\SolutionsEnd+\StartAngle)/2}
+  \CircularLabel{8}{\DataMiddle}{31.3}{-1}{.15}{D,a,t,a}{Ink}
+  \CircularLabel{8}{\SolutionsMiddle}{31.3}{-1}{.25}{S,o,l,u,t,i,o,n,s}{Ink}
+  \CircularLabel{7}{\OtherMiddle}{31.3}{-1}{0}{O,t,h,e,r}{Ink}
+\end{scope}
+
+% B: Wider main chain; language feedback uses separate, orderly routes.
+% The dates retain the panel-letter baseline while the diagram moves down.
+\foreach \stagex/\durationlabel in {100/{Day 2–5},136/{11–12},182/{13–14},230/{15}} {
+  \node[anchor=base,font=\bfseries\fontsize{9}{10}\selectfont]
+    at (\stagex,0) {\durationlabel};
+}
+\begin{scope}[shift={(0,-2.5)}]
+\node[stage,draw=Ink,fill=white,text=Ink,minimum width=17mm] (plan) at (78,-31)
+  {Planning};
+\node[stage,minimum width=14mm] (vone) at (100,-31)
+  {{\fontsize{11}{12}\selectfont v1}\\[1.3mm]Sprint};
+\node[stage,minimum width=14mm] (vtwo) at (136,-31)
+  {{\fontsize{11}{12}\selectfont v2}\\[1.3mm]Sprint};
+\node[stage,minimum width=18mm] (vthree) at (182,-31)
+  {{\fontsize{11}{12}\selectfont v2.1}\\[1.3mm]Sprint};
+\node[stage,minimum width=20mm] (vfour) at (230,-31)
+  {{\fontsize{11}{12}\selectfont v2.1.1}\\[1.3mm]Update};
+\draw[flow] (plan.east) -- (vone.west);
+\draw[audit] (vone.east) -- (vtwo.west);
+\node[font=\bfseries\fontsize{8.5}{9.5}\selectfont,text=Garnet] at (118,-26) {Review};
+% The pause marker interrupts this connector; the six-day interval contains
+% review/preparation while sprint work waited for the weekly quota reset.
+\path[fill=white] (118,-31) circle[radius=1.4];
+\path[fill=Garnet] (117.25,-32.1) rectangle (117.75,-29.9);
+\path[fill=Garnet] (118.25,-32.1) rectangle (118.75,-29.9);
+\draw[draw=Garnet,line width=.7pt,dash pattern=on 1.5pt off 1.3pt]
+  (118,-33) -- (118,-46);
+\node[align=center,text=Garnet,font=\bfseries\fontsize{8.5}{9.5}\selectfont]
+  at (118,-51) {Weekly quota\\[.6mm]6 days};
+\draw[flow] (vtwo.east) -- (vthree.west);
+\draw[audit] (vthree.east) -- (vfour.west);
+% English, German and Spanish all continue toward a common future edge.
+\draw[flow] (vfour.east) -- (248,-31);
+\node[font=\bfseries\fontsize{8.5}{9.5}\selectfont,text=Garnet] at (205.5,-27.2) {Review};
+
+% German began from v2; its reading of English also fed the 2.1 changes.
+\node[guidance,draw=Navy,fill=white,minimum width=12mm,text width=10.5mm,
+      minimum height=6mm,font=\bfseries\fontsize{8.5}{9.5}\selectfont] (depilot) at (162,-8) {Pilot};
+\node[agent,minimum width=32mm,minimum height=6mm,
+      font=\bfseries\fontsize{9}{10}\selectfont] (german) at (222,-8) {German};
+\draw[flow] (vtwo.north) -- (136,-8) -- (depilot.west);
+\draw[flow] (depilot.east) -- (german.west);
+\draw[flow] (german.east) -- (248,-8);
+\draw[revision,rounded corners=1mm] (german.south)
+  -- (222,-18) -- (182,-18) -- (vthree.north);
+\node[anchor=east,text=Garnet,font=\bfseries\fontsize{8.5}{9.5}\selectfont,fill=white,inner sep=.5mm]
+  at (218.5,-15) {Translation feedback};
+
+% Spanish pilot precedes the 2.1 release; the full run branches from 2.1.
+\node[guidance,draw=Navy,fill=white,minimum width=12mm,text width=10.5mm,
+      minimum height=6mm,font=\bfseries\fontsize{8.5}{9.5}\selectfont] (espilot) at (162,-54) {Pilot};
+\coordinate (espilotbranch) at (150,-31);
+\path[fill=Ink] (espilotbranch) circle[radius=.4];
+\draw[flow] (espilotbranch) -- (150,-54) -- (espilot.west);
+% Pilot stays in the v2-to-2.1 interval; its short L-return leaves the
+% area directly beneath 2.1 clear. Point-review feedback stays vertical.
+\draw[revision,rounded corners=1mm] (espilot.east) -- (176,-54) -- (176,-39);
+\node[agent,minimum width=32mm,text width=30mm,minimum height=9mm,
+      font=\bfseries\fontsize{9}{10}\selectfont] (spanish) at (222,-54)
+  {Spanish\\[.4mm](point, comma)};
+\draw[flow] (187,-39) -- (187,-54) -- (spanish.west);
+\draw[flow] (spanish.east) -- (248,-54);
+\draw[revision] (230,-49.5) -- (vfour.south);
+\node[anchor=east,font=\bfseries\fontsize{8.5}{9.5}\selectfont,text=Garnet,fill=white,inner sep=.3mm]
+  at (227.7,-44.5) {Review};
+\end{scope}
+
+% C: Separate source boxes, with a common bus into the orchestrator.
+% Seven real source groups. Structure stays within Formatting and Outline.
+\begin{scope}[shift={(0,-8)}]
+\foreach \yy/\id/\label/\boxheight in {
+    -66.9/projectrules/{Project rules}/4.3,
+    -72.5/voice/Voice/4.3,
+    -78.1/style/Style/4.3,
+    -83.7/formatting/Formatting/4.3,
+    -91.4/figures/{Figures \&\\accessibility}/8.5,
+    -99.1/notation/Notation/4.3,
+    -104.7/outline/Outline/4.3} {
+  \node[guidance,minimum width=28.4mm,text width=26.8mm,minimum height=\boxheight mm,
+        inner sep=.35mm,font=\bfseries\fontsize{9}{10.2}\selectfont]
+    (\id) at (17.4,\yy) {\label};
+  \draw[draw=Ink,line width=1.05pt] (\id.east) -- (34.2,\yy);
+}
+\draw[draw=Ink,line width=1.05pt] (34.2,-66.9) -- (34.2,-104.7);
+\node[solidagent,minimum height=12mm,minimum width=22mm] (orch) at (54,-88) {Orchestrator};
+\draw[flow] (34.2,-88) -- (orch.west);
+
+\draw[draw=Navy,line width=1pt,rounded corners=1.2mm]
+  (74.5,-78.5) rectangle (99.5,-97.5);
+\foreach \yy/\id/\label in {-82/wone/{Writer 1},-88/wtwo/{...},-94/wn/{Writer N}} {
+  \node[agent,fill=white,minimum height=5.2mm,minimum width=22mm,inner sep=.5mm,
+        font=\bfseries\fontsize{9}{10}\selectfont] (\id) at (87,\yy) {\label};
+  \draw[flow] (orch.east) -- (\id.west);
+}
+
+\node[solidagent,minimum height=13mm,minimum width=48mm] (checks) at (109,-68.5)
+  {Checker agents\\[.7mm]
+   {\fontsize{8.2}{9.2}\selectfont Science · Numbers · Style}\\[.3mm]
+   {\fontsize{8.2}{9.2}\selectfont Pedagogy · Build/accessibility}};
+\foreach \id/\yy in {wone/-82,wtwo/-88,wn/-94} {
+  \draw[line width=1.15pt] (\id.east) -- (104,\yy);
+}
+\draw[flow] (104,-94) -- (104,-75);
+\node[agent,minimum height=12mm] (editor) at (122,-88) {Section\\editor};
+\draw[flow] (122,-75) -- (editor.north);
+\node[agent,minimum height=12mm] (chapter) at (156,-88) {Chapter\\editor};
+\draw[flow] (editor.east) -- (chapter.west);
+\draw[revision] (chapter.south) -- (156,-101) -- (129,-101) -- (129,-94);
+\node[solidagent,draw=Garnet,fill=Garnet,minimum height=9mm,minimum width=54mm]
+  (human) at (175,-69) {Human \& ChatGPT Review};
+\draw[flow] (chapter.north) -- (156,-73.5);
+\node[agent,draw=Ink,fill=white,minimum height=12mm,minimum width=15mm] (gate) at (183,-88) {Gate};
+\draw[flow] (183,-73.5) -- (gate.north);
+\node[solidagent,minimum height=12mm,minimum width=22mm] (assembly) at (207,-88) {Orchestrator};
+\draw[flow] (gate.east) -- (assembly.west);
+% All review/revision returns use the same red dotted style.
+\draw[revision] (human.west) -- (138,-69) -- (138,-58) -- (17.4,-58) -- (projectrules.north);
+\draw[revision] (editor.south) -- (122,-101) -- (102,-101) -- (99.5,-97.5);
+
+\node[solidagent,draw=Teal,fill=Teal,minimum height=7mm,minimum width=28mm]
+  (registry) at (58,-102.5) {Registry agents};
+\draw[registryflow] (54,-99) -- (orch.south);
+\draw[registryflow] (registry.east) -- (87,-102.5) -- (87,-97.5);
+
+% The finished textbook/website sits on the main authoring flow.
+\draw[flow] (assembly.east) -- (224,-88);
+\path[draw=Navy,fill=white,line width=.9pt] (226.1,-85.7) rectangle (231.6,-91.5);
+\path[draw=Navy,fill=PaleBlue,line width=.9pt] (225,-84.5) rectangle (230.5,-90.3);
+\foreach \yy in {-86.2,-87.6,-89} {
+  \draw[draw=Navy,line width=.6pt] (226.1,\yy) -- (229.4,\yy);
+}
+\node[anchor=west,align=left,font=\bfseries\fontsize{9}{10}\selectfont] at (234,-88)
+  {Textbook\\[.3mm]+ website};
+\end{scope}
+\end{tikzpicture}

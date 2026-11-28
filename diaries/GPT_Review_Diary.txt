@@ -1,0 +1,1184 @@
+Redacted copy: personal, account and planning details removed.
+
+OpenPChem review diary - current working copy
+Updated 2026-11-25T11:45:48-05:00
+
+The historical GPT diary below is reproduced verbatim from the protected paper-folder copy. New retrospective entries and verified runtime accounting follow it. Neither that original nor Claude's diary was edited.
+
+=== HISTORICAL GPT DIARY, PREPARED NOVEMBER 18, 2026 ===
+
+OpenPChem V1 book-review diary — edited copy for Claude Times are Eastern (EST,
+UTC−05:00 for this review). Prepared November 18, 2026 from the original process
+diary. This copy retains discussions, actions, evidence, and limitations concerning
+the textbook review. Historical timestamps and interim findings are retained; later
+entries record corrections and changes in severity. The original diary and frozen
+review records are preserved separately. The editorial deliverables for Claude are
+in Review Run.
+
+2026-11-15 23:32 EST | Planning history recorded retrospectively
+The planned review grew from a broad errata pass into checks of scientific accuracy,
+teaching quality, notation and US English, layout, accessibility, and sampled
+student work. The workflow uses one frozen edition, one owner per check, separate
+evidence and coverage, and independent two-stage verification. The 200 sentence and
+100 subsection-flow limits are book-wide ceilings. Three independent critiques
+tested the plan. We adopted the student-material first pass and the end-to-end pilot
+timing. Follow-up on Claude's revisions stays in the existing response cycle.
+Claude's launch input corrected the Part I–V bridge, identified fixed specs and the
+registry, replaced the indexing role with build artifacts, and requested
+machine-readable issue records. The author chose one review run after the full book
+was available, planned for delivery within 24 hours.
+
+2026-11-15 23:24 EST | Intake and pilot preparation began
+The author reported completing V1. The frozen 630-page release matched the source tree's
+book_print.pdf by SHA-256. Fixed specifications, the LaTeX .aux and log, the
+registry, and chapter scripts were read in place.
+
+2026-11-15 23:27 EST | Initial assignments recorded
+Two fresh verifiers received student-facing packets for P1.16 and P25.15 with the
+published answers withheld. A third reviewer began the independent description-first
+figure sample. The blind reports were saved before the official solutions were
+disclosed. The two verifiers then took the Part I and Part V scientific review
+batches after recording their pilot results.
+
+2026-11-15 23:30 EST | Build and document screen checkpoint
+Extracted all 630 PDF pages for search and linked 1,943 LaTeX labels to frozen PDF
+pages. Text extraction is search coverage. The record of close reading, rendered
+inspection, and calculations is tracked separately.
+
+2026-11-15 23:32 EST | Pilot evidence and first export checkpoint
+Both independent solves reproduced the printed numerical results. For P1.16, the
+first comparison traced a quantity labeled measured to the reference equation of
+state used in the registry and section script. The initial issue log has four
+confirmed findings from the front/back matter and the focused Part I–V check. The
+live batch reports and issue log are being saved while the review continues.
+
+2026-11-15 23:40 EST | Broader review screen
+Matched all 922 practice and challenge labels against both the source and the
+printed solution appendix. Screened all 28 chapter openers, screened the ten Part II
+section Key ideas, and performed selected close checks in Part II. The Part I and
+Part V reviewers turned up source-supported scientific issues and the accessibility
+reviewer had completed 24 chapter samples. Priorities for the next batch are the
+remaining accessibility descriptions, quantum mechanics, and spectroscopy.
+
+2026-11-15 23:50 EST | Accessibility and cross-semester checks
+Finished one description-first figure comparison in each of 28 chapters. The page
+reviewer also inspected 18 pages at reading size and found a shared exercise-label
+overlap. Seven blind homework solves, spanning Parts 0–V, had been compared with the
+printed solutions. Independently checked arithmetic largely agreed. Clauses that
+overstate a model's range and explanations of what a measurement means are more
+consequential than the rounding cases. Two quantum science batches and a focused
+prose and teaching batch were still active.
+
+2026-11-16 00:06 EST | First handoff draft validated
+The first Claude handoff draft and import log capture 56 findings (5 error, 38
+should-fix, 13 suggestion). Checked all issue IDs and fields, the handoff links, and
+the quote excerpts against the PDF, including the two excerpts in its accessibility
+tags. The coverage record names the evidence and the extent of each check. All 101
+numbered section Key ideas and all 28 chapter openers were screened. The deeper
+checks included nine independent homework or transfer solutions, one figure long
+description per chapter, and independent verification of three claims about quantum
+measurement, hydrogen spin weights, and transition-state theory. The print-side
+registry and section scripts supplied numeric provenance.
+
+2026-11-16 00:07 EST | Coverage audit and targeted follow-through
+Compared the completed batches with the planned role briefs before delivery. Added
+targeted checks of fixed notation and distinctive titles, repeated prose patterns
+and chapter voice, and missing teaching steps within existing sections. Began
+screening the main-text pages for conspicuously short columns and float-placement
+leads. These checks use the same frozen V1.
+
+2026-11-16 00:10 EST | Main-text layout and language follow-through
+Ranked the last occupied row in each column of 503 pages and cross-matched 267
+numbered figures and tables with their mentions. The largest right-side gaps were at
+chapter or semester endings. Reading-size renders confirmed two placements worth
+addressing, for the ethanol NMR spectrum and the first use of the van der Waals
+constants. A wider American English spelling screen returned two hits in cited
+titles and headings, both kept as printed.
+
+2026-11-16 00:18 EST | Review and handoff closed
+Closed all 23 registered assignments on the frozen V1 release. The Claude handoff
+and JSON log contain 73 findings (5 error, 49 should-fix, and 19 suggestion). The
+last passes added cross-chapter notation problems, repeated explanations that change
+meaning, and concrete missing teaching steps within the existing topics. The
+two-stage checks confirmed the quantum degeneracy issue, the hydrogen spin weight,
+and the saddle argument. Verified sequential issue IDs, eight import fields, quote
+anchors, handoff links, and the fingerprint of the original PDF. The coverage record
+links all batch reports, including the independent stages and sampling limits.
+
+2026-11-16 00:22 EST | Reopened the review on the same frozen V1
+The 73-item handoff is interim. It retains its stable issue IDs.
+The review now assigns every numbered section for body-text close reading, expands
+independent exercise checks, and screens rendered pages across the whole book.
+Coverage and evidence are saved as work proceeds.
+
+2026-11-16 00:50 EST | Close reading and broader exercise verification
+Completed 63 numbered sections in Chapters 0–16, including body prose, equations,
+examples, and targeted visual checks. Main-text readers are on Chapters 17–27. The
+rendered review covered all 630 pages at overview size and checked 16 leads and
+related pages at reading size. Solved and compared 34 additional exercises, one
+Practice and one Challenge for each chapter through Chapter 16. The issue log now
+has 161 records. Cross-linked related findings on equilibrium roots, state
+assumptions, and inconsistent numeric provenance under existing IDs. New
+high-priority corrections include AgCl speciation, sucrose relaxation, and complex
+interference amplitudes. Fresh verification is next.
+
+2026-11-16 01:16 EST | Evidence checks before final reconciliation
+All 101 numbered sections have a close-reading record. The independent exercise
+sample is now 65 tasks, including one additional Practice and one additional
+Challenge in every chapter. In the second verification wave, fresh reviewers
+recorded ten answers before seeing the frozen passages. Checked 56 actual figure
+alternatives through the PDF structure tree and sampled 14 MathML formulas. One
+grouped-script problem affects several delimited expressions. The initial validator
+attempt timed out at its own short checkpoint. Running veraPDF 1.30.4 with the
+project’s Java 21 runtime completed with zero failed PDF/UA-2 profile checks. The
+exact validator XML is in the batch reports. Six appendix lookup routes and the
+front matter were also checked. The two exercise-set scans and final handoff checks
+continue.
+
+2026-11-16 01:23 EST | Final V1 handoff verified and closed
+The same frozen edition was used throughout. The two semester-specific exercise-set
+audits screened and paired all 922 prompts. A separate sample of 65 exercises and
+transfer tasks was independently solved and compared. All 101 numbered sections have
+a completed close-reading record. Four verification batches independently tested 13
+selected claims. The final import has 223 findings (14 error, 149 should-fix, 60
+suggestion). Existing IDs were retained and recurring issues were consolidated for
+the chapter editors. Verified the eight import fields, unique IDs, PDF quote
+anchors, local links, closed assignments, validator XML, and unchanged PDF hash. The
+final Claude handoff supersedes the interim one. This diary remains a separate
+process record.
+
+2026-11-16 07:56 EST | Full findings added to the Claude handoff
+The author found that the handoff opened as a brief overview and that reading the
+individual findings required opening the machine-readable issue log. Added all 223
+entries to the same handoff, with a jump link for each severity. Each entry includes
+its stable ID, location, excerpt, evidence and proposed correction. Checked the
+Markdown against the unchanged JSON and confirmed that all 14 errors, 149 should-fix
+items and 60 suggestions appear exactly once. This expanded the handoff to show
+every finding directly.
+
+2026-11-16 08:25 EST | Claude feedback and rankings
+Retained all 223 issue IDs. Ranked 30 by student impact and checked their source
+labels against the build map. Confirmed the Chapter 21 scope in the packet and
+editor log. Moved PC-034, PC-168 and PC-184 to should-fix and PC-191 to error after
+checking the nitrogen-15 case in the source. PC-006 remains an error. The log now
+has 12 errors, 151 should-fix items and 60 suggestions. Recorded Claude's HTML audit
+separately from our checks and left a screen-reader sample open. The frozen
+manuscript was not edited.
+
+2026-11-16 08:30 EST | Review paused pending author approval
+The author reserved ranking and compilation for the continuation and requested that
+the full review resume only with their go-ahead. The review
+remains paused.
+
+2026-11-16 10:15 EST | Resumed the frozen V1 review at the author's cue
+Preserved the 223-record
+baseline and prior reports. The next wave examines published Challenge solutions at
+greater depth than the prompt screen and samples table header semantics in the
+tagged PDF. Claude's scope, severity, locator and minimal-fix feedback now applies
+to all new reviews. Reconcile the top 30 after the new evidence is checked.
+
+2026-11-16 10:31 EST | Frozen PDF accessibility and navigation checks
+Verified actual column markup in all 78 numbered tables and documented four missing
+row-header associations as PC-224. Checked 922 reverse exercise links and recorded
+the missing forward links as PC-225. The MathML scan extended PC-212 across the main
+text and solutions. Candidate counts describe the encoded structure. No
+screen-reader session was run. Work continues.
+
+2026-11-16 10:37 EST | Challenge solutions reconciled and independent comparison saved
+Covered all 265 Challenge texts and answers, reusing the earlier independent record
+when available. V05 saved and compared four fresh derivations. Folded the rotor
+rounding and isotope-interpretation repeats into existing IDs. Canonical log now
+contains 256 records, including 16 errors. No book source was edited.
+Practice-solution comparisons are in progress across all chapters.
+
+2026-11-16 11:08 EST | Full solution comparison and deeper PDF checks checkpoint
+All 922 printed Practice and Challenge items have a matched solution-quality
+comparison or prior independent result. All 44 numbered derivations had a
+decisive-step test or reused proof. All 194 figure descriptions were compared with
+figures and captions. V06 confirmed five harder rules independently. Consolidated
+common-geometry, activity-endpoint, radiative selection and figure-provenance
+repeats. The canonical log has 330 records, 22 errors. The three bounded student
+transfer checks are continuing.
+
+2026-11-16 11:34 EST | Transfer, numerical reproduction, and priority checkpoint
+Completed twenty student-use paths, eight within each semester and four between
+Thermodynamics and Statistical mechanics. Reconciled all 102 worked example
+follow-on prompts and bracket answers. All 101 section generators reproduced their
+numeric source from saved inputs (18,461 values), plus 154 figure CSVs and 157
+rendered figure source files. This verified reproducibility without using it as
+evidence of formula correctness. V07 independently tested entropy production,
+two-site exchange, graphite activity and image projection. The updated handoff has a
+current Top 30 and all 350 canonical findings. All new review artifacts were saved
+separately from the book. The final main example, data lookup, and tagged-order
+comparisons are being reconciled.
+
+2026-11-16 11:40 EST | Continuation deliverables verified and saved
+The frozen release and matching build PDF still have the intake SHA-256. The handoff
+contains all 363 records (22 error, 246 should-fix, 95 suggestion) and 30 unique
+ranked student-impact rows with working local issue links. All 102 main worked
+examples and all 102 follow-on questions now have reconciled ledgers. The last data
+work tested 16 lookups. The last PDF structure check sampled 37 logical reading
+sequences and verified specific table and figure placements for revision. No HTML or
+actual screen-reader session was performed. The coverage record names those limits.
+The earlier handoff records and review evidence were retained. Author source was
+read only.
+
+2026-11-16 12:16 EST | Second independent wave compared and third wave underway
+The author asked for deeper independent verification at 11:45. B11–B13 contributed
+56 sealed, compared attempts and B21–B23 contributed 84 more. Of the 140, 139 were
+fully solvable from the available student inputs. The quantitative part of P11.5(b)
+lacks numerical figure scales. V10 separately reconstructed the hidden model and
+verified the intended saddle coordinates. The current canonical log has 379 records,
+including 23 errors. The new calculation-facing error labels an excitation rate as a
+rate density in C23.7(d). V08–V10 have 16 independent main-text checks using new
+methods. B31–B33 prioritize additional Challenges and are still being solved.
+
+2026-11-16 12:40 EST | First three remaining Challenge batches compared
+B31–B33 added 84 compared exercises. B41, B43 and B45 added 58 more, including an
+exact coupled check on C10.14. The cumulative figures are 282 new compared
+independent attempts and 345 exact numbered attempts including the 63 original
+records. Of these, 199 are Challenges. The final 66 Challenge questions are assigned
+to B42, B44 and B46. Separate packets cover the 511 remaining Practice questions,
+102 worked-example follow-ons, and 32 neutral main-text tests. The full canonical
+handoff now contains 387 issue records.
+
+2026-11-16 12:59 EST | All Challenge comparisons reached
+B41–B46 compared the final 124 unique Challenge questions, giving 65 agreements, 12
+minor precision differences and 47 fix cases, many already in the issue log.
+Together with prior attempts, all 265 Challenge questions have independently
+attempted solutions and published-answer comparisons. B51–B53 added the first 81 of
+the remaining Practice items, bringing the exact numbered total to 492. No
+additional unresolved student inputs have been reported in these waves. The V11–V13
+main-text answer sets were sealed before revealing the 32 matching textbook
+passages. V15 separately recomputed four Part I–V statistical mechanics connections.
+The canonical log currently contains 390 records.
+
+2026-11-16 13:27 EST | Worked-example follow-ons and main-text comparison complete
+The 102 independent “Your turn” checks are sealed and compared. They give 78
+agreements, 6 precision differences, and 18 cases with wording or answer fixes.
+Three keys omit a requested part. V11–V13 have compared all 32 neutral model tests
+against the frozen book. One confirmed wording edit limits the two-temperature
+Carnot statement to fixed-temperature reservoirs. V16 found about 41% of nitrogen’s
+classical vibrational heat-capacity contribution at 1000 K, even before k_B T
+reaches one third of its gap. A18 inspected all 22 pages that share a section
+opening with a previous section’s figure and identified a short STM box whose
+closing text crosses the column break. The review now has 627 exact numbered
+exercise attempts and 404 canonical issues. The remaining independent Practice
+batches continue.
+
+2026-11-16 13:56 EST | All numbered homework checked
+The exact ledger now covers all 657 Practice and 265 Challenge exercises. The
+original results cover 63 numbered problems and two teaching transfer tasks. The
+continuation added 859 sealed attempts and answer comparisons: 572 agree, 99 have
+precision differences, and 188 need a wording, data or solution fix. The exercise
+IDs are unique. P11.5(b) has one numerical subpart that cannot be determined from
+the student figure. The intended distances are consistent with the separately
+reconstructed model. B65 used the installed Psi4 1.11 to run both Chapter 20
+listings and the alternate basis calculation. All three ran and reproduced the
+benchmark results. The B69 comparison found that P27.11 calls the square root of a
+reduced-mass ratio the ratio itself.
+
+2026-11-16 14:08 EST | Frozen V1 handoff verified
+Rechecked the retained error ratings against adjacent source and the agreed
+scientific scope. The C23.7(d) rate density is dimensionally correct under the
+section's prior definition and is now a wording fix. Tested six selected ranked
+fixes at the place where the student first uses the rule. The cross-semester
+vibrational heat-capacity finding and the unscaled P11.5 figure entered the Top 30.
+Screened 28 chapter openers for voice across transitions and inspected short
+teaching-box fragments in the released page layout. The final archive contains 431
+findings: 23 errors, 275 should-fix items, and 133 suggestions. Checked all 30 rank
+links, all issue anchors and report links, all 922 exercise IDs, and the new packet,
+attempt, and key checksums and answer page numbers. The release and book_print.pdf
+still match the intake checksum.
+
+2026-11-16 15:25 EST | Additional frozen V1 review resumed
+The user asked to continue the whole-book review. The release hash still matches the
+intake edition. The 431-finding handoff is the baseline. Assigned independent checks
+of transfer and model conditions within each semester, and a separate evidence and
+data-provenance review. The coordinator is expanding the audit of PDF links and
+logical order from the prior samples to the actual destination and structure trees.
+
+2026-11-16 15:55 EST | Whole-book navigation and dedicated copyediting
+A20 read every PDF page and checked all 1,943 mapped named destinations. All 194
+numbered figures and 78 tables are collected after the index in the logical tag
+order. The linking targets for 930 figure and table references are correct. Nine
+breakable example or derivation boxes have destinations one page before their
+visible titles. The installed LaTeX source exposes float/here for a controlled later
+build trial.
+
+V21 and V22 independently checked 25 transfer routes across the two semesters. V23
+traced 15 claims about measurements and validation. The new equilibrium error is
+that ideal-gas compression with zero net gas stoichiometric change leaves the
+reaction quotient unchanged. The oxygen separation question needs a specified
+product model. It is rated should-fix because the answer itself states a pure
+product.
+
+The sentence screen covered 415 ranked passages from all chapters and sampled back
+matter. The original copyedit sets and the first Semester 1 equation audit now
+contribute 84 standalone sentence edits plus one standalone caption, with three
+edits consolidated under prior issue IDs. This checkpoint has 533 canonical issues.
+The first Semester 2 equation audit and the further student-input and Part I–V
+checks remain in progress.
+
+2026-11-16 16:07 EST | Additional frozen V1 handoff verified
+Completed the first-equation check in all 28 chapters. The 84 distinct sentences
+flagged specifically for awkwardness or length include 24 awkward only, 35 overlong
+only, and 25 both. The issue log also contains one standalone caption from that
+screen and 13 additional Semester 2 explanations at the first equation. Three edits
+were integrated into existing records after a sample adjudication.
+
+Checked 24 additional student source routes across both semesters and seven
+numerical Part I–V transfers. Read all 22 explicit narrative citation pairs from
+Part V to Part I, which have 35 mentions. The translational energy comparison in
+Section 25.4 can identify beta independently by keeping it free in the Gaussian
+state sum. The argon and iodine comparisons were reproduced under changed input
+conventions.
+
+The updated handoff contains 553 records: 24 errors, 287 should-fix items, and 242
+suggestions. This adds 122 records to the 14:08 archive. The final Top 30 includes
+the all-book PDF tag ordering and the ideal-gas pressure rule. Revalidated the
+canonical fields, stable anchors, report links, all 30 priorities, and the 922
+unique independent exercise records. A rebuilt accessibility trial and live
+screen-reader behavior remain open.
+
+2026-11-16 17:22 EST | Frozen PDF review resumed
+The 16:07 files are the last reconciled checkpoint: 553 findings, 24 errors, and 84
+sentences edited for awkwardness or length. Of these sentences, 49 are awkward,
+including 25 that are also overlong.
+
+New assignments cover the teaching claims inside the Common misconception boxes in
+both semesters and a fresh, contextual sentence sample across both semesters. The
+earlier short-fragment box check was about layout. The new sentence selections
+exclude the first ranked sample wherever a passage can be matched. Reviewers will
+check the existing issue IDs before recommending corrections and save the evidence
+separately before merging.
+
+2026-11-16 17:40 EST | Common misconception claims checked
+Read all 101 Common misconception boxes as instructional claims, 49 in Semester 1
+and 52 in Semester 2.
+
+2026-11-16 17:51 EST | Expanded evidence merged
+The revised checkpoint has 630 canonical issues: 25 errors, 307 should-fix items,
+and 298 suggestions. The two sentence batches add 59 distinct edits. The running
+total is 143 sentences with clarity or length issues: 60 awkward only, 39 overlong
+only, and 44 both. Cross-checked all new quote anchors in the frozen page text,
+shortening math-rich anchors where needed and retaining the full text in the
+supporting reports.
+
+V33 independently solved and sealed four neutral cases before comparing the book.
+The NO standard-state wording moved to should-fix because the adjacent prose
+correctly conditions direction on actual composition. The transferable drug-label
+half-life rule remained an error. V35 also recomputed all 20 Semester 2 Quick
+examples, with three new edits and guard-digit extensions. Chapter-summary and
+remaining Quick example checks continued on the same source. The frozen PDF hash was
+checked again.
+
+2026-11-16 18:14 EST | Chapter summaries and complementary PDF checks
+The integrated checkpoint has 660 issues and 25 errors. Checked the 101 generated
+chapter-summary items against their source Key ideas and main models. V40
+independently sealed and tested the Gibbs partial derivatives, third-law
+integration, transition-state barrier and population-vector combinatorics. In the
+full 7000-molecule vibrational example, two close population vectors each have more
+than 99.78% of the mode's multiplicity. The independently reproduced figure sums
+over those configurations and teaches the correct concentration of population
+fractions.
+
+Completed arithmetic and model checks on all 47 Quick examples, original source
+checks on eight A look back boxes, and a read of 70 forward-reference mentions on 60
+within-semester paths. PDF checks included all 136 outline entries, 168 external URI
+annotations, and the interior bottom regions of 441 pages followed by reading-size
+checks. The final source merge keeps the issue IDs and existing source files.
+
+2026-11-16 18:21 EST | Application and figure checks complete
+Inventoried all 47 In practice boxes and saved exact claims, calculations, and
+verified source routes. The clearest error is the omitted feeding fraction in the
+technetium-generator atom ratio. V42 independently recomputed the late ratio and
+timing. The experimental peaks and absolute and normalized quantities are kept
+distinct. Eighteen column-width figures were rendered in grayscale, yielding one new
+marker-occlusion finding. The structural operand check reached 3745 MathML fraction,
+root, accent, or limit elements and found no missing immediate operands.
+
+2026-11-16 18:25 EST | Canonical handoff checkpoint and QA
+Saved 681 findings, with 26 errors, 345 should-fix items, and 310 suggestions.
+Refreshed the 30 ranked student-impact priorities and reconciled related changes
+across Gibbs energy, AgCl, hydrogen spin weights, and transition-state theory. V42
+confirmed the technetium ratio and the OCS structure limitation before comparing the
+printed wording. The validation script matched every issue and ranked anchor to the
+handoff, checked all 922 numbered exercise records and 102 worked-example
+follow-ons, and confirmed the frozen PDF hash.
+
+2026-11-16 18:27 EST | Final Math note pass
+Started three nonoverlapping checks of the 177 Math notes across both semesters.
+These units are distinct from the 44 numbered derivations and earlier comparisons at
+the first equations. The scope is the mathematical condition or rule that a student
+carries from the short note into the surrounding example. A separate PDF span census
+found all 177 labels, including the two missed by the earlier frame detector.
+
+2026-11-16 18:43 EST | Mathematical teaching notes reconciled
+The three readers checked 84, 53, and 40 notes and their immediate applications.
+Merged 23 new findings and supplemental evidence on existing issues. Each new anchor
+was checked against the frozen PDF. The handoff now contains 704 findings, including
+26 errors, 356 should-fix items, and 322 suggestions. The ranked 30 remain linked.
+Confirmed the full exercise and worked-example counts and PDF hash. Started a
+focused cross-check of the Arrhenius intercept in Section 11.1 against the matching
+activation-entropy calculation in 27.2.
+
+2026-11-16 18:46 EST | Activation-entropy transfer check
+V46 verified the ordinate for the solution model and traced the gas-phase prefactor
+to the JPL evaluation. An independent tangent at 298 K reproduced the printed gas
+estimate within 0.04 J/(mol K). Added the related location and a short wording
+revision to PC-688. The record retains the exact source anchors and the evaluated
+models.
+
+2026-11-16 18:54 EST | HTML sample and final handoff check
+Inspected five figure descriptions and sampled MathML in the matching 241-page local
+web build. The sampled figures kept their captions and descriptions with the chapter
+text. Found 11 misassociated isotope prescripts on seven pages and confirmed the
+source-level correction in a small LaTeXML 0.8.8 build. Logged a common
+caption-placement issue across 194 figures. Live screen-reader verification and
+validation of rebuilt editions remain open. The existing axe and reflow results in
+the handoff come from Claude's audit.
+
+Saved 705 findings with 26 errors, 356 should-fix items and 323 suggestions. The top
+30 link to the complete records. Verified all 922 numbered exercise IDs, 102
+independent worked-example follow-ons, 177 Math notes and the frozen PDF hash. The
+143 explicitly flagged awkward or overlong sentences are prose. One long caption has
+a separate flag.
+
+2026-11-16 19:56 EST | Additional review authorized
+The author asked for another ten hours of review on frozen V1. Preserved the
+705-finding handoff, issue log and coverage record in an edition checkpoint. Began
+distinct checks of the scientific content of the numbered tables and of the
+student's exercise and navigation paths in the local web edition. Existing PDF
+reading-order and table tag checks remain available as evidence for comparison.
+
+2026-11-16 20:09 EST | First evening continuation checkpoint
+The print index census compared all 872 final marks with all 872 generated page
+references and the released links. Four entries carry their previous page numbers
+and lead a page before their definitions. The web figure asset check matched all 194
+figures, 154 CSV disclosures and 23,777 data-table cells to their build inputs. The
+HTML math census found examples of factors shifted outside denominators. The scoped
+LaTeXML probe reproduced the issue and confirmed the grouped forms. Saved PC-706 and
+PC-707, bringing the logged total to 707. Table and web study-route work continues
+in parallel.
+
+2026-11-16 20:14 EST | Printed table science and next independent checks
+Merged evidence from all 32 Semester 1 tables and 46 Semester 2 and back-matter
+tables. Added nine findings and extended five existing ones. A positive standard
+Gibbs energy remains compatible with high conversion at sufficiently low pressure in
+the worked ideal-gas counterexample. This is a correction to the table's general
+rule. The generator table now has evidence attached to PC-668: label its
+unit-feeding demonstration or rescale the daughter columns when describing the
+actual apparatus. The handoff now holds 716 records, with 26 errors, 363 should-fix
+items, and 327 suggestions. Began nonoverlapping independent checks of plotted
+probabilities, curves, and scientific claims based on the figures.
+
+2026-11-16 20:30 EST | Probability plots, orbital surfaces, and schematics
+Checked 633 plotted probabilities and density values. Separate calculation confirmed
+that the two-slit simulation's displayed angular field has a different
+central-fringe proportion from the full aperture model. Added that distinction to
+PC-315. Recomputed 2,239 entries in 16 quantum-figure datasets. Integrated all four
+pictured hydrogen orbital boundaries using an independent probability calculation
+and confirmed the 90% construction. PC-717 clarifies the difference between a
+contour's white space and an exact node. The log now contains 717 findings.
+Completed the complementary 32-schematic scientific read and a print geometry
+control; work on the other quantitative figures continues.
+
+2026-11-16 20:40 EST | Plot and equation-use reconciliation
+Merged the two complementary figure batches after testing all 69 Semester 1 datasets
+and all 32 in-scope spectroscopy and statistical mechanics datasets. An independent
+iodine Morse calculation confirmed that the bound-level overlap rounds to 0.93; the
+0.94 used finite-box states above dissociation. The plotted 71 lines remain valid.
+Added new caption and provenance findings, and combined repeated exact-state versus
+range-probability issues under PC-647. Mapped 216 within-scope cross-chapter
+equation uses. The first 62 were checked and two local work or volume conditions
+were added. Saved 725 findings with 26 errors, 369 should-fix items and 330
+suggestions, then verified the canonical log, top 30, exercise ledgers, and
+unchanged frozen hash.
+
+2026-11-16 20:58 EST | Cross-edition and equation-use checkpoint
+The web navigation audit verified all 922 solution backlinks and found that prompts
+lack a direct route to individual solutions. Extended PC-225. Matched 24 constants
+and uncertainty records to CODATA or BIPM, with ten additional consistency
+calculations. The remaining 154 equation uses were reviewed, including 32 Part I–V
+links. Consolidated the extent-versus-K distinction under PC-264. Logged the
+mismatched reversible and actual mixing routes, and the lattice scope of the Debye
+cube law.
+
+Checked all 78 numbered HTML tables and traced the two ambiguous chemical headers in
+Table 23.1 to flattened fallback text. Screened 2191 scientific notation occurrences
+across 157 HTML pages and resolved eight exceptions against the frozen PDF. Six page
+breaks fall inside calculations. In the clearest case the mantissa ends p. 446 and
+the exponent resumes below Table 23.1 on p. 447. The new checkpoint has 738 records,
+including 26 errors, 379 should-fix items and 333 suggestions. The validated 30
+ranked entries and 922 exercise records remain intact. New passes are examining
+unverified quantum plots, student lookup routes and question inputs.
+
+2026-11-16 21:15 EST | Quantum figures, lookup paths, and solution prose
+Accounted for all 62 quantum figures, with 27 new numerical checks. The Gaussian
+value-versus-cusp correction is PC-739. The minimal H2+ description extends PC-171
+with the independent asymptote comparison. The Semester 2 exercise dependency screen
+followed 437 named references. PC-742 gives C22.10 its missing Raman shift or
+locates it in P22.22. Tested 56 index lookup routes and consolidated 16 gaps into 11
+suggestions.
+
+Compared 496 thermochemical rows and 2,561 named property cells with 18 NIST-JANAF
+source tables. All stored Shomate coefficients and ranges also matched the WebBook.
+The printed key-prose passes reviewed 140 distinct solution windows and retained 45
+new sentence edits. There are now 188 distinct sentences flagged for awkwardness or
+length.
+
+A live browser access attempt could not read the Windows cursor. A separate
+workspace-profile Chromium launch stopped during crash-server startup. The handoff
+keeps live keyboard and assistive-technology work open and retains the static
+evidence. The 800-row checkpoint passed validation with 26 errors, 390 should-fix
+items and 384 suggestions. Three additional reviews are tracing early-semester
+exercise inputs, atomic and spectroscopic registry sources, and delivered MathML
+scope.
+
+2026-11-16 21:32 EST | Primary-source rechecks and registry locators
+The Semester 1 pass inventoried 441 prompts and followed 255 references. The initial
+trehalase comparison gave 86.2 s^-1 from the original 2001 article. Independent
+source tracing found a 2009 correction by the authors setting the value to 860 s^-1.
+PC-801 records the remaining threefold discrepancy with the 2600 s^-1 in the
+textbook's secondary source. The assay conditions and the existing calculation are
+separate in the fix. The severity is should-fix after the source recheck.
+
+Matched the deposited atomic ionization and level data and sampled the remaining
+isotope and molecular spectroscopy tables. Checked 31 IUPAC kinetics records
+directly. The six JPL records received arithmetic checks and their table comparison
+remains open. Confirmed 1,124 CSV records and the full JSON data match the registry.
+An instrumented copy of all 101 scripts regenerated its numerical definitions
+exactly. It revealed bogus and missing section-use locators. Source-level use
+tracing confirmed discrepancies in the registry's exported section-use locations.
+
+Added 28 independently confirmed web quotient groupings to PC-707. The Nernst
+logarithm and exponents in the Planck and Boltzmann equations have invalid
+structure, so this shared issue now has error severity. The author's original
+release hash remains unchanged. The validated handoff has 810 findings, 27 errors,
+394 should-fix and 389 suggestions.
+
+2026-11-16 21:59:13 -05:00
+Checkpoint at 828 findings (27 errors, 403 should-fix, 398 suggestions). Examined
+the MathML script grouping and ionic charge structure, then checked all 146
+data-card blocks and 796 rows across the two editions. The data values align. The
+remaining lookup issues concern phase, isotope, model and temperature qualifiers.
+Reconstructed the zeolite fits from primary observations. Checked the recorded 0 K
+formation inputs, molecular geometry and electrical data, and the unit and state
+conventions. Followed a separate sample of historical claims into primary sources.
+Saved the handoff, issue log and coverage as a new checkpoint. The original frozen
+PDF still matches its recorded SHA-256.
+
+2026-11-16 22:20:49 -05:00
+Validated checkpoint at 845 findings, including 27 errors, 417 should-fix items and
+401 suggestions. The source-credit check tracked eight reused images. A figure data
+check found seven cases where a plotted comparison, marker or bound is absent from
+the download. Reproduced 1,435 fluid quantities and verified all 158 scoped scalar
+room-temperature thermochemical records against their named sources.
+
+Chapter 20 calculations use spin-free oxygen. Independent fine-structure
+quantification supports a one-sentence qualifier in the worked example. The V60
+follow-up checked 83 further Semester 2 prose claims. Indicated that the nitrogen
+heat-capacity curve models intact N2 and that at 6000 K and 1 bar, an equilibrium
+ideal mixture can dissociate substantially. The web mathematics pass found operator
+and function applications encoded as multiplication and proved a corrected local
+LaTeXML output. Preserve all named checkpoints and the unchanged frozen release
+hash.
+
+[2026-11-16 22:39:46 -05:00] Preserved checkpoint V1-2026-11-16-2239 with 860 findings
+(27 error, 429 should-fix, 404 suggestion). The exact frozen PDF and all 922
+independently attempted end-of-chapter exercises remain verified. V61 completed the
+remaining Semester 1 scope checks. R17 through R21 checked spectroscopic reference
+data, molar masses, transport parameters, solution data, and nuclear values. A40
+evaluated potential loss of information in color plots and confirmed five
+symbol-overlap clusters in Figure 1.10. A possible literal reuse of the PDB
+charged-component mass in lysozyme examples is now traced and independently
+quantified. The radiocarbon entry distinguishes the measured physical half-life from
+the conventional age scale. Evolving source link and source-credit checks remain in
+progress. Author sources and release edition were read only.
+
+[2026-11-16 22:50:05 -05:00] Preserved checkpoint V1-2026-11-16-2250 with 868 findings
+(27 error, 433 should-fix, 408 suggestion) and all prior snapshots. The Chapters 9
+and 12 provenance work established temperature-dependent reference pressure,
+electrolyte composition for a quoted oxygen rate, and the lateral origin of a cleft
+model diffusivity. A41 checked all 146 numbered example/derivation titles and 306
+separate teaching steps against the print and web structure. A42 compared export
+destinations in both editions. A43 mapped 796 Data rows to 66 source abbreviations
+and traced the generic expansion for 120 Huber and Herzberg property rows. The
+independent exercise records and release hash again passed verification. Active
+environmental, molecular-structure, and PDF legibility checks are separate from this
+saved count.
+
+[2026-11-16 23:07:25 -05:00] Preserved checkpoint V1-2026-11-16-2307 with 879 findings
+(27 error, 437 should-fix, 415 suggestion). R25 established the original and revised
+maximum Antarctic thickness and resolved the source basis of the heat-rate and
+exhaust examples. R27 verified the historical hydrogen and ice data and showed what
+the nuclear-spin convention leaves out. R28 validated additional surface, dielectric
+and density data from primary publications. V64 found the Fig. 7.4 wrong displayed
+origin and linked the two recurring axis and area cautions to existing records. A45
+verified exact lookup failures and a nonvisual wavenumber extraction fix in a
+scratch file. The frozen 630-page hash, 922 exercise records, 102 worked follow-ons,
+ranked 30, and older snapshots were again checked. No book files were edited.
+Continuing with independent original-data and graph checks within the ten-hour
+window.
+
+[2026-11-16 23:34:28 -05:00] Preserved checkpoint V1-2026-11-16-2334 with 891 findings
+(27 error, 441 should-fix, 423 suggestion). Six exercise-prompt sentence edits take
+the cumulative bounded sentence record to 194. R26 traced the published double-slit
+correction and the linked assertion and answer changes. R29-R31 confirmed more
+isotope, NMR and radiation source values. V66 and A47 contributed independent
+controls and two extensions. A Windows sandbox escalation, automatically approved
+for the isolated rendering test, successfully launched headless Chrome
+157.0.8103.52. All 241 HTML pages rendered. A 335 px outer viewport yields 320 px
+available content width on pages with the 15 px desktop scrollbar. Three overflows
+match the author's earlier result exactly. Scratch browser-memory containment fixes
+preserve math, text and links and were visually inspected. The local proof files and
+browser profiles are kept. V67 completed 202 numbered-equation unit/basis checks.
+V68 and V70 own the disjoint remaining equation sets. Native browser navigation and
+math accessibility-tree checks are in progress. Actual assistive speech is still an
+open test. No production book source or release was edited.
+
+2026-11-17 00:13:12 EST
+Overnight checkpoint. Canonical log has 895 findings, 27 error, 442 should-fix, 426
+suggestion. Distinct sentence edits total 194. All 502 numbered equation
+dimension/basis checks are now complete, with 43 independent controls. A52 completed
+964 exact-content-width axe cases across 241 pages. Initial 99 scrollbar-width
+mismatches were corrected and rerun, preserving all 1063 executions. Zero reported
+violations. A53 measured all 24981 distinct inconclusive contrast targets, minimum
+computed ratio 8.377. R34 retrieved the full 20.9 MB JPL evaluation and original GFP
+Methods scan. Six registered JPL records match. Found E/R-range metadata ambiguity
+and a room-temperature source wording improvement. V71 adds a new causal correction
+for the NO2 syringe demonstration, with independently evaluated microsecond
+relaxation and primary pedagogical corroboration. A49 launch was initially rejected
+by the user. After the purpose was explained, the user replied ok. A normal reviewed
+retry succeeded and 16 keyboard routes ran. Final A49 report pending. User asked
+that review continue overnight. This extends the previous
+05:56 endpoint. R33 full geometry-correction trial and R35 float-order trial are
+active in separate workspace copies. V72–V74 own disjoint numbered-derivation
+audits. Production sources and frozen release remain unchanged.
+
+2026-11-17 01:11:43 EST
+V76 context-first calibration caught an error in the prior review advice for static
+fluorescence quenching. Root independently confirmed that the book defines yield per
+absorbed photon and the challenge preserves absorption by the dark complex. The
+static distinction is correct. PC-394 was narrowed to the equal-total-absorption
+measurement condition and downgraded to suggestion. The original record is preserved
+in a full pre-correction checkpoint and a before/after JSON. Current canonical
+totals are 896 findings, 27 error, 441 should-fix and 428 suggestion.
+
+2026-11-17 01:45:55 EST
+V76 adjudication applied. Of 30 sampled scientific should-fix records, 16 remain and
+14 have been narrowed/downgraded to suggestion, including PC-394 corrected earlier.
+The remaining 13 changes are recorded before/after. PC-247 was independently checked
+by exact Airy boundary roots, confirming the book’s two specified truncated values
+fall below the true ground energies. Its conditional hydride teaching step is
+preserved in the revised advice. Current totals are 896, with 27 error, 428
+should-fix and 441 suggestion records.
+
+2026-11-17 02:24:44 Eastern Standard Time
+R33 and R35 isolated full PDF builds completed and passed PDF/UA-2 validation. Full
+630-page raster comparisons and regenerated object-map checks are running. R43
+generated HTML but the converter returned nonzero. A worker is diagnosing that
+bounded scratch build, preserving every output. A54 fresh sealed text-only figure
+reconstruction passed all 138 individual comparisons across 28 chapter figures. R37
+and R44 add primary-source checks. V74 completes all 44 numbered derivations across
+V72–V74. Corrected an erroneous H12-13 cross-reference in the review itself,
+preserving before/after records. V77 independently reassesses all 27 current
+error-grade records in two stages. The second stage has already confirmed the
+explicit hydrogen double spin weight and activation-energy basis inconsistencies.
+Final dispositions remain in progress. No production source was edited.
+
+2026-11-17 02:30:47 Eastern Standard Time
+Completed both full-PDF trial verifications. R33 carries the published slit geometry
+into generated values, figures, PDF alternatives, prompt and answer text. It changes
+seven scientific pages. R35 moves all 272 numbered float structures into surrounding
+sections, with all 930 float structural links intact. All 622 pre-index pages in R35
+match V1 at 72 dpi. Both builds independently regenerate the same four stale index
+references on three pages. Both outputs pass ua2 validation. Reports and full
+scratch trees retained. No source edition or frozen PDF changed.
+
+2026-11-17 07:29:32 Eastern Standard Time
+Root resumed after the desktop-reader app approval timed out. The main session was
+waiting from about 02:34 until the next user messages. The
+three independent workers continued and completed V77, A56, R43 and R45 in the
+intervening period. This waiting interval is not counted as continuous active root
+review. No desktop-reader speech test was completed. V77 root adjudication verifies
+338 sealed input/output hashes. Fourteen error diagnoses retained, seven narrowed,
+six downgraded. Current totals are 896 records, 21 error, 433 should-fix and 442
+suggestion. Valid signed magnetic-resonance identities and the actual 1000 MHz
+proton challenge are explicitly preserved. Earlier overbroad review interpretations
+are replaced in the current log and kept in before/after history.
+
+2026-11-17T07:31:00.199557-05:00
+User asked whether Claude's directory was touched. All trial mutations were confined
+to copied trees below this review workspace. Performed direct read-only
+source/compute/registry comparisons against untouched R35 inputs, plus original
+entry/registry/PDF hashes. Full results retained in Author Source Integrity
+Check.json. The read-only git status command was denied by the sandbox, so direct
+hash comparisons are the evidence.
+
+2026-11-17T07:36:07.694180-05:00 | Morning documentation and frozen outcome
+The author requested a frozen record of the current detailed outcome and a diary
+update covering all new information. The frozen snapshot is Review
+Run/Checkpoints/V1-2026-11-17-073607-FROZEN-detailed-outcome.
+
+Current canonical outcome has 896 retained records, comprising 21 error, 433
+should-fix and 442 suggestion. All earlier IDs and versions are retained. The
+bounded sentence-edit record has 194 distinct sentences, including 143 tagged
+awkward and 117 tagged overlong, with 66 in both groups. These categories overlap.
+Cumulative independent-attempt records cover all 922 numbered exercises and all 102
+worked-example follow-on questions. V67/V68/V70 cover the dimensions and basis of
+all 502 numbered equations. V72/V73/V74 cover all 44 numbered derivations. The
+numerical subpart P11.5(b) remains unresolved because the figure supplies no
+distance scale. Coverage does not establish that every calculation or interpretation
+in the book is error-free.
+
+V76 checked 30 scientific should-fix records in context. Fourteen were narrowed or
+downgraded. PC-394's earlier static-quenching recommendation was wrong under the
+book's explicitly preserved total absorption model, and the current record is
+corrected. The exact Airy control supported keeping the stated
+truncated-energy/hydride teaching steps in their scope. V77 independently assessed
+all 27 then-current error claims before opening the previous issue log. The
+comparison retained 14 diagnoses, narrowed seven and downgraded six. Root checked
+all 338 sealed input/output hashes. PC-307, PC-279, PC-007, PC-193 and PC-433 became
+should-fix. PC-410 became suggestion because the printed answer explicitly says
+about. The hydrogen spin double weight and molar/molecular activation-energy
+inconsistency remain errors. PC-191 advice now explicitly preserves the valid signed
+equations and the actual 1000 MHz proton challenge. The existing Top30 proposal has
+been updated separately for these context decisions and is retained with the
+reports.
+
+Additional scientific and accessible-content evidence completed overnight includes
+R37's 1,124-key conservative registry coverage map and 337 new source-field checks,
+R44's 2,188 spectral comparisons, and R45's 105 numeric checks plus 52 text checks.
+Of R45's numeric positions, 94 are source-derived and 11 are assigned Balmer-index
+controls. R45 adds a provenance correction to PC-824 because some NIST line values
+are calculated, so tabulated air wavelengths is the appropriate source label. A54's
+fresh, sealed description-only reconstruction followed by figure reveal checks one
+figure per chapter. All 138 individual inferences across 28 figures agree. Actual
+assistive-reader speech remains untested.
+
+A55 adds 86 exact HTML locations to the existing PC-707 denominator-grouping issue.
+A56 maps all 69 original MathParser warning events, and the same 69 events in the
+trial log. Fifteen nodes corroborate known cases. Twenty-three further nodes,
+grouped as 12 repair groups, extend PC-813. One whole-factor continuation is valid.
+Eight character sums, four numerical quotients and five isolated repair probes pass.
+Warning events are kept separate from independent error counts.
+
+Extra verification builds were my implementation choice. All mutations were confined
+to isolated copies in this review workspace's tmp directory. R33 carries the
+published 62/272 nm slit geometry through the existing section generator, figures,
+long descriptions, prompts and answers into a 630-page PDF passing ua2 validation.
+It changes seven scientific-content pages. R35's copied entry adds float/here,
+placing all 272 numbered figure/table structures in surrounding sections and
+preserving the 930 float links. All 622 pre-index pages match V1 as 72 dpi rasters.
+The normal index regeneration corrects the same four stale references in both
+builds. These are retained experimental outputs and evidence for recommendations.
+
+R43's full LaTeXML invocation emitted 241 pages but its native process returned 1.
+The exact exit cause remains unresolved. The subsequent asset/export/postprocess
+stages were recovered and completed in the scratch tree. All original assets and
+scientific text/numbers/links are preserved. Exactly 25 selected MathML trees
+change, with 26 repaired divisor groups. Ten normal-entry browser flows and 50
+repaired-node checks passed. The Planck equation needs a companion narrow-width
+containment treatment. That wrapper was tested in browser memory and was not
+persisted into the base trial. Morning QA found that the first per-ID count of
+46,889 collapsed eight no-ID roots to one key. A fresh positional comparison covers
+all 46,896 roots, including those eight, and finds the same 25 changes. Morning QA
+also corrected malformed identifiers and URLs in the R45 report, keeping its
+previous version and exact diff. The underlying numerical JSON records were intact.
+
+The main coordinating session waited on a desktop-reader app approval from
+approximately 02:34 until the next user messages. The approval timed out.
+Parallel workers continued and completed their tasks by about 03:10. There was no
+ongoing scientific review during the subsequent waiting interval. I should have
+time-limited that desktop check. No new independently confirmed major textbook error
+was found during the two clock hours preceding the morning request. The most recent
+work adds evidence and locations for existing findings and calibrates earlier review
+claims. A waiting interval is not active review time.
+
+The author raised concern about Claude's directory. A direct read-only comparison
+checked 592 source, computation and registry files against the untouched pre-test
+copy and found zero differences. The original print entry, registry and released PDF
+also match their recorded hashes. The read-only git-status attempt was denied by the
+filesystem sandbox, so direct file hashes provide the integrity evidence. The
+detailed integrity JSON is included with the frozen outcome.
+
+Parallel operation used up to three worker agents alongside the coordinating
+session. Work was divided by role and scope, with root owning the canonical issue
+log and imports. Shared issues were extended under their existing IDs. The most
+recent disjoint jobs covered error-grade adjudication, numerical source checks, and
+HTML mathematical output.
+
+The frozen directory contains the current canonical log, handoff, coverage,
+completed batch and independent-verification evidence, the original diary snapshot
+and a SHA-256 manifest. Earlier checkpoint directories are preserved separately and
+excluded from this snapshot's copy to avoid nesting snapshots. Completed R43/A56/R45
+extensions and the revised Top30 proposal are present in the reports even where
+their additional links await incorporation into the current handoff. The snapshot
+captures that exact consolidation state.
+
+2026-11-17T09:10:58.428718-05:00 | Review-agent model clarification
+Launch metadata corrects the earlier statement that every worker used the same
+underlying model. Some early workers used Astra or Terra. Observed model IDs are
+gpt-6.1-sol, gpt-6-astra and gpt-6.1-terra. Frozen outcome files were preserved.
+
+
+=== RETROSPECTIVE UPDATE THROUGH NOVEMBER 25, 2026 ===
+
+These entries were consolidated on the date shown at the top of this working copy. They are retrospective summaries from the retained reports and session records, not a claim that this diary was maintained contemporaneously during every phase. Report links below are local paths.
+
+2026-11-23 | German-language audit
+One coordinator and three specialist workers reviewed the current German edition, followed by deep passes, adversarial checks and cross-book searches. Retained coverage records identify 339 TeX files and 102 chapter-string modules, alongside front/back matter and terminology/style conventions. The scope was language and translation; a fresh independent science review and rendered-page accessibility review were not claimed. The source tree stayed read-only. The substantive handoff is review-workspace/OpenPChem_German_Language_Audit_for_Claude_2026-11-23.md; methodology and coverage are in german_audit_methodology_draft.md in the same folder. The model/effort fields are now directly recoverable from the worker logs: gpt-5.6-sol, max. This is more specific evidence than the earlier methodology report's broad runtime self-description.
+
+2026-11-25 | Spanish v2.1 review and extensions
+The user requested a broad college-textbook review, primarily for Latin America, covering naturalness, technical terms, register, remaining English, German-term explanations, scientific mistakes and comparisons to Spanish textbook models. Three workers covered thermodynamics/kinetics, quantum mechanics, and spectroscopy/statistical mechanics while the coordinator handled integration and cross-book questions. The 710-page Spanish PDF and corresponding TeX, generated strings and matching English were consulted. Coverage distinguishes source reading, automated fidelity checks, representative independent calculations and visual sampling; it is not a claim that every calculation was freshly derived or every PDF page visually inspected. The requested additional review periods produced entries N01-N17 and propagation of an existing correction. Their approximate time windows are recorded in the report, rather than reconstructed as exact total review runtime here.
+The current handoff is review-workspace/OpenPChem_Spanish_v2_1_Review_for_Claude_2026-11-25.md. Recommendations were not applied to the textbook. Worker turn-context records identify gpt-6.1-sol, max. The user's later request for ultra reasoning is retained as a user instruction; it should not be reported as proof that existing workers' recorded settings changed.
+
+2026-11-25 | English HTML accessibility audit
+The target was the main English v2.1 build at book/html/index.html. The same three Spanish worker sessions were reused for image/math, structure/navigation, and table/CSS review. Reuse added worker turns, not three new worker identities. The coordinator conducted the browser tests and integrated the handoff. All textbook files stayed read-only; the checker was injected into browser memory rather than copied into the HTML folder.
+Coverage: 241 HTML pages, 203 images, 47,818 native MathML elements and 1,632 HTML tables classified by purpose. Chrome 159.0.8154.34 and axe-core 4.14.0 completed 482 whole-site runs at two widths with disclosures expanded and 28 representative closed-disclosure runs: 510 runs, zero automated violations. Separate whole-site measurements checked calibrated reflow and increased text spacing. Keyboard input exercised navigation, native disclosures and a wide diagram's scrolling region; Chrome accessibility-tree inspection checked mathematical and table exposure. No NVDA, JAWS, VoiceOver, braille, or disabled-student usability session was conducted.
+The major finding was semantic: math_headers() deliberately hides some structured MathML headers and substitutes flattened text, including H1+2 for a hydrogen-1 molecular ion. Ten isotope/ion labels were confirmed as the actual Chrome row-header names; three other variable-header examples lose accent/subscript relationships. These nonempty labels pass axe, so a clean automated result does not establish scientific equivalence. Three smaller figure-alternative passages also need correction. No original files were fixed.
+A reflow measurement correction mattered: a 320px outer Windows viewport left 305px of usable width because of the vertical scrollbar. Thirty-four pages had small horizontal overflows at that narrower usable width. A calibrated test providing 320 usable CSS pixels found no whole-document overflow beyond a one-pixel rounding tolerance on all 241 pages. The narrower results and combined spacing stress results were retained as robustness observations, not mislabeled as established WCAG failures.
+The report is review-workspace/OpenPChem_HTML_Accessibility_Audit_2026-11-25.md. The 617-file HTML-tree fingerprint matched at the end: 89aa89bb6457319b980eda2ec5afc29657a558a9404e726c895fb13631303a4f. The temporary audit browser was closed and its localhost server stopped.
+
+2026-11-25 | Verified worker-runtime update for the paper
+The previous 39 sessions / 199 turns / 34.7 hours figures describe the frozen V1 worker review, not a combined V1-plus-v2.0 worker census. Provenance: ~/Documents/ChatGPT/PChemBookReview/Review Run/Independent Verification/Review Time Accounting.md and .json; exact baseline records are in that workspace's tmp/review_worker_turns_retrieved.json. Its recorded durationMs sum is 124,861,788 ms = 34.68383 hours. The 199 baseline turns include 195 completed, three failed and one interrupted turn, all with endpoints. Independent inspection found no later task continuation in those 39 frozen worker sessions.
+The newer substantive review adds six unique worker sessions, 39 completed turns and 31,554,581 ms = 8.7651613889 hours. Breakdown: German, three sessions / 16 turns / 13,898,406 ms; Spanish, three sessions / 20 turns / 16,387,597 ms; HTML, the same Spanish sessions / three additional turns / 1,268,578 ms. Combined total: 45 unique worker sessions, 238 recorded turns, 156,416,369 ms = 43.4489913889 cumulative worker hours, reported to one decimal as 43.4 hours. Adding the rounded 34.7 baseline instead of the exact baseline would incorrectly yield 43.5.
+Method: recover worker IDs from session metadata; identify worker-owned turns, excluding replayed parent history; retrieve startedAt, completedAt, status and durationMs with Codex read_thread; sum each substantive turn once. The cutoff is the end of the HTML audit, operationalized as 2026-11-25T16:33:00Z (11:33 EST). Documentation/accounting turns triggered afterward, including the helper used to verify this census, are excluded. Planning, paper/deck work, automatic approval guardians, the coordinator and gaps between worker turns are also excluded. Runtime includes tool/build waits within an open turn. Coordinator-only work on intermediate version 2.0 does not add to the worker totals. Peak concurrency remains three workers alongside a coordinator. These are recorded worker durations, not inference-only compute time or human labor hours.
+The native durationMs values below are the retained evidence for the six added sessions. All 39 included added turns are completed. Baseline raw records remain at their preserved original location. No paper DOCX was modified for this update.
+
+BEGIN ADDED WORKER TELEMETRY (JSON)
+{
+  "retrievedWith": "Codex read_thread",
+  "cutoffUTC": "2026-11-25T16:33:00Z",
+  "baseline": {
+    "workerSessions": 39,
+    "recordedTurns": 199,
+    "durationMs": 124861788
+  },
+  "added": {
+    "workerSessions": 6,
+    "recordedTurns": 39,
+    "durationMs": 31554581
+  },
+  "combined": {
+    "workerSessions": 45,
+    "recordedTurns": 238,
+    "durationMs": 156416369,
+    "hours": 43.44899138888889,
+    "hoursOneDecimal": "43.4"
+  },
+  "workers": [
+    {
+      "phase": "German",
+      "turns": [
+        {
+          "status": "completed",
+          "startedAt": 1795488106,
+          "completedAt": 1795488592,
+          "durationMs": 486098
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795485690,
+          "completedAt": 1795488014,
+          "durationMs": 2324532
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795484730,
+          "completedAt": 1795484994,
+          "durationMs": 264040
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795482966,
+          "completedAt": 1795484566,
+          "durationMs": 1599509
+        }
+      ]
+    },
+    {
+      "phase": "German",
+      "turns": [
+        {
+          "status": "completed",
+          "startedAt": 1795488016,
+          "completedAt": 1795488513,
+          "durationMs": 497078
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795487730,
+          "completedAt": 1795487850,
+          "durationMs": 119659
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795487349,
+          "completedAt": 1795487705,
+          "durationMs": 355965
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795486953,
+          "completedAt": 1795487338,
+          "durationMs": 384840
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795485696,
+          "completedAt": 1795486943,
+          "durationMs": 1247016
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795484734,
+          "completedAt": 1795485119,
+          "durationMs": 385576
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795482975,
+          "completedAt": 1795484676,
+          "durationMs": 1700421
+        }
+      ]
+    },
+    {
+      "phase": "German",
+      "turns": [
+        {
+          "status": "completed",
+          "startedAt": 1795488378,
+          "completedAt": 1795488527,
+          "durationMs": 149850
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795488122,
+          "completedAt": 1795488294,
+          "durationMs": 172322
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795485707,
+          "completedAt": 1795488104,
+          "durationMs": 2397374
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795484738,
+          "completedAt": 1795485066,
+          "durationMs": 328342
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795482996,
+          "completedAt": 1795484482,
+          "durationMs": 1485784
+        }
+      ]
+    },
+    {
+      "phase": "Spanish/HTML",
+      "turns": [
+        {
+          "status": "completed",
+          "startedAt": 1795622475,
+          "completedAt": 1795622838,
+          "durationMs": 363078
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795616136,
+          "completedAt": 1795616551,
+          "durationMs": 414118
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795615527,
+          "completedAt": 1795615784,
+          "durationMs": 256590
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795614275,
+          "completedAt": 1795614792,
+          "durationMs": 516176
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795612450,
+          "completedAt": 1795612870,
+          "durationMs": 420303
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795611363,
+          "completedAt": 1795612366,
+          "durationMs": 1002917
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795608506,
+          "completedAt": 1795611278,
+          "durationMs": 2772829
+        }
+      ]
+    },
+    {
+      "phase": "Spanish/HTML",
+      "turns": [
+        {
+          "status": "completed",
+          "startedAt": 1795622464,
+          "completedAt": 1795623066,
+          "durationMs": 601196
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795616570,
+          "completedAt": 1795616651,
+          "durationMs": 81218
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795616130,
+          "completedAt": 1795616568,
+          "durationMs": 438320
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795615514,
+          "completedAt": 1795615821,
+          "durationMs": 306715
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795614263,
+          "completedAt": 1795614971,
+          "durationMs": 708184
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795611985,
+          "completedAt": 1795612968,
+          "durationMs": 983157
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795608518,
+          "completedAt": 1795611626,
+          "durationMs": 3108713
+        }
+      ]
+    },
+    {
+      "phase": "Spanish/HTML",
+      "turns": [
+        {
+          "status": "completed",
+          "startedAt": 1795622469,
+          "completedAt": 1795622773,
+          "durationMs": 304304
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795616143,
+          "completedAt": 1795616518,
+          "durationMs": 375255
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795615520,
+          "completedAt": 1795615816,
+          "durationMs": 295949
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795615000,
+          "completedAt": 1795615029,
+          "durationMs": 28746
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795614716,
+          "completedAt": 1795614778,
+          "durationMs": 61551
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795614269,
+          "completedAt": 1795614696,
+          "durationMs": 426669
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795612670,
+          "completedAt": 1795613076,
+          "durationMs": 406214
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795610792,
+          "completedAt": 1795612644,
+          "durationMs": 1852521
+        },
+        {
+          "status": "completed",
+          "startedAt": 1795608528,
+          "completedAt": 1795610460,
+          "durationMs": 1931452
+        }
+      ]
+    }
+  ]
+}
+END ADDED WORKER TELEMETRY
+
+
+2026-11-25 | OpenAI token-accounting snapshot, cutoff 16:30 EST
+The user asked for total OpenAI usage for the entire book project, explicitly including browser ChatGPT conversations and at least two related projects. The local projects were identified as PChemBookReview and New project. Unrelated chats were excluded from the selected book scope. Related regular browser chats are visible, but their accessible metadata has no historical token counters. Therefore an exact whole-project OpenAI total remains unknown. The number below is a recorded Codex subtotal, not a complete account/billing total.
+The broader subtotal is 2,803,241,261 recorded tokens: 2,794,820,699 input (including 2,752,338,176 cached input) plus 8,420,562 output. Uncached input is 42,482,523. About 98.2% of the total is cached context. The 3,224,696 reasoning-output tokens are already included in output and must not be added again. Token counts reflect repeated context processing across requests, not unique written text or an inference-only work measure. No dollar cost was calculated.
+This broader scope includes 3 coordinators, 65 review/planning/paper workers, 6 German/Spanish workers, 3 early book-review workers, 2 other chats, and 17 automated guardian-support sessions: 96 selected threads. Eight threads have no native usage records (3 early workers and 5 guardians); 88 have recorded usage. One failed review turn also has no usage record. Missing records are coverage gaps, not evidence of zero billing. Available native usage dates span November 14-25; filenames or session identities can have earlier dates.
+The 45 substantive review workers alone, measured through the earlier 11:33 EST HTML-audit cutoff, account for 1,531,986,865 tokens. This narrower scope aligns with the previously documented 45 workers / 238 turns / 43.4 worker-hours. It excludes coordinators and planning/paper support. The broader token total has a later cutoff and must not be described as the usage of only those 238 worker turns.
+Method: query state_5.sqlite read-only for thread identities and rollout paths, search both sessions and archived_sessions for selected IDs including resumed filenames and .zst files, decompress in memory, filter native token_usage_record payload.thread_id to selected actual threads, and globally deduplicate by response_id. Sum payload.usage only. Do not sum cumulative thread_token_usage/turn_token_usage snapshots or duplicate token_count events. The selected files yielded 13,065 unique response records, zero duplicate response IDs/conflicts, and no read/parse/arithmetic errors; 52 records after the cutoff were excluded. The narrower 45-worker calculation was independently reproduced to every component.
+A reconciliation exception was investigated: the old coordinator's compressed history contains a distinct final response of 150,870 tokens absent from its resumed cumulative baseline. Response-ID deduplication found no overlap. Per-response totals retain that response rather than subtracting it to match a stale cumulative counter. Application tokens_used values were not used as authoritative ledger totals.
+Official OpenAI documentation confirms that regular Chat is outside the Work/Codex usage views, and that displayed main-chat totals may omit delegated/background actions. Browser transcript tokenization or quota percentages would not establish actual historical input, cached-context, output, and hidden-reasoning usage. Reference: https://help.openai.com/en/articles/20001478-reviewing-work-and-codex-usage-and-using-personal-analytics-in-chatgpt-desktop . No full browser-chat total was invented.
+BEGIN TOKEN-ACCOUNTING SUMMARY (JSON)
+{
+  "cutoffUTC": "2026-11-25T21:30:00Z",
+  "cutoffLocal": "2026-11-25 16:30 EST",
+  "scope": "Selected book-related Codex work across PChemBookReview and New project; includes coordinators, workers, planning, paper support, other chats, and automated guardian support. Browser ChatGPT usage unavailable.",
+  "selectedThreads": 96,
+  "threadsWithNativeUsage": 88,
+  "sourceFiles": 99,
+  "compressedSourceFiles": 81,
+  "uniqueResponses": 13065,
+  "inputTokens": 2794820699,
+  "cachedInputTokens": 2752338176,
+  "uncachedInputTokens": 42482523,
+  "outputTokens": 8420562,
+  "reasoningOutputTokensIncludedInOutput": 3224696,
+  "totalRecordedTokens": 2803241261,
+  "groups": {
+    "coordinators": 1026796824,
+    "reviewPlanningPaperWorkers": 1366337145,
+    "germanSpanishWorkers": 381501301,
+    "otherChats": 24327622,
+    "guardianSupport": 4278369
+  },
+  "frozen45ReviewWorkers": {
+    "cutoffUTC": "2026-11-25T16:33:00Z",
+    "totalRecordedTokens": 1531986865,
+    "inputTokens": 1526796345,
+    "cachedInputTokens": 1500050944,
+    "uncachedInputTokens": 26745401,
+    "outputTokens": 5190520,
+    "reasoningOutputTokensIncludedInOutput": 1900098,
+    "uniqueResponses": 7413
+  }
+}
+END TOKEN-ACCOUNTING SUMMARY

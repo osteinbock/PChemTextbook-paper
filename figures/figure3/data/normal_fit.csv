@@ -1,0 +1,2 @@
+sample,section_grades,book_sections,normal_fit_mean,normal_fit_sd_mle,mean_absolute_deviation,residual_degrees_of_freedom,pooled_within_section_sd,source_aggregation
+all_runs,86,35,-4.131062417209885e-17,0.1543788814058829,0.12232014683565069,51,0.2004712172424096,rubric-first; formatting excluded

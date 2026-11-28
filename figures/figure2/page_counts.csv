@@ -1,0 +1,10 @@
+category,pages,share_percent_of_book,angle_degrees,group,pdf_page_ranges,status
+F,14,2.16,7.76579,Semester 1,14-27,verified
+Thermo,170,26.19,94.29892,Semester 1,28-197,verified
+Kinetics,57,8.78,31.61787,Semester 1,198-254,verified
+Quantum,154,23.73,85.42373,Semester 2,256-409,verified
+Spectr.,68,10.48,37.71957,Semester 2,410-477,verified
+StatMech,47,7.24,26.07088,Semester 2,478-524,verified
+Data,31,4.78,17.19569,Support,525-555,verified
+Solutions,84,12.94,46.59476,Support,556-639,verified
+Other,24,3.7,13.31279,Support,1-13; 255; 640-649,verified

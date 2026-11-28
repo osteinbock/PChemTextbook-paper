@@ -1,0 +1,55 @@
+Frontmatter "Das Buch anpassen": This part exceeds one page by "dieses Buch nennen, auf die Lizenz verlinken und angeben, was Sie geändert haben." Try to cut/compress a few phrases, so this part sits on one page.
+
+Frontmatter "Vorwort": This part exceeds the original (English) one-page constraint, which is fine. Can we add below its last paragraph a "Deutsche Uebersetzung" oder "Vorwort zur Deutschen ..."? Just explain how the translation was performed. 1-2 Paragraphs should be enough.
+
+P. 2: "einem halben Acre beruhigte" ... makes no sense to Germans, perhaps "Etwa 0,2 Hektar" or better "rund 2000 Quadratmeter". Also check the entire book for other US units and fix/adjust accordingly. Are there other American/English terms that snuck into the translation?
+
+Opening of book: Both the front matter and Chapter 0 are mentioning two semesters calculus ("Analysis" etc). I'd leave the two semesters/courses whatever out and just refer to Analysis as curricula look different in Germany and high school is usually 13 years ...
+
+P. 8: "Änderungsgeschwindigkeit" ... perhaps "Änderungsrate" is better and shorter (check all occurrences)
+
+P. 13: "Nehmen Sie als Glas eine Tasse („cup“) einer US-Nährwertangabe, 240mL, ..." ... a German student doesn't know or care about US cups. Something like viertel liter would be better. Again, an example of a US common unit sneaking into the German text. Look for other examples throughout the book.
+
+P. 13: "Beim ersten Kernwaffentest, Trinity, im Jahr 1945 stand Enrico Fermi etwa zehn Meilen (16km) von der Explosion ..." ... this sentence is correct but complicated, especially the "die die" insertion. Break into two sentences?
+
+In general: Looking at the last example and also "Dennoch verfehlt das Gesetz für Stickstoff bei 1bar und 300K den Druck nur um 0,02%, weil die Moleküle bei niedrigem Druck weit voneinander entfernt sind, verglichen mit ihrer Größe und mit der Reichweite ihrer Anziehung" (Chapter 0), I feel we need something like a fluency/natural-prose checker. These sentences are complicated b/c of they result from translations. Better here would be "Dennoch weicht der berechnete Druck für Stickstoff bei 1 bar und 300 K nur um 0,02 % vom tatsächlichen Wert ab. Bei niedrigem Druck sind die Abstände zwischen den Molekülen groß gegenüber der Molekülgröße und der Reichweite der Anziehungskräfte." Something like that ...
+
+P. 19 - opening box: "Abschnitte1.1Das ideale Gas·1.2Molekülgeschwindigkeiten und Stöße·1.3Reale Gase und Realgasfaktor·1.4Van-der-Waals-Gleichung und kritischer Punkt" ... unusual/non-optimal line break. I saw the same problem also in the opening box of Chapter 2 (Enthalpie belongs for sure into earlier line) ... what's going on?
+
+Tabelle 1.1: No smooth Worttrennung in the footnote. This called for "Kohlenstoff-dioxid". Check throughout the translation.
+
+Fig. 1.6: The legend and stick for "Anziehung: ..." could be closer to the curve (i.e., farther left)
+
+P. 42: "Arbeit wird nur gegen eine Gegenkraft verrichtet" ... perhaps "bei einer Gegenkraft"? (don't like 2x gegen). Could this undesired (not disastrous) word repetition be a pattern?
+
+U16.4 - p. 359: "Ü16.4(Rechentechnik) Ein Teilchen der Masse 𝑚 in einem Kasten, dessen Länge gleich dem Umfang eines Rings ist, 2𝜋𝑟, hat die Energien ..." ... it feels like 2pi r should have come after "Rings" oder vielleicht Umfang.
+
+P. 363: "Die tiefste Energie sollte zu dem Zustand ohne Winkelbewegung gehören, 𝑙 = 0, weil ..." ... the same problem ... "l = 0" should follow Zustand or probably better Winkelbewegung. This seems to be a pattern ... ask an agent to review German pchem text to formulate a rule if possible.
+
+P. 365: "Für Wasserstoff schreibt man die Konstante (𝜇/𝑚e)𝑅∞ als 𝑅H, die Rydberg-Konstante des Wasserstoffs, 109677,58 cm−1." ... the ", die" connection is awkward
+
+P. 365: "Mit 𝑛1=2 und 𝑍=1 ist Gl. 17.6 die Formel aus Abschnitt 13.3, und ihre Konstante ist nun erklärt." ... ist Gl. -> ergibt Gl. (no a pretty sentence) ... I feel a "daher nun erklaert" sounds better
+
+P. 367: "Die Wahrscheinlichkeitsdichte des Elektrons in einem Wasserstoffatom im Grundzustand ist am Kern selbst am größten." -> "In einem Wasserstoffatom im Grundzustand, ist die Wahrscheinlichkeitsdichte des Elektrons am Kern am größten." 
+
+P. 368 - Kurzbeispiel: I don't like the use of dr which looks like a differential (check English version 2 too).
+
+P. 369: "damit 𝑛−𝑙−1 Radial- und 𝑙 Winkelknoten, insgesamt 𝑛−1. " perhaps this should be shown as a list/bullets (check book's house style)
+
+P. 370: "Er ist der Erwartungswert ⟨𝑟⟩ = ∫∞0 𝑟 𝑃(𝑟) d𝑟 von 𝑟 im Sinne von Abschnitt 14.3, und für die wasserstoffähnlichen Orbitale ergibt er sich zu" ... "von r" sounds weird and seems a bit redundant
+
+P. 370: "Mathe Wächst eine Größe ..." ... this box reads weird although it says something fairly simple. Does the problem come from the English v2 or the translation?
+
+P. 371: "Aus der Praxis: Riesenatome zwischen den Sternen" ... "Kohlstoffrumpf" sounds weird to me and I am not even sure what it means here. 
+
+P. 372: "Isofläche (engl. boundary surface)" ... is this really the official/best English word?
+
+P. 374: "Auf dem Ring aus Abschnitt 16.1 muss die Wellenfunktion nach einem vollen Umlauf zu ihrem eigenen Wert zurückkehren, und diese Bedingung lässt nur ganzzahlige Werte von 𝑚𝑙 zu und damit auch von 𝑙." ... a half wavelength returns to the same value but the fct has a kink. right? this might be an issue in the English version 2 ...
+
+P. 405: "Im Bild des Elektronenpaars bildet ein Atom eine Bindung für jedes ungepaarte Elektron, das es anbieten kann, und Wasserstoff mit einem solchen Elektron bildet eine Bindung." ... strange sentence. Perhaps the sentence needs to break after "kann" continuing "Ein Beispiel ..." ... not sure
+
+
+
+
+
+

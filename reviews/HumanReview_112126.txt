@@ -1,0 +1,336 @@
+Redacted copy: personal, account and planning details removed.
+
+PHYSICAL CHEMISTRY V1 — HUMAN REVIEWER COMMENTS BY O. STEINBOCK (NOVEMBER 2026)
+
+
+[001] Front matter / Preface (and elsewhere?): Replace "[month year]" with "November 2026". Check for other occurrences throughout the book.
+
+[002] [removed]
+
+[003] [removed]
+
+[004] Statistical Mechanics chapter / Lagrange multipliers (discussion required): I have changed my mind and would like to bring in Lagrange multipliers. However, let's discuss how to do this before editing: my concern remains that this introduces a time-consuming block of mathematics for the lecturer.
+
+[005] Fig. 4.6 / Historical Carnot diagram: This is not a good figure; delete or replace it, and adjust the accompanying text accordingly. Two possible replacements: (i) the opening page of Carnot's book, which reads very nicely and includes an (incorrect) mention of meteors; check the copyright situation before using it; (ii) a simple diagram explaining how the piston's up-and-down movement connects to a rotating motor. Keep it conceptual, without turning the passage into an engineering text. If option (i) is feasible, the piston-to-rotation point could instead be handled in one sentence in the text.
+
+[006] Chapter 27 / Transition State Theory: I would prefer introducing Transition State Theory through explicit kinetics, using the scheme R = TS* -> P.
+
+[007] Quantum Mechanics part / Figure candidate (copyright check required): Consider adding the 1927 Solvay Conference photograph if copyright law permits: https://en.wikipedia.org/wiki/File:Solvay_conference_1927.jpg. Caution: Wikimedia Commons has a 2026 deletion discussion questioning the photograph's copyright status in France and Belgium; verify rights for an internationally available open textbook before insertion. Discussion: https://commons.wikimedia.org/wiki/Commons:Deletion_requests/Files_in_Category:Benjamin_Couprie
+
+[008] Spectroscopy part / Figure candidate (copyright check required): Consider including the Bunsen and Kirchhoff spectroscope illustration, using the top panel only and cropping away the text at the bottom: https://commons.wikimedia.org/wiki/File:Spectroscope_Bunsen_%26_Kirchhoff.jpg. Wikimedia Commons identifies the image (from a 1907 publication) as public domain but notes that a US public-domain tag is missing; verify the rights documentation and give proper source attribution before inclusion.
+
+[009] Fig. 25.3 / Boltzmann gravestone: Crop approximately 10% from the bottom of the photograph, then enlarge the remaining image slightly so that it occupies the same vertical space as before.
+
+[010] Opening Chapter 0 / Quantum Mechanics / Spectroscopy (new figure candidates): Consider the pedagogical value of adding one or both of these modern NIST instrument images and decide on the best location: (1) strontium atomic clock, https://www.nist.gov/image/strontiumclockjpg; (2) NIST ultrahigh-vacuum scanning tunneling microscope (UHV STM), https://www.nist.gov/image/nist-ultrahigh-vacuum-uhv-stm. Check reuse rights and attribution before including them. The clock image is credited by NIST to the Ye group and Baxley/JILA (and described as a photographic composite); the STM image is credited to NIST.
+
+[011] Chapter 5 / Fuel-cell figure candidate: Consider the legal reuse, educational value, and fit within the chapter of including the false-color SEM micrograph of a membrane-electrode-assembly (MEA) cross-section: https://commons.wikimedia.org/wiki/File:SEM_micrograph_of_an_MEA_cross_section.jpg. Wikimedia Commons credits Xi Yin and lists CC BY-SA 4.0; if included, provide attribution, a license link, and disclosure of changes, and check the share-alike obligations against the book's licensing plan. Evaluate whether the image helps students connect the fuel-cell layers to the electrochemistry without excessive technical detail.
+
+[012] Thermodynamics / Mixtures chapter / New figure: Include a photograph of critical opalescence in a binary liquid mixture, preferably the sequence of 3-picoline-D2O ampoules showing milky or bluish opalescence near the critical solution temperature and the appearance of a phase boundary. Suggested source: Figure 2 in Kalabiński, Drozd-Rzoska and Rzoska, European Physical Journal E 45, 73 (2022), https://doi.org/10.1140/epje/s10189-022-00224-z. License: CC BY 4.0 (credit authors/source, link the license, identify any cropping). Consider cropping to the photographic ampoule panels. This could illustrate miscibility, phase separation, and critical behavior without adding another phase diagram.
+
+[013] Throughout the book / Style consistency: Check for consistent use of the Oxford comma, explicitly including chapter titles and section titles as well as the body text. Correct inconsistencies, then perform a separate second pass to recheck the entire book.
+
+[014] Electrochemistry / Corrosion part / New figure candidate: Consider including SEM micrographs of intergranular corrosion from Liu et al., Materials 12, 1385 (2019), https://doi.org/10.3390/ma12091385, particularly Figure 5 panels (a)-(d). These show corrosion evolution at grain boundaries after aging at 750 °C for 10, 30, 60 and 120 minutes. Increase brightness slightly and consistently across the selected panels for print legibility; disclose the image adjustment in the attribution. The paper is published under CC BY 4.0. Assess whether the sequence provides a meaningful visual complement to the book's concise electrochemical explanation of corrosion.
+
+[015] p. 207 / Problem P10.13 / Throughout the book: Check the spacing between problem labels and the beginning of question text. Longer labels such as "P10.13" may spill into or overlap the text. Increase the separation wherever necessary, keeping the layout compact but ensuring that labels and question text never touch or overlap. Check all problems for this issue.
+
+[016] p. 251 / "In practice" box / Throughout the book: Titles such as "In practice Warm bodies glow in the infrared" look awkward without punctuation between the box type and its descriptive title. Proposed house style for approval: "In practice: Warm bodies glow in the infrared" (colon and single following space, retaining sentence case). Check analogous titled boxes across the book and apply one consistent separator once Oli approves; update the book's style/rules file accordingly.
+
+[017] Throughout the book / Box titles (e.g., "A look back"): Extend the review of colon-versus-dash punctuation to all comparable recurring box headings, not just "In practice". Check the visual effect of any added separator on narrow boxes and long titles: it must not cause an awkward line break, especially a stranded label or punctuation at the end of a line. Choose a consistent convention that looks good in the actual typeset layout; inspect and adjust wrapping as necessary. This supplements the p. 251 comment, with the final rule pending Oli's approval.
+
+[018] Fig. 13.11 / Bragg diffraction: The current diagram is still confusing. Redraw the figure. Show two incoming (incident) rays and two outgoing (diffracted/reflected) rays, and mark the path difference clearly as Delta x (or an equivalent symbol) so the geometry underlying Bragg's law is unambiguous. Check the explanatory labels and text against the revised diagram.
+
+[019] p. 264 / Quantum Mechanics / Time-independent Schrödinger equation: Replace the passage "This is the Schrödinger equation, in full the time-independent Schrödinger equation. It cannot be derived from anything more basic" with exactly "This is the time-independent Schrödinger equation." The claim that it cannot be derived from something more basic is misleading: for a time-independent Hamiltonian, the stationary-state equation follows from the time-dependent Schrödinger equation by separation of variables. Check that the surrounding discussion does not repeat the mistaken claim.
+
+[020] Fig. 14.3: The label "area between" extends slightly over the dotted lines. Adjust its placement and/or line wrapping so the text does not overlap the lines. Consider a line break after "area" ("area" / "between") if it improves legibility, and inspect the revised figure to ensure the alignment remains clean.
+
+[021] p. 272 / Quantum Mechanics / 1927 Solvay Conference photograph: Replace "The group photograph of the participants is not free to use until 2033, and this open book therefore does not reproduce it." with "The group photograph of the participants is not free to use until 2033, but can be found online." IMPORTANT: Withdraw the earlier Quantum Mechanics part request to consider including this photograph. Do not reproduce the Solvay group photograph in the book; refer readers to it online instead.
+
+[022] Section 15.2 / Section title: Remove the unnecessary comma in "Boxes in more dimensions, and tunneling" so that the title reads "Boxes in more dimensions and tunneling". These are only two coordinated topics; an Oxford comma does not apply here. Check this type of punctuation in other section and chapter titles during the book-wide style pass.
+
+[023] Preface / Math notes: Replace "Throughout the text, Math notes explain each mathematical step where it is needed, so that no one has to turn to an appendix in the middle of an argument." with exactly "Throughout the text, Math notes show each mathematical step where it is needed, so that no one has to turn to an appendix in the middle of an explanation."
+
+[024] Physical constants page / second sentence under title: Replace the sentence "The relative uncertainty is the CODATA relative standard uncertainty." with exactly "The relative uncertainty is the estimated uncertainty divided by the value of the constant, using values recommended by CODATA."
+
+[025] p. 5 / Section 0.2 / Key idea: Replace "An exponential describes an amount that falls by equal fractions in equal times, a derivative is the slope that gives a rate, and an integral is the area that adds up small contributions" with "Exponential decay describes a quantity that falls by equal fractions in equal times, a derivative is the slope that gives a rate, and an integral is the area that adds up small contributions."
+
+[026] p. 11 / Section 0.3 / Trinity example / Opening sentence: Consider replacing "At Trinity, the first nuclear test, in 1945, Enrico Fermi stood about ten miles (16 km) from the explosion." with "During the first nuclear test at Trinity in 1945, Enrico Fermi stood about ten miles (16 km) from the explosion." Keep 1945 for historical context and avoid the interrupted phrasing.
+
+[027] p. 11–12 / Section 0.3 / Fermi story / Structure and flow: The Fermi/Trinity story seems to trail an otherwise smooth subsection awkwardly. Reconsider whether it belongs here; either integrate it more explicitly into the estimates-and-approximations argument, move it to a short sidebar, or omit it if it interrupts the flow.
+
+[028] p. 17 / Opening box / "Why it matters" / Throughout the book: The wording "and when it fails by a factor of two" seems arbitrary or insufficiently motivated; check whether the factor of two has a specific basis in the chapter, and revise or remove it if not. More broadly, review the "Why it matters" text in all chapter-opening boxes for accuracy, clarity, pedagogical relevance, and a convincing link to the chapter content.
+
+[029] Section 1.1 / The ideal gas / Opening “Key idea”: Consider adding “away from condensation” to qualify the statement that every gas approximately obeys pV = nRT at sufficiently low pressure. This may improve precision by acknowledging temperature-dependent deviations near condensation; wording is tentative, pending review.
+
+[030] Fig. 1.1 / Caption / Magdeburg hemispheres: Mention Otto von Guericke’s role in developing the air pump. Consider inserting “, inventor of the air pump,” after his name (or a historically precise equivalent). Keep the caption concise.
+
+[031] Section 1.3 / Wording: Replace "The two families ..." with "The two curve families ..." or "The two families of curves ...", whichever reads more naturally in context.
+
+[032] Section 1.3 / Compression factors / Wording: In "Helium has no dip at all, and its compression factor climbs from the start. So does that of hydrogen (not shown), which reaches 1.38 at 600bar.", the phrase "So does that of hydrogen" reads awkwardly. Consider revising to "Helium has no dip at all, and its compression factor climbs from the start. The compression factor of hydrogen (not shown) also increases from the start, reaching 1.38 at 600 bar." Preserve the scientific meaning and check consistency of spacing around units.
+
+[033] Chapter 2 / Opening “Why it matters” box / Wording: The opening “Every engine, battery and metabolism is bookkeeping of energy” is awkward and its meaning is unclear: engines, batteries, and metabolic processes do not literally perform bookkeeping. Revise to make the intended energy-conservation idea concrete. Possible wording: “Engines, batteries, and metabolic processes all transform energy, and thermodynamics tells us where that energy goes.” Check the remainder of the box for flow and consistency with the chapter.
+
+[034] Section 2.1 / Opening “Key idea” / First law: Reconsider “Energy crosses the boundary of a closed system only as heat or as work; the change in internal energy is their sum, ΔU=q+w, although q and w themselves depend on the path.” The distinction between path-dependent heat/work and path-independent internal-energy change could be clearer. Suggested: “Energy crosses the boundary of a closed system only as heat or work. Although heat and work individually depend on the path, their sum, ΔU = q + w, depends only on the initial and final states.”
+
+[035] Section 2.1 / Wording: Replace “two quite different ways. A hot plate” with “For example, a hot plate”. Check the surrounding sentence to ensure the transition reads naturally after the change.
+
+[036] Section 2.1 / Opening paragraph / Heat and work: Reconsider “Thermodynamics accordingly keeps account of the energy a system holds and of the energy that crosses its boundary, but never of heat or work stored inside it.” This awkwardly suggests heat and work might be stored in a system. They are modes of energy transfer across the boundary, not stored forms of energy. Suggested revision: “Thermodynamics tracks changes in a system’s internal energy and energy transferred across its boundary as heat or work.”
+
+[037] Section 2.1 / System boundary / Wording: Reconsider “and every transfer of energy in this chapter is counted where it crosses that boundary.” The word “where” is confusing: the point is that energy transfer is accounted for as it crosses the boundary, not at a particular spatial location. Suggested minimal change: “and every transfer of energy in this chapter is counted as it crosses the system boundary.” Check the surrounding sentence for flow.
+
+[038] Section 2.1 / System walls / Wording: Reconsider “The walls of a system are classified in a similar way, by whether energy can pass through them because of a temperature difference.” The phrase “by whether” is clunky and the entire sentence is unnecessarily cumbersome. Suggested revision: “System walls are also classified according to whether they permit energy transfer as heat.” Ensure it leads naturally into diathermal and adiabatic walls.
+
+[039] Section 2.1 / Warming water / Clarity and overall subsection review: Reconsider “and that is why no measurement on the warmed water of the opening example reveals how it was warmed.” The claim “no measurement” is too sweeping, and the connection to path independence is unclear. Suggested wording: “If the water ends in the same equilibrium state, its internal energy is the same whether it was heated on a hot plate or warmed by stirring.” More broadly, Section 2.1 has accumulated several awkward or potentially misleading formulations concerning heat, work, and system boundaries; review the entire subsection for conceptual precision, flow, and consistency rather than just applying isolated sentence edits.
+
+[040] Fig. 2.3 / Section 2.1 / Stirrer example: Clarify the physical mechanism in the figure discussion and associated sentences. The stirrer initially transfers mechanical work into macroscopic motion (kinetic energy) of the liquid; viscous dissipation then converts this organized motion into increased internal energy, producing the temperature rise. The current wording is confusing; this may need only a small edit.
+
+[041] Thermodynamics part / Phase transitions / Addition: Add a concise discussion of first-order and second-order phase transitions, including the Ehrenfest classification. Limit it to approximately two paragraphs integrated into an existing appropriate section, not a separate subsection.
+
+[042] p. 75 / Chapter-opening Key idea / Heat engine and entropy: Reconsider the causal explanation in “An engine that runs in cycles between two reservoirs can turn at most the fraction 1 − Tcold/Thot of the heat it absorbs into work, because the total entropy of the reservoirs cannot fall.” The “because” clause may not be the best or clearest way to express the thermodynamic basis of the Carnot efficiency limit. Review the explanation and wording.
+
+[043] Section 4.3 / Power plants / Wording: Reconsider “The rest, more than half of all the heat released, left the plants as warm water and warm air.” The phrase “more than half of all the heat released” is confusing. Suggested clearer wording: “The remaining energy—more than half of the energy originally supplied—was carried away from the plants as heat in warm water and air.” Check that “energy originally supplied” matches the preceding discussion.
+
+[044] Section 4.3 / Diesel engine and car engine / Clarity: In “the diesel engine of Section 2.4 and the engine of a car,” specify “the combustion engine of a car” (or similar) to distinguish internal-combustion vehicles from electric vehicles, which are now common.
+
+[045] p. 76 / William Thomson / Baron Kelvin: Near “Baron Kelvin,” add a short clarification such as “better known as Lord Kelvin.”
+
+[046] p. 76 / Carnot cycle / Reversibility: Reconsider “The two adiabatic steps are what keep the cycle reversible throughout.” This is misleading and possibly unnecessary: all four steps of the ideal Carnot cycle (two isothermal and two adiabatic) are reversible processes. Revise or remove the sentence.
+
+[047] p. 77 / Section 4.3 / Carnot efficiency derivation / Redundancy: Reconsider whether both the narrative lead-in (“The same accounting holds for any temperatures and volumes, and it leads to an efficiency that depends on the two temperatures alone. Two rules for logarithms and powers carry the derivation.”) and the Math note (“By the quotient rule of Section 4.1 with ln 1 = 0, ln(a/b) = −ln(b/a). Two positive ratios raised to the same nonzero power are equal only if the ratios themselves are equal.”) are needed. They may be overly elementary or interrupt the derivation; review for concision while retaining any necessary mathematical explanation.
+
+[048] p. 77 or nearby / Carnot cycles / General reversible cycles: Check carefully whether the book already explains that an arbitrary reversible thermodynamic cycle can be represented or approximated, in the appropriate limiting sense, by a potentially infinite collection of elementary reversible Carnot cycles (isothermal and adiabatic steps). If this idea is not already presented, add a brief explanation to show how the Carnot-cycle argument extends beyond the four-step cycle.
+
+[049] Overall Carnot cycle section / Flow: The discussion feels somewhat too drawn out and occasionally circles back to earlier points. Review for repetition and tighten the overall organization and flow.
+
+[050] p. 79 / Carnot cycle / Sentence clarity: Clean up the complicated sentence “It would, however, have q_cold = 0 and so take the entropy q_hot/T_hot out of its one reservoir, while the work it delivers carries no entropy anywhere.” Preserve the intended explanation while simplifying the wording.
+
+[051] p. 79 / Clausius statement / Example: Keep the important statement that heat cannot spontaneously pass from a colder body to a hotter one as the only result of a process, but simplify the freezer-to-kitchen example. The exact values (1.00 kJ, 255 K, 295 K, and ΔS_tot = −0.53 J K⁻¹) are unnecessary and distract from the central point. Prefer a qualitative explanation.
+
+[052] p. 79 / Clausius inequality / Opening: The passage beginning “The engine argument rested on one idea, and it can be stated for any small step of any process. A system that takes in the heat đq from surroundings at the temperature T_sur (the T of Eq. 4.4) lowers their entropy by đq/T_sur, because the surroundings keep their temperature.” is not clear enough. Improve the explanation and wording.
+
+[053] p. 83 / Common misconceptions / Frozen-in disorder: Reconsider “A crystal that freezes in random orientations, such as carbon monoxide or ice,” because the wording is imprecise and the examples involve different kinds of disorder. Prefer wording such as “Some crystals retain frozen-in disorder, such as the orientations of CO molecules in solid carbon monoxide or the hydrogen arrangements in ice.” Check continuity with the following sentence.
+
+[054] p. 94 / Exact differentials / Terminology: Consider explicitly identifying the mathematical condition for exactness as “Euler’s criterion for exactness” (or “Euler’s condition of exactness”), with a brief cross-reference to the Math part. Check the terminology already used there and preserve consistency; no extended explanation needed.
+
+[055] p. 129 / Mole fractions / Notation: Students may be surprised by the appearance of y_B instead of the previously used x_B for mole fractions. Check carefully where y is first introduced, and add a very brief explanation of why y is used (for example, to distinguish vapor-phase mole fractions from liquid-phase mole fractions). Keep the explanation concise.
+
+[056] Fig. 7.4 / x-axis label: The figure looks great, but consider changing the x-axis label from x_C2H5OH to x_ethanol for readability.
+
+[057] p. 169 / Copper electrode / Wording: The passage is otherwise excellent, but “At its copper” is awkward. Reword as “At its copper part” or, if appropriate in context, “At the copper electrode.” Preserve the explanation that copper ions rather than hydrogen ions take up electrons and that no hydrogen bubbles form.
+
+[058] Section 10.4 / Opening “Key idea” / Arrhenius temperature dependence: Consider revising “A rate constant rises with temperature” to “A rate constant often rises with temperature.” Not all reactions follow Arrhenius behavior, and temperature dependence is not universally an increase. Preserve the introductory clarity while avoiding an absolute statement.
+
+[059] p. 222 / Predator–prey example: Briefly mention the classic hare–lynx predator–prey pair in parentheses (e.g., “hare and lynx”) near the discussion. Keep this addition concise.
+
+[060] p. 225 / Belousov–Zhabotinsky reaction / Terminology: In “The best-studied chemical clock is the Belousov–Zhabotinsky reaction, in ...”, replace “chemical clock” with “chemical oscillator”.
+
+[061] Fig. 24.2 / Ethanol ¹H NMR / OH signal: The simulated OH singlet is placed at δ = 1.32 ppm, which is a plausible reference shift, but a measured ethanol spectrum in the AIST SDBS database (HSP-01-876, CDCl₃) shows the OH signal near 2.6 ppm. Consider shifting the simulated OH peak to approximately 2.6 ppm so that it is clearly separated from the CH₃ triplet near 1.25 ppm and matches that experimental example. Note briefly that the OH chemical shift varies with concentration, hydrogen bonding, temperature, and sample conditions. Retain the disclosure that Fig. 24.2 is simulated, not recorded.
+
+[062] p. 172: In practice box ... the chemical reaction has a line break before the second product (3 CO2(g)) which seems unnecessary
+
+[063] P. 205: "The Lindemann–Hinshelwood mechanism separates
+the two events,
+(1, −1) A + M ⇌ A∗ + M
+(2) A∗ → products"
+I feel having the labels before the reactions is unusual. Not sure what the book-wide rule is but smthg like (R1, R2) after the reaction is more common. Think it through ...
+
+[064] P. 225: "One recipe for a 3mL batch has, after mixing, sulfuric acid at 0.9molL−1, potassium bromate at 77mmolL−1 and potassium bromide at 20mmolL−1. It is completed by malonic acid, CH2(COOH)2, at 100mmolL−1 and two catalysts, ammonium cerium(IV) ni-
+trate at 8mmolL−1 and ferroin, an iron complex, at 0.05% (mass per volume). Both catalysts are oxidized and reduced during each cycle. Ferroin is red, and its oxidized form, ferriin, is blue, so ferroin makes the cycle visible. It is not merely an indicator, however, but takes part in the reaction as the cerium does." What is the source of this recipe? Also Ce and ferroin are rearely ever used together. I suggest to keep this more descriptive and add a figure of the ferroin BZ patterns in a small Petri dish, where the recipe is listed in the caption. I will provide photo and concentrations separately. If I forget, remind me.
+
+[065] p. 225 / BZ oscillation paragraph: The passage beginning “Stirred at room temperature, the mixture switches between red and blue with a period of 68.6s, measured over all cycles after the first” is too specific. Simplify to: “Some stirred BZ solutions undergo periodic color changes, with oscillation periods ranging from seconds to minutes.” Remove the detailed numerical period and cycle-counting explanation.
+
+[066] P. 226: Either roll the original recipe into the "In practice" box or delete the box.
+
+[067] Eq. 12.12: The first/second line of the equation moves the × N_A term into the second line, which seems avoidable. Please adjust the equation layout so the term stays on the first line if possible.
+
+[068] P. 243: Opening box of chapter: "Dark lines in sunlight name the sodium in the Sun’s atmosphere, and electrons fired at a crystal come back in sharp beams, as waves do." Reconsider the word "name" and I don't quite get "sharp beams" ... we have diffraction
+
+[069] P. 244 and elsewhere (e.g., eq. 13.1): \vu and v look very similar. This could be confusing. How do other books handle this?
+
+[070] P. 247: "The best laboratory blackbody is a cavity with a small hole in its wall. Light that enters the hole bounces around inside and is absorbed before it can find the hole again, so the hole is a perfect absorber." This sounds misleading ... reconsider wording ... the hole release a little bit of radiation and the radiation stems from the walls (say this better)
+
+[071] P. 247-248: I think the step from the equipartition theorem to Rayleigh-Jeans is fairly long and still not clear. I think understanding the link to kB T might be sufficient. Just be clear that we dont show it; or alternatively keep it and make it more understandable (I'm afraid this might take up too much space for an eq that doesnt hold)
+
+[072] p. 248: reword "The reason for so simple a law lies ..."
+
+[073] Blackbody radiation and Rayleigh-Jeans: do we mention the term "ultraviolet catastrophy"? Should we?
+
+[074] P. 249: "A hotter blackbody emits more at every wavelength, and at 500 nm a surface at the temperature of Rigel emits about 15 times as much as one at the temperature of the Sun." Break sentence with a period or semicolon replacing ", and".
+
+[075] P. 251: "Divided by 𝑒, Eq. 13.13 ..." ... indicate that e is the elementary charge
+
+[076] P. 256: "The electrons that came back formed a strong beam at one angle, 50° from the direction straight back along the incoming beam. X-rays leave a crystal in sharp beams of this kind." complicated sentence; also uses back twice Also the paragraph below could benefit from some editing.
+
+[077] Book level: Check that hbar is defined and we make it clear how to "say" it. I saw it on p. 257, and couldn't recall seeing it earlier
+
+[078] P. 264: "solves it for one case after another" sounds a bit painful and unmotivating ... perhaps for several insightful cases ... something like that
+
+[079] P. 264: "which we take up on the way" is this clear? perhaps discuss or introduce?
+
+[080] P. 264: Please check that we explained earlier that E_k = 1/2 m v^2 = p^2 / 2m
+
+[081] P. 265: "The Hamiltonian 𝐻ˆ is shorthand for the recipe “take −ℏ2/2𝑚 times the second derivative of the function, and add 𝑉 times the function,” and with it the Schrödinger equation reads" ... psi is not part of the Hamiltonian
+
+[082] Kinetics: BZ photo to use https://commons.wikimedia.org/wiki/File:Belousov-Zhabotinsky_reaction_pattern_-_Steinbock_laboratory.jpg
+
+[083] Page 272 or nearby: "All operators of quantum mechanics act on a sum one term at a time, and a constant factor passes through them unchanged, Â(c_m ψ_m + c_n ψ_n) = c_m Âψ_m + c_n Âψ_n," ... the equation has an undesired line break before the plus sign. See whether you can fix it.
+
+[084] P. 265: The Euler derivation is too complicated. Isn't it simpler to start with f = cos(phi) + i sin(phi), then f', solve f' = i f, apply f(0)
+
+[085] P. 266: Reading about the phase here, makes me wonder whether phase should have been introduced in our detailed (earlier) wave discussion. If yes, try not to make the section longer.
+
+[086] P. 266 (free translational motion): Should we briefly mention that the 2nd derivative yields two integration constants ...?
+
+[087] P. 269: "in his papers on collisions" might confuse students. Consider deleting this half-sentence. Keep Max Born and year obviously.
+
+[088] P. 270: The lengthy details of the Gaussian example in the text distract and discourage. Not sure how to fix this, but it would be good to address/resolve. Be careful: the Gaussian example is mentioned again later in the book.
+
+[089] P. 270: "The probabilities of the Worked example hold ..."  ... perhaps I mentioned this before but the "Worked example" in the same exact font looks weird
+
+[090] P. 272: I don't want to complicate things but mass m etc can be measured but doesn't have an operator associated
+
+[091] P. 278: "From atoms to baseballs The principle constrains..." ... add uncertainty to give "The uncertainty principle ..."
+
+[092] P. 287: The last eq (2D Schroedinger eq) should be in one line. I understand you tried to avoid overfull boxes, but perhaps we should check all eqs for cases where an undesirable line break can be avoided.
+
+[093] P. 290: "Color set by size" ... there have been many examples published/posted of different colored vials with quantum dot suspensions of different dot sizes. is there a nice one available in the open domain for inclusion here? would make a cool figure. Candidate sources: U.S. Department of Energy/Los Alamos image (public domain): https://commons.wikimedia.org/wiki/File:U.S._Department_of_Energy_-_Science_-_393_003_008_(9558079674).jpg ; Rice University CdSe vials with size labels (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:CdSe_Quantum_Dots.jpg . Check image fit and attribution/license before insertion.
+
+[094] P. 294: The Taylor expansion here seems not essential to the story. What do you think?
+
+[095] P. 302: "We assume that forces we need not describe hold the particle" ... the we need not describe got me stuck while reading (the idea is correct obviously)
+
+[096] Chapter 17 (first section): I feel we fail to introduce the Rydberg constant and then on p. 317 refer to it as if it were known to the students.
+
+[097] p. 11 / Example 0.3: The estimate of half an acre should use approximately 2000 m² rather than the overly precise 2023 m². Use this rounded value consistently in the film-thickness calculation (5 × 10⁻⁶ m³ / 2000 m² ≈ 2.5 nm). The original area was only a rough guess, so four significant figures are inappropriate.
+
+[098] The opening two paragraphs of 17.1 feel a bit disjonted ... I mean the part "A formula that contains nothing  ... speed of light."
+
+[099] P. 316 (17.1): "At the distance a0 = ..." needs a hint of explanation. Perhaps replace "from the constants of nature" with what this length is.
+
+[100] P: 316: I find the short explanation of the reduced mass \mu a bit convoluted. Clean it up.
+
+[101] Eq. 17.6 has an unfortunate line break that is also a column break
+
+[102] Section 17.1: Check that we can't shorten the text a little bit. I also wonder whether we somewhere deal with the derivation of the Laplacian in spherical coordinates. Let's discuss this.
+
+[103] Throughout the book: Check for missing Oxford commas see comment [013], and find a good rule to bring in more commas after introductory expressions ... improves readability. E.g., "At 𝑛=100 [,] the electron of hydrogen is bound by only ..." (p. 324)
+
+[104] P. 324: "𝑛 to 𝑛+1 is 𝑅∞𝑐[1/𝑛2−1/(𝑛+1)2]. With 𝑓(𝑛)=𝑛−2 the bracket is 𝑓(𝑛)−𝑓(𝑛+1), which the linear approximation of Eq. 0.8 puts close to −𝑓′(𝑛) times the step of 1; the power rule gives 𝑓′(𝑛)=−2𝑛−3," ... this is too complicated for student readers. Simplify this technical part to the verbal essence. Evaluate the entire book for unnecessary math excesses in the middle of a sentence. Be careful editing those and ask me as needed. Regarding the Rydberg atoms, it feels like you never conclude/state that they a very "sensitive" states (not sure what the best word is).
+
+[105] P. 326: "A small magnet, such as a loop of current, has" ... reword to perhaps something like "a wire loop" (don't make it too long; mine misses current). Also "as an atom’s is" might be improvable.
+
+[106] "Otto Stern and Walther Gerlach built such a sorter in Frankfurt (Figure 17.7)." Add the year.
+
+[107] P. 327: Please double check the details of the cigar story.
+
+[108] Around p. 329: I would expect term symbols to show up for multi-electron atoms. Is this a good placement? Let's discuss this ... could be important.
+
+[109] Chapter 18: pages 333-337 create a technical challenging gateway into this important chapter. I am worried that only few instructors will introduce multi-electron atoms this way, causing problems getting to penetration&shielding, Pauli etc. 
+
+[110] Section 18.4: Glad to see the term symbols come in in a more familiar place.
+
+[111] P. 346: "The terms of one configuration differ in energy, and three empirical rules, ... J lies lowest." I feel this part could use bullets or some formatting element that is consistent with the book style and sets the rules optical more apart.
+
+[112] Perhaps mention the German pronunciation of Hund briefly (not sure).
+
+[113] P. 351: "The same pairing, with s and p orbitals mixed so that they point along the bonds, describes the bonds and angles of methane, ethene, and acetylene." Bad sentence; either rewrite or delete.
+
+[114] P. 351: "harmonic oscillator is the curvature d2𝑉d𝑅2 at the minimum." Does the inline fraction for the derivative here and below follow our book's conventions? It looks slightly off ... not sure.
+
+[115] Figure 19.5: It looks a bit overwhelming. Perhaps we can use different colors for N and O (but our color scheme) and black for the arrows? 
+
+[116] Section 20.1 - opening paragraph: I like the idea of this paragraph very much, but the wavelength is distraction (I think). Also are we sure about the claim? Check the 2020 paper by Liu, Frankcombe, and Schmidt, "Visualizing the 30-Dimensional Antisymmetrized Electronic Structure of Water: The Emergence of Lone Pairs" (JPC Lett).
+
+[117] Section 20.3 - opening paragraph: Is it clear that we are talking "effective electrostatic field experienced" here? Is this opener correct (exchange term)? Don't overcomplicate though ...
+
+[118] P. 387: When we go through the computational example, perhaps we should point out that LLMs can assist with the installation of things 
+
+[119] Section 21.1 - opener: "1.633 D" ... spell out unit ok here under book rules? If yes, it might increase readability.
+
+[120] Figure 21.2: The caption seems partly redunandant and I assume we start at the upper, left box.  
+
+[121] P. 396: "Buckminsterfullerene, C60, a hollow cage of carbon atoms, has its atoms at the corners of 12 pentagons and 20 hexagons, [following] the pattern of a soccer ball." Add the word "following".
+
+[122] P. 404: "A common reading of an infrared-inactive vibration is that the molecule does not vibrate that way at all." Is this really a common misconception?
+
+[123] P. 415: Table 22.2 splits the box Example-22.2 box (which seems there in three parts). Can this be smoothed out for the sake of the example?
+
+[124] P. 416 - common misconception: Great piece but "where the Boltzmann factor turns the count over" is a bit strange (I mean the last four words).
+
+[125] P. 427: Great opening but the paragraph "Earth’s surface, at a ..." gets a bit overloaded for the human reader. Inline eqs and numbers make the reading difficult for the student here. Defuse a bit.
+
+[126] P. 432: Double-check that we don't have carotene spectrum in Figure 23.1 twice in the book.
+
+[127] Section 23.3: Let's sneak the structural formula of ruby (Al2O3:Cr?) somewhere without disrupting flow.
+
+[128] Pages 441-442: Lots of back-reference to other section in "What makes laser light special" ... remove a few to increase readability.
+
+[129] Section 24.1: "so the gap of the chapter opening is 3.7×10−7 of a bond energy, less than a millionth" ... less of millionth seems good enough ... I don't even get the chapter opening and the 3.7e-7 number complicates the reading
+
+[130] P. 446: "13C, only 1.06% of natural carbon" change to something like "which accounts for only 1.06" and for balance "which suggests that protons pair" to something like "suggesting that"
+
+[131] This late in the book (NMR) we seem to be making too many references to earlier sections (and eqs). Defuse
+
+[132] Tab 24.2: "Electronegative neighbors move a proton away from TMS" is awkward. The proton doesn't move ... its resonance shifts downfield relative to TMS.
+
+[133] P. 453: The second half of "The net magnetization and the rotating frame" looks a bit crazy at first glance formatting-wise (bold M's, numbbers, inline eqs). Please review if it can be softened a bit in the interest of readability.
+
+[134] Eq. 24.11: Why cos? Usual FT is complex exponential. It might be fine/good
+
+[135] Fig. 24.6: Do intensities refer to the integrated signal or the derivative amplitude ... students might get confused. Mention in caption?
+
+[136] Chapter 25 - opening box: "up than a single moving point would" ... I assume you mean monatomic particles. Perhaps just say helium? Perhaps I miss something.
+ 
+[137] Section 25.1: opening is very good ... the look back to earlier section works here. The dice example is also good (as I had hoped) but "which is like keeping only the throws with one given sum" might confuse students ... not sure, you decide.
+
+[138] P. 462: mention the word "factorial" early, so students know how to "say" N!
+
+[139] Fig. 25.2: move the "N=7" a bit closer its curve; also "The narrowing in two halves of a box is Figure 4.2." might be better to delete
+
+[140] P. 463: line break in the start of ln W \approx is unfortunate
+
+[141] P. 468: "A nitrogen molecule in one liter of room air can reach about 10^29 translational states; shared ..." ... perhaps provide a hint of QM 3D-box here. The number appears out of thin air.
+
+[142] P. 469 (right column)" "With a = ..." ... this is also an overloaded sentence.
+
+[143] Fig. 25.8: I believe conversion is normally performed during liquefaction, using catalysts. Also, the heat released when RT hydrogen converts to nearly pure para-hydrogen is greater than the latent heat of vaporization of liquid hydrogen. Perhaps mention in caption? Perhaps the box below makes some of it clear ...
+
+[144] Fig. 25.9: the curves shows a bit of an overshoot at around 2-3 K. Is this correct? 
+
+[145] P. 481: "Because U is a constant equal to ..." is again a bit too intense for enjoyable reading
+
+[146] P. 485: There are interesting annecdotes about Sackur and Tetrode ... perhaps a history box? Something like 
+"In 1912, Otto Sackur and Hugo Tetrode independently derived the equation for the absolute entropy of a monatomic ideal gas. Tetrode was a 17-year-old Dutch prodigy who largely avoided academic life and personal contact with other scientists. Reportedly, when Einstein and Ehrenfest attempted to visit him, his housekeeper turned them away with the words “Sir is not receiving visitors.” Sackur was a German physical chemist who died at just 34 in a laboratory explosion in 1914, while conducting military research during World War I."  You know best ... Tetrode is "fun", not 100% sure about the death ...
+
+[147] Throughout the book: we have firm sig figs rules which is good, but I sometimes feel that six sig fig numbers etc in the main text disrupt the flow and make the reading harder. Also sometimes 298.15 K might read better as room temperature (where acceptable). What are your thoughts? Let's discuss ...
+
+[148] P. 505: Do we require the indent before the opening "This part of the book"? Also a small vertical space before the "Substances" heading is needed. Also a slightly larger vert space between the different substance would make things easier/nicer.
+
+[149] Table D.5: Would it makes sense to note the groundstate term symbols or would it break with the overall registry idea?
+
+[150] P. 527: Add a small vert space before the first entry (currently Archer). Also for the sources: how will this url's (non doi) hold up? should we add one last access date in opening description with a final check of all url's?
+
+[151] How do you feel about adding a few conceptual questions per Chapter (to the problems/challenges). If yes, preface might need to be updated slightly too. Let's discuss.
+
+[152] P. 110: "Supercritical carbon dioxide is a solvent that leaves nothing behind." I like the little bit more casual idea but is it ok to write this?
+
+[153] [removed]
+
+[154] Table 0.1: Mention deci and centi in the footnote?
+
+[155] Section 0.3: I feel a bit underwhelmed by this part. The key idea is of course that R ~ 10 J/mol K etc. allowing you to estimate things quickly like described but there is more useful stuff out there like arithmetic versus geometric means, dominant-term approx (often used in the book), scaling laws (L^2 etc), bounding an answer. Perhaps Fermi problems can go or become a side comment (the bomb estimate is anyway not resolved).
+
+[156] Perhaps in Chapter 0: can we include somewhere a calculation showing that H2O(l) is about 55 mol/L. Perhaps it is already somewhere?
+
+[157] P. 17: "... one another, so that fixing any three of them fixes the fourth." Change fixes to sets (or something similar)?
+
+[158] P. 47: Would it make sense to talk about critical opalescence at the critical point? Nothing too long but it's a fascinating effect. Is it somewhere else?
+
+[159] P. 52: Mention that Plimsoll was a British politician who regulated cargo ships with that sign?
+
+[160] P. 58 - last paragraph (2nd half): this gets hard to read.
+
+[161] P. 137 or closeby: Consider adding https://commons.wikimedia.org/wiki/File:Human_Erythrocytes_OsmoticPressure_PhaseContrast_Plain.svg (if permitted and good enough).
+
+
+
+

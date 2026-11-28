@@ -1,0 +1,11 @@
+% Bold, reduced-text revision. Build with XeLaTeX; Arial must be installed.
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage{fontspec}
+\setmainfont{Arial}
+\setsansfont{Arial}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\begin{document}
+\input{openpchem_figure.tikz}
+\end{document}

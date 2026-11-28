@@ -1,0 +1,5 @@
+job_id,arrow_label,source,section,repeat,model,reasoning_effort,score,sol_mean,sol_runs_n,deviation_from_sol_mean
+A01,M1,OpenPChem,2.1,1,gpt-6.2-astra,max,8.266666666666667,8.252777777777778,3,0.013888888888889284
+A03,M2,OpenPChem,2.1,2,gpt-6.2-astra,max,8.2,8.252777777777778,3,-0.05277777777777892
+A02,D1,DeVoe,3.1,1,gpt-6.2-astra,max,7.122222222222222,7.125925925925926,3,-0.0037037037037039866
+A04,D2,DeVoe,3.1,2,gpt-6.2-astra,max,7.261111111111111,7.125925925925926,3,0.1351851851851853
