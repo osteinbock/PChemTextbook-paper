@@ -7,7 +7,8 @@ reviewed and evaluated it.
 
 The book itself, with its sources, rule files, data registry, compute scripts, working records and ledger, is in its
 own repository: https://github.com/osteinbock/PChemTextbook. This repository holds the records of the process around
-it: diaries, reviews, the evaluation, the similarity screening, the paper's figures and the pilot translations.
+it: diaries, reviews, the evaluation, the text metrics, the similarity screening, the paper's figures and the pilot
+translations.
 
 ## Where to find what the paper reports
 
@@ -25,6 +26,7 @@ it: diaries, reviews, the evaluation, the similarity screening, the paper's figu
 | The similarity screening of selected version 1 passages | `similarity_screening/PChem_V1_Combined_Similarity_Reports.pdf` |
 | The automated quality assessment (Figure 3) | `evaluation/GPT_evaluation_archive_2026-11-28.zip`; open `START_HERE.md` inside |
 | The six errors found by that assessment | Book repository: `KNOWN_ISSUES.md` and issues #1 to #6 |
+| Text metrics of the book and four open textbooks (Table 1) | `text_metrics/`; open `README.md` inside |
 | Figures 1 to 3 | `figures/figure1/`, `figures/figure2/` (TikZ source), `figures/figure3/` (data and plotting script) |
 | The Chinese and Indonesian pilot translations | `pilot_translations/` (PDFs); their rule files and term bases are in the book repository under `translations/zh/` and `translations/id/` |
 

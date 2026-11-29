@@ -1,0 +1,22 @@
+Medians over 1,000-word chunks. Range check and d: book vs DeVoe, Snee, Ellgen, Fleming (DeVoe from LibreTexts).
+
+                                                 Book  DeVoe PDF      DeVoe       Snee     Ellgen    Fleming    range      d
+sentences / chunks                          22778/451   6316/140    3289/72    4029/86  10595/198    3692/65
+Words per sentence                              20.41      22.80      22.58      21.76      19.32      18.11       in  +0.02 
+Sentences >35 words, %                           4.08      12.12      12.77       8.08       5.61       3.85       in  -0.33*
+Flesch-Kincaid grade                             9.79      12.29      12.65      11.93      11.95      11.13    below  -0.80*
+Sentence-length CV                               0.40       0.48       0.49       0.43       0.47       0.46    below  -0.55*
+Formulas/sent., unmerged (Table 1)               1.59       1.33       1.22       0.54       0.82       0.52    above  +0.61*
+>=3 formulas+numbers, % (Table 1)               31.91      25.83      22.90      13.19      11.58       7.69    above  +0.68*
+Formulas/sent., merged                           1.21       1.08       1.13       0.53       0.80       0.51    above  +0.46*
+  terms per sentence                             0.53       0.92       0.81       0.21       0.50       0.37       in  +0.13*
+  expressions per sentence                       0.20       0.02       0.11       0.05       0.07       0.05    above  +0.55*
+  equations per sentence                         0.40       0.07       0.14       0.23       0.17       0.06    above  +0.64*
+Expressions+equations per sentence               0.62       0.11       0.28       0.29       0.27       0.12    above  +0.67*
+Numbers per sentence (text+quantities)           0.81       0.38       0.34       0.52       0.10       0.16    above  +0.81*
+>=3 formulas+numbers, %, merged                 32.69      22.59      22.68      13.19      11.45       7.69    above  +0.75*
+>=3 expr./eq./numbers, %                        21.82       3.96       6.25       8.60       2.06       1.96    above  +0.88*
+Parentheses per sentence                         0.39       0.17       0.24       0.35       0.14       0.25    above  +0.41*
+Semicolons per sentence                          0.04       0.06       0.03       0.05       0.05       0.00       in  +0.06 
+
+* 95% bootstrap CI of d excludes zero.
