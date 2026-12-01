@@ -29,6 +29,7 @@ translations.
 | Text metrics of the book and four open textbooks (Table 1) | `text_metrics/`; open `README.md` inside |
 | Figures 1 to 3 | `figures/figure1/`, `figures/figure2/` (TikZ source), `figures/figure3/` (data and plotting script) |
 | The Chinese and Indonesian pilot translations | `pilot_translations/` (PDFs); their rule files and term bases are in the book repository under `translations/zh/` and `translations/id/` |
+| The second Chinese pass, a register rewrite after two native-speaking chemists read the first | `pilot_translations/OpenPChem_zh_pilot2_10.4_2026-12-01.pdf` (the cover is unchanged); plan, rules 0.3, fidelity check and blind translation-detection test in the book repository under `translations/zh/checks/rerun2/` |
 
 The diaries, reviews and reply letter are redacted copies, with personal, account and planning details removed; each
 redacted file says so in its first line. Commit hashes cited in the diaries refer to the book's earlier
