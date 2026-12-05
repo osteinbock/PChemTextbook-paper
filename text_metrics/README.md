@@ -27,3 +27,14 @@ The LibreTexts pages were read on 2026-11-29 (https://chem.libretexts.org/Booksh
 since. Ellgen and Fleming render math as images in their PDFs, and DeVoe's PDF math cannot be classified, so these
 three are read from the web pages, where inline math is LaTeX. On the web, part of DeVoe's prose sits in lists and
 boxes that the script does not read, which leaves 72 chunks of his text.
+
+## Version 2 (2026-12-05)
+
+Three fixes after an audit, all in `phaseA2.py` and `phaseB.py`:
+
+- The book is read up to its back matter (the first top-level PDF bookmark titled "Data": data tables, solutions,
+  image credits, index). The web sources already skip their exercise and summary pages.
+- Cross-reference numbers (Eq. 2.3, Figures 1.5 and 1.6, Section 4.6, Table 2, Chapter 12) are not counted as
+  numbers. LibreTexts `\ref{...}` becomes `#` instead of the digit 1.
+- A text-font subscript between two math runs may be followed by a space, so a formula such as K_sp = 1.8 × 10^−10
+  counts as one formula; before, PyMuPDF's space after the subscript split it in two.

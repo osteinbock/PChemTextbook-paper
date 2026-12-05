@@ -13,7 +13,12 @@ formulas at every text-font subscript and map '/' to '=', so its formulas cannot
    term        anything else: one symbol or a product of symbols (T, ΔG, C_p,m, RT, pV)
    Integer exponents (mol^-1, T^-1) are not operators.
 3. Per sentence: terms; expressions; equations; numbers = numbers in the text + quantities.
-   Heavy sentence: expressions + equations + numbers >= 3."""
+   Heavy sentence: expressions + equations + numbers >= 3.
+v2 (2026-12-05), three fixes after an audit:
+ - the book is measured without its back matter (data tables, solutions, credits, index; see phaseA2.py);
+ - cross-reference numbers (Eq. 2.3, Figures 1.5 and 1.6, Section 4.6, Table 2, Chapter 12) are not numbers;
+ - a text-font subscript between two math runs may be followed by a space ('K sp = 1.8 × 10−10' is one formula;
+   PyMuPDF writes a space after such a subscript, which split the book's formulas)."""
 import json, os, random, re, statistics, sys
 from collections import Counter
 sys.stdout.reconfigure(encoding='utf-8')
@@ -39,7 +44,12 @@ UNIT = (r'(?:(?:[kmµμnpcMGd]?(?:J|K|mol|g|m|s|Pa|bar|L|V|eV|Hz|W|C|A|atm|Torr|
         r'|°C|°|%)')
 TOK = r'(?:[=<>≈≤≥+\-−×·/()\[\]0-9.^′∂Δ]+|' + UNIT + r'(?:[−\-]?\d+)?|ln|log|exp)'
 # gap between two math runs that still belongs to one formula: operators, digits, units, ln; or one short token
-GAP = re.compile(r'\s*(?:' + TOK + r'\s*)*|[A-Za-z()]{1,3}')
+GAP = re.compile(r'\s*(?:' + TOK + r'\s*)*|[A-Za-z()]{1,3}\s*')
+# cross-references: a reference word followed by one or more reference numbers (Eqs. 2.3 and 2.4; Figure 1.5A)
+_REFNO = r'\(?(?:#|[A-Z]?\d+(?:[.\-–]\d+)*[A-Za-z]?)\)?'
+XREF = re.compile(r'(?i)(?:\b(?:Eqs?\.|Equations?|Sections?|Secs?\.|Chapters?|Ch\.|Figs?\.|Figures?|Tables?|Examples?|'
+                  r'Problems?|Exercises?|Box(?:es)?|Appendix)|§)\s*' + _REFNO +
+                  r'(?:\s*(?:,|and|or|to|–|-|&)\s*' + _REFNO + r')*')
 
 
 def merge(s):
@@ -95,19 +105,21 @@ def classify(run, latex):
 def measure(page, s, latex):
     base = ns['measure'](page, s)                    # Table 1 as it stands: words, syllables, unmerged formulas ...
     s = merge(s)
-    text_nums = len(NUM.findall(re.sub(M0 + '.*?' + M1, ' ', s)))
+    plain = re.sub(M0 + '.*?' + M1, ' ', s)
+    xrefs = XREF.findall(plain)
+    text_nums = len(NUM.findall(XREF.sub(' ', plain)))
     runs = re.findall(M0 + '(.*?)' + M1, s)
     kinds = [classify(x, latex) for x in runs]
     c = Counter(k for k in kinds if k)
     base.update(terms=c['term'], exprs=c['expression'], eqs=c['equation'], qty=c['quantity'],
                 nums=text_nums + c['quantity'], formulas_merged=sum(c.values()) - c['quantity'],
-                runs=[(x, k) for x, k in zip(runs, kinds) if k])
+                runs=[(x, k) for x, k in zip(runs, kinds) if k], xrefs=xrefs)
     base['heavy'] = base['exprs'] + base['eqs'] + base['nums']
     base['load_merged'] = base['formulas_merged'] + base['nums']
     return base
 
 
-raw = {n: ns['book_sentences'](v[0], v[1]) for n, v in BOOKS.items()}
+raw = {n: ns['book_sentences'](v[0], v[1], *v[3:4]) for n, v in BOOKS.items()}
 raw = ns['repair_ligatures'](raw)
 data = {n: [r for r in (measure(p, s, n in LATEX) for p, s in sents) if 6 <= r['words'] <= 90] for n, sents in raw.items()}
 
@@ -160,6 +172,7 @@ names = list(BOOKS)
 P('Medians over 1,000-word chunks. Range check and d: book vs ' + ', '.join(REFS) + ' (DeVoe from LibreTexts).\n')
 P(f'{"":42}' + ''.join(f'{n:>11}' for n in names) + f'{"range":>9}{"d":>7}')
 P(f'{"sentences / chunks":42}' + ''.join(f'{f"{len(data[n])}/{len(ch[n])}":>11}' for n in names))
+P(f'{"cross-references removed per sentence":42}' + ''.join(f'{sum(len(s["xrefs"]) for s in data[n]) / len(data[n]):11.3f}' for n in names))
 for k, label in KEYS:
     b, hs = med('Book', k), [med(n, k) for n in REFS]
     where = 'below' if b < min(hs) else ('above' if b > max(hs) else 'in')
@@ -189,6 +202,8 @@ with open(os.path.join(HERE, 'phaseB_samples.txt'), 'w', encoding='utf-8') as fh
         for kind in ('term', 'expression', 'equation', 'quantity'):
             xs = [x for x, k in allruns if k == kind]
             fh.write(f'  {kind}: ' + '  |  '.join(x.strip()[:60] for x in rnd.sample(xs, min(10, len(xs)))) + '\n')
+        xr = [x for s in data[n] for x in s['xrefs']]
+        fh.write(f'  cross-references ({len(xr)}): ' + '  |  '.join(rnd.sample(xr, min(25, len(xr)))) + '\n')
         heavy = [s for s in data[n] if s['heavy'] >= 3]
         for s in rnd.sample(heavy, min(4, len(heavy))):
             fh.write(f'  HEAVY e={s["exprs"]} q={s["eqs"]} n={s["nums"]}: {s["text"][:260]}\n')

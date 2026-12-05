@@ -10,6 +10,9 @@ Extraction (same rules for all books, thresholds set per book from its own fonts
   - running headers/footers and license lines removed; sentences split on . ! ? and kept with 6-90 words.
 Ellgen and Fleming render math as images in their PDFs, so their public LibreTexts pages are read instead (fetch_lt.py).
 phaseB.py builds on these definitions and gives the values of Table 1; this script's own report is the earlier pass.
+v2 (2026-12-05): the book stops at its back matter (first top-level PDF bookmark titled 'Data': data tables,
+solutions, credits, index), as the LibreTexts sources skip their exercise and summary pages; LibreTexts \\ref{...}
+becomes '#' instead of the digit '1', so reference numbers are not counted as numbers.
 
 Source PDFs go in sources/ (not in this repository; see README.md)."""
 import csv, json, os, random, re, statistics, sys, unicodedata
@@ -19,8 +22,8 @@ sys.stdout.reconfigure(encoding='utf-8')
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, 'sources')
 MATHFONT = re.compile(r'(?i)math|^mt2|cmmi|cmsy|cmex|msbm|msam|stixtwomath|symbol')
-BOOKS = {   # name: (pdfs, body size band, math in text layer?)
-    'Book v2.1.1': ([os.path.join(SRC, 'PhysicalChemistry_2.1.1_English.pdf')], (8.8, 10.3), True),
+BOOKS = {   # name: (pdfs, body size band, math in text layer?[, top-level bookmark where the back matter starts])
+    'Book v2.1.1': ([os.path.join(SRC, 'PhysicalChemistry_2.1.1_English.pdf')], (8.8, 10.3), True, 'Data'),
     'Book v1': ([os.path.join(SRC, 'PhysicalChemistry_version1_English.pdf')], (8.8, 10.3), True),
     'DeVoe': ([os.path.join(SRC, 'DeVoe_Thermodynamics_and_Chemistry_2e_v10.pdf')], (9.9, 11.0), True),
     'Snee': ([os.path.join(SRC, 'Snee_Free_Energy.pdf')], (11.9, 12.1), True),
@@ -37,7 +40,7 @@ def lt_raw(caches):
         for pg in json.load(open(c, encoding='utf-8'))['pages']:
             k += 1
             for para in pg.get('paras', []):
-                para = re.sub(r'\\(?:eq)?ref\{[^}]*\}', '1', para)        # LaTeX references -> a number, as in print
+                para = re.sub(r'\\(?:eq)?ref\{[^}]*\}', '#', para)        # LaTeX references: not counted as numbers
                 for part in para.split('\x04'):              # display math inside a paragraph = dropped block
                     raw.append((str(k), part.strip() or None) if part.strip() else (str(k), None))
                 raw.append((str(k), None))                   # paragraph end
@@ -136,14 +139,22 @@ def page_blocks(page, band, text_w):
     return out
 
 
-def book_sentences(pdfs, band):
+def book_sentences(pdfs, band, stop=None):
     raw = []
     if pdfs[0].endswith('.json'):
         raw = lt_raw(pdfs)
         pdfs = []
     for p in pdfs:
         with pymupdf.open(p) as d:
+            end = len(d)
+            if stop:                                  # back matter starts at this top-level bookmark
+                hits = [pno for lvl, title, pno in d.get_toc() if lvl == 1 and title.strip() == stop]
+                assert len(hits) == 1, (p, stop, hits)
+                end = hits[0] - 1                     # get_toc pages are 1-based
+                print(f'{os.path.basename(p)}: back matter from PDF page {end + 1} (label {d[end].get_label()}) skipped')
             for i, pg in enumerate(d):
+                if i >= end:
+                    break
                 xs = [b['bbox'] for b in pg.get_text('dict')['blocks'] if b.get('lines')]
                 if not xs:
                     continue
