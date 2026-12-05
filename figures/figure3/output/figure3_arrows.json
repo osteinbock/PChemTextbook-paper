@@ -103,17 +103,5 @@
       "vertical_position_is_annotation_only": true
     }
   ],
-  "arrow_definition": "Astra score minus the frozen mean of three earlier Sol scores for the same passage. Arrow height is not a frequency.",
-  "placement_axes": [
-    0.57,
-    0.1,
-    0.405,
-    0.19
-  ],
-  "placement_main_data": {
-    "x_left": 58.13999999999999,
-    "x_right": 99.45,
-    "y_bottom": 0.9,
-    "y_top": 2.6100000000000003
-  }
+  "arrow_definition": "Astra score minus the frozen mean of three earlier Sol scores for the same passage. Arrow height is not a frequency."
 }
