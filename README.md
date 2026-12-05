@@ -1,7 +1,7 @@
 # PChemTextbook-paper: supporting files
 
-Supporting files for the paper *Democratizing textbooks: an agentic-AI workflow creates a Physical Chemistry text in
-days for $400* by Oliver Steinbock (Florida State University). The paper reports how Claude agents (Anthropic) wrote,
+Supporting files for the paper *Democratizing scientific textbooks: An agentic-AI workflow for rapid production and
+evaluation* by Oliver Steinbock (Florida State University). The paper reports how Claude agents (Anthropic) wrote,
 checked and translated an open physical chemistry textbook under one human editor, and how ChatGPT agents (OpenAI)
 reviewed and evaluated it.
 
@@ -24,7 +24,7 @@ translations.
 | The reviews of the translations, the pilots and the HTML accessibility | `reviews/GPT_German_Language_Audit_*.md`, `reviews/OpenPChem_*.md`; the German audit's methodology is in the book repository under `translations/de/checks/codex_audit_2026-11-23/` |
 | The editor-in-chief's own reviews of the English and German editions | `reviews/HumanReview_112126.txt`, `reviews/GermanEdition_HumanReview_112326.txt` |
 | The similarity screening of selected version 1 passages | `similarity_screening/PChem_V1_Combined_Similarity_Reports.pdf` |
-| The automated quality assessment (Figure 3) | `evaluation/GPT_evaluation_archive_2026-11-28.zip`; open `START_HERE.md` inside |
+| The automated quality assessment (Figure 3) | `evaluation/GPT_evaluation_archive_2026-11-28.zip`; open `START_HERE.md` inside. The archive's `textbook_comparison_pilot/publication_si/figure_bundle/figure3/` draws a 184-point variant that includes the eight Fleming assessments; the paper's Figure 3 (176 points) is made by `figures/figure3/` |
 | The six errors found by that assessment | Book repository: `KNOWN_ISSUES.md` and issues #1 to #6 |
 | Text metrics of the book and four open textbooks (Table 1) | `text_metrics/`; open `README.md` inside |
 | Figures 1 to 3 | `figures/figure1/`, `figures/figure2/` (TikZ source), `figures/figure3/` (data and plotting script) |
